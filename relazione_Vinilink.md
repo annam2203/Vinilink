@@ -12,12 +12,12 @@ Il progetto è un catalogo consultabile delle edizioni musicali in vinile e flex
 
 |ID|Operazione|Tipo (R/W)|Frequenza stimata (A/M/B)|Campi di filtro/ordinamento|Motivazione della stima (1-2 righe)|
 |-|-|-|-|-|-|
-|OP1|Cercare edizioni per paese e anno|R|A|`releases.country\_code`, `releases.date\_parts.year`|Il modo più semplice e intuitivo per esplorare il catalogo.|
-|OP2|Consultare la scaletta di un’edizione e cercare le tracce in una posizione specifica|R|A|`tracks.release\_id`, `tracks.position`, `tracks.\_id`|La scaletta è una parte centrale di un'edizione. La ricerca per posizione permette di individuare direttamente le tracce in una posizione richiesta.|
-|OP3|Consultare i crediti artistici di un’edizione|R|M|`release\_artists.release\_id`|I crediti vengono consultati quando l’utente vuole approfondire chi ha partecipato all’edizione e con quale ruolo.|
-|OP4|Consultare i dettagli di un’edizione|R|M|`releases.\_id`, `release\_details.\_id`, `release\_labels.release\_id`, `release\_identifiers.release\_id`, `media.release\_id`|Formato, etichetta, numero di catalogo,codici identificativi, genere, stile e dati di pubblicazione aiutano a distinguere edizioni diverse dello stesso titolo.|
-|OP5|Passare da una release MusicBrainz alla release Discogs collegata|R|B|`release\_links.musicbrainz\_release\_id`|Il passaggio serve quando si vuole confrontare la scheda rispetto alle due fonti.|
-|OP6|Registrare o aggiornare un collegamento tra le fonti dopo averne verificato la coppia|W|B|`release\_links.\_id`, `musicbrainz\_release\_id`, `discogs\_release\_id`|La scrittura avviene quando si verifica un collegamento. L’upsert sulla chiave della coppia evita di creare collegamenti duplicati.|
+|OP1|Cercare edizioni per paese e anno|R|A|`releases.country_code`, `releases.date_parts.year`|Il modo più semplice e intuitivo per esplorare il catalogo.|
+|OP2|Consultare la scaletta di un’edizione e cercare le tracce in una posizione specifica|R|A|`tracks.release_id`, `tracks.position`, `tracks._id`|La scaletta è una parte centrale di un'edizione. La ricerca per posizione permette di individuare direttamente le tracce in una posizione richiesta.|
+|OP3|Consultare i crediti artistici di un’edizione|R|M|`release_artists.release_id`|I crediti vengono consultati quando l’utente vuole approfondire chi ha partecipato all’edizione e con quale ruolo.|
+|OP4|Consultare i dettagli di un’edizione|R|M|`releases._id`, `release_details._id`, `release_labels.release_id`, `release_identifiers.release_id`, `media.release_id`|Formato, etichetta, numero di catalogo,codici identificativi, genere, stile e dati di pubblicazione aiutano a distinguere edizioni diverse dello stesso titolo.|
+|OP5|Passare da una release MusicBrainz alla release Discogs collegata|R|B|`release_links.musicbrainz_release_id`|Il passaggio serve quando si vuole confrontare la scheda rispetto alle due fonti.|
+|OP6|Registrare o aggiornare un collegamento tra le fonti dopo averne verificato la coppia|W|B|`release_links._id`, `musicbrainz_release_id`, `discogs_release_id`|La scrittura avviene quando si verifica un collegamento. L’upsert sulla chiave della coppia evita di creare collegamenti duplicati.|
 
 ## 2\. Modellazione
 
@@ -57,16 +57,16 @@ Esempio di inserimento rifiutato: schema/test\_validazione\_releases.js -> count
 
 |Operazione|File|OP di riferimento (sezione 1)|
 |-|-|-|
-|Create|`crud/01\_CREATE.js`|OP2, OP3, OP4|
-|Read|`crud/02\_READ.js`|OP1|
-|Read|`crud/03\_READ\_SCHEDA.js`|OP2, OP3, OP4|
-|Update array|`crud/04\_UPDATE\_ARTISTI.js`|OP2|
-|Update dei campi e dell’array annidato|`crud/05\_UPDATE\_RELEASE.js`|OP1, OP4|
-|Read|`crud/06\_LINK\_FONTI.js`|OP5|
-|Upsert (`updateOne`, `upsert: true`)|`crud/06\_LINK\_FONTI.js`|OP6|
-|Delete|`crud/07\_DELETE.js`|OP2, OP3, OP4|
+|Create|`crud/01_CREATE.js`|OP2, OP3, OP4|
+|Read|`crud/02_READ.js`|OP1|
+|Read|`crud/03_READ_SCHEDA.js`|OP2, OP3, OP4|
+|Update array|`crud/04_UPDATE_ARTISTI.js`|OP2|
+|Update dei campi e dell’array annidato|`crud/05_UPDATE_RELEASE.js`|OP1, OP4|
+|Read|`crud/06_LINK_FONTI.js`|OP5|
+|Upsert (`updateOne`, `upsert: true`)|`crud/06_LINK_FONTI.js`|OP6|
+|Delete|`crud/07_DELETE.js`|OP2, OP3, OP4|
 
-Le prove si svolgono nella stessa sessione mongosh partendo dagli id fittizi definiti una sola volta. In 04, `track\_artists` è la fonte di riferimento e `tracks.artist\_ids` ne conserva una copia, aggiornata separatamente con `$addToSet` e `$pull`. Dopo un’interruzione simulata, `distinct` e `$set` ricostruiscono l’array dal ponte. 05 aggiorna ciascuna coppia (country/`country\_code`, date/`date\_parts`) con updateOne. 06 crea o aggiorna il collegamento con un solo upsert. 07 elimina i documenti di prova.
+Le prove si svolgono nella stessa sessione mongosh partendo dagli id fittizi definiti una sola volta. In 04, `track_artists` è la fonte di riferimento e `tracks.artist_ids` ne conserva una copia, aggiornata separatamente con `$addToSet` e `$pull`. Dopo un’interruzione simulata, `distinct` e `$set` ricostruiscono l’array dal ponte. 05 aggiorna ciascuna coppia (country/`country_code`, date/`date_parts`) con updateOne. 06 crea o aggiorna il collegamento con un solo upsert. 07 elimina i documenti di prova.
 
 ## 5\. Indici (max 100 parole per indice)
 
@@ -97,12 +97,17 @@ Indici composti – ordine dei campi (se ESR):
 
 Indice scartato (e perché):
 
-* `tracks.release\_id\_1` composto da `release\_id`. Per leggere l’intera scaletta, il singolo e il composto esaminano lo stesso numero di chiavi e documenti. Mentre, la ricerca per edizione e posizione, l'indice composto permette di utilizzare entrambi i campi e riduce da tre a una le chiavi e i documenti esaminati, a parità di risultato. Abbiamo quindi mantenuto il composto perché è più performante e coerente per OP2. (explain/op2\_track\_singolo.json)
-* `release.country\_code\_1\_date\_parts.year\_1` composto da `country\_code` e `date\_parts.year`. Con questo indice, sono state esaminate 5.179 chiavi e 5.179 documenti. Poi è stato eseguito un SORT per selezionare le prime dieci edizioni per titolo e \_id. Utilizzare, invece, l'indice a quattro campi `country\_code\_1\_date\_parts.year\_1\_title\_1\_\_id\_1` permette a MongoDB di fermarsi al decimo risultato, esaminando 10 chiavi e 10 documenti. Quindi, a parità di risultati, il tempo è passato da 117 ms a 0 ms. Per questa ragione è stato scartato `release.country\_code\_1\_date\_parts.year\_1`. (explain/op1\_duecampi.json)
+* `tracks.release_id_1` composto da `release_id`. Per leggere l’intera scaletta, il singolo e il composto esaminano lo stesso numero di chiavi e documenti. Mentre, la ricerca per edizione e posizione, l'indice composto permette di utilizzare entrambi i campi e riduce da tre a una le chiavi e i documenti esaminati, a parità di risultato. Abbiamo quindi mantenuto il composto perché è più performante e coerente per OP2. (explain/op2\_track\_singolo.json)
+* `release.country_code_1_date_parts.year_1` composto da `country_code` e `date_parts.year`. Con questo indice, sono state esaminate 5.179 chiavi e 5.179 documenti. Poi è stato eseguito un SORT per selezionare le prime dieci edizioni per titolo e \_id. Utilizzare, invece, l'indice a quattro campi `country_code_1_date_parts.year_1_title_1__id_1` permette a MongoDB di fermarsi al decimo risultato, esaminando 10 chiavi e 10 documenti. Quindi, a parità di risultati, il tempo è passato da 117 ms a 0 ms. Per questa ragione è stato scartato `release.country_code_1_date_parts.year_1`. (explain/op1\_duecampi.json)
 
 ## 6\. Query e aggregation
 
-Query: Q1 Edizioni italiane del 1995 | queries/query1.js Q2 Vinili Discogs da 12 pollici con due stili | queries/query2.js Q3 Crediti di un artista | queries/query3.js Q4 Quali edizioni risultano pubblicate in Austria o Germania tra ottobre e dicembre 1998 | queries/query4.js
+Query:
+
+- Q1 Edizioni italiane del 1995 | queries/query1.js
+- Q2 Vinili Discogs da 12 pollici con due stili | queries/query2.js
+- Q3 Crediti di un artista | queries/query3.js
+- Q4 Quali edizioni risultano pubblicate in Austria o Germania tra ottobre e dicembre 1998 | queries/query4.js
 
 Pipeline:
 
@@ -110,8 +115,8 @@ pipeline1.js:
 
 |Stage|Ruolo|
 |-|-|
-|`$match`|Seleziona le tracce dell’edizione tramite `release\_id`|
-|`$set`|Estrae dall’`\_id` i due valori che indicano l’ordine del supporto e della traccia|
+|`$match`|Seleziona le tracce dell’edizione tramite `release_id`|
+|`$set`|Estrae dall’`_id` i due valori che indicano l’ordine del supporto e della traccia|
 |`$set`|Converte i due valori in interi per consentirne l’ordinamento|
 |`$sort`|Ordina prima per supporto e poi per traccia|
 |`$unset`|Rimuove i campi temporanei creati dal risultato|
