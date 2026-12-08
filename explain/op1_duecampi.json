@@ -1,0 +1,164 @@
+{
+    "explainVersion": "1",
+    "queryPlanner": {
+      "namespace": "music_catalog_structured.releases",
+      "parsedQuery": {
+        "$and": [
+          { "country_code": { "$eq": "IT" } },
+          { "date_parts.year": { "$eq": 1995 } }
+        ]
+      },
+      "indexFilterSet": false,
+      "queryHash": "8C5B9AE0",
+      "planCacheShapeHash": "8C5B9AE0",
+      "planCacheKey": "092B1A0D",
+      "optimizationTimeMillis": 0,
+      "maxIndexedOrSolutionsReached": false,
+      "maxIndexedAndSolutionsReached": false,
+      "maxScansToExplodeReached": false,
+      "prunedSimilarIndexes": false,
+      "winningPlan": {
+        "isCached": false,
+        "stage": "SORT",
+        "sortPattern": { "title": 1, "_id": 1 },
+        "memLimit": 104857600,
+        "limitAmount": 10,
+        "type": "simple",
+        "inputStage": {
+          "stage": "FETCH",
+          "inputStage": {
+            "stage": "IXSCAN",
+            "keyPattern": {
+              "country_code": 1,
+              "date_parts.year": 1
+            },
+            "indexName": "country_code_1_date_parts.year_1",
+            "isMultiKey": false,
+            "multiKeyPaths": {
+              "country_code": [],
+              "date_parts.year": []
+            },
+            "isUnique": false,
+            "isSparse": false,
+            "isPartial": false,
+            "indexVersion": 2,
+            "direction": "forward",
+            "indexBounds": {
+              "country_code": ["[\"IT\", \"IT\"]"],
+              "date_parts.year": ["[1995, 1995]"]
+            }
+          }
+        }
+      },
+      "rejectedPlans": []
+    },
+    "executionStats": {
+      "executionSuccess": true,
+      "nReturned": 10,
+      "executionTimeMillis": 117,
+      "totalKeysExamined": 5179,
+      "totalDocsExamined": 5179,
+      "executionStages": {
+        "isCached": false,
+        "stage": "SORT",
+        "nReturned": 10,
+        "executionTimeMillisEstimate": 105,
+        "works": 5191,
+        "advanced": 10,
+        "needTime": 5180,
+        "needYield": 0,
+        "saveState": 7,
+        "restoreState": 7,
+        "isEOF": 1,
+        "sortPattern": { "title": 1, "_id": 1 },
+        "memLimit": 104857600,
+        "limitAmount": 10,
+        "type": "simple",
+        "totalDataSizeSorted": 6744,
+        "usedDisk": false,
+        "spills": 0,
+        "spilledDataStorageSize": 0,
+        "inputStage": {
+          "stage": "FETCH",
+          "nReturned": 5179,
+          "executionTimeMillisEstimate": 82,
+          "works": 5180,
+          "advanced": 5179,
+          "needTime": 0,
+          "needYield": 0,
+          "saveState": 7,
+          "restoreState": 7,
+          "isEOF": 1,
+          "docsExamined": 5179,
+          "alreadyHasObj": 0,
+          "inputStage": {
+            "stage": "IXSCAN",
+            "nReturned": 5179,
+            "executionTimeMillisEstimate": 14,
+            "works": 5180,
+            "advanced": 5179,
+            "needTime": 0,
+            "needYield": 0,
+            "saveState": 7,
+            "restoreState": 7,
+            "isEOF": 1,
+            "keyPattern": {
+              "country_code": 1,
+              "date_parts.year": 1
+            },
+            "indexName": "country_code_1_date_parts.year_1",
+            "isMultiKey": false,
+            "multiKeyPaths": {
+              "country_code": [],
+              "date_parts.year": []
+            },
+            "isUnique": false,
+            "isSparse": false,
+            "isPartial": false,
+            "indexVersion": 2,
+            "direction": "forward",
+            "indexBounds": {
+              "country_code": ["[\"IT\", \"IT\"]"],
+              "date_parts.year": ["[1995, 1995]"]
+            },
+            "keysExamined": 5179,
+            "seeks": 1,
+            "dupsTested": 0,
+            "dupsDropped": 0
+          }
+        }
+      }
+    },
+    "queryShapeHash": "535A13483A331FAE62B2C23423C7B944C934635C19011DC96075C1BF76DB1D17",
+    "command": {
+      "find": "releases",
+      "filter": {
+        "country_code": "IT",
+        "date_parts.year": 1995
+      },
+      "sort": { "title": 1, "_id": 1 },
+      "skip": 0,
+      "limit": 10,
+      "maxTimeMS": 300000,
+      "$db": "music_catalog_structured"
+    },
+    "serverInfo": {
+      "host": "LAPTOP-QGQ17FCA",
+      "port": 27019,
+      "version": "8.0.38",
+      "gitVersion": "b2f7afe3a6838999fd375c7a7ea678189f795568"
+    },
+    "serverParameters": {
+      "internalQueryFacetBufferSizeBytes": 104857600,
+      "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+      "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+      "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+      "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+      "internalQueryProhibitBlockingMergeOnMongoS": 0,
+      "internalQueryMaxAddToSetBytes": 104857600,
+      "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+      "internalQueryFrameworkControl": "trySbeRestricted",
+      "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+    },
+    "ok": 1
+  }

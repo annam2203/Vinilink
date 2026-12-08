@@ -1,0 +1,132 @@
+{
+    "explainVersion": "1",
+    "queryPlanner": {
+      "namespace": "music_catalog_structured.tracks",
+      "parsedQuery": {
+        "$and": [
+          { "position": { "$eq": "A" } },
+          {
+            "release_id": {
+              "$eq": "discogs:release:4829"
+            }
+          }
+        ]
+      },
+      "indexFilterSet": false,
+      "queryHash": "92A1A41E",
+      "planCacheShapeHash": "92A1A41E",
+      "planCacheKey": "1E861A46",
+      "optimizationTimeMillis": 0,
+      "maxIndexedOrSolutionsReached": false,
+      "maxIndexedAndSolutionsReached": false,
+      "maxScansToExplodeReached": false,
+      "prunedSimilarIndexes": false,
+      "winningPlan": {
+        "isCached": false,
+        "stage": "FETCH",
+        "filter": { "position": { "$eq": "A" } },
+        "inputStage": {
+          "stage": "IXSCAN",
+          "keyPattern": { "release_id": 1 },
+          "indexName": "release_id_1",
+          "isMultiKey": false,
+          "multiKeyPaths": { "release_id": [] },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "release_id": [
+              "[\"discogs:release:4829\", \"discogs:release:4829\"]"
+            ]
+          }
+        }
+      },
+      "rejectedPlans": []
+    },
+    "executionStats": {
+      "executionSuccess": true,
+      "nReturned": 1,
+      "executionTimeMillis": 0,
+      "totalKeysExamined": 3,
+      "totalDocsExamined": 3,
+      "executionStages": {
+        "isCached": false,
+        "stage": "FETCH",
+        "filter": { "position": { "$eq": "A" } },
+        "nReturned": 1,
+        "executionTimeMillisEstimate": 0,
+        "works": 4,
+        "advanced": 1,
+        "needTime": 2,
+        "needYield": 0,
+        "saveState": 0,
+        "restoreState": 0,
+        "isEOF": 1,
+        "docsExamined": 3,
+        "alreadyHasObj": 0,
+        "inputStage": {
+          "stage": "IXSCAN",
+          "nReturned": 3,
+          "executionTimeMillisEstimate": 0,
+          "works": 4,
+          "advanced": 3,
+          "needTime": 0,
+          "needYield": 0,
+          "saveState": 0,
+          "restoreState": 0,
+          "isEOF": 1,
+          "keyPattern": { "release_id": 1 },
+          "indexName": "release_id_1",
+          "isMultiKey": false,
+          "multiKeyPaths": { "release_id": [] },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "release_id": [
+              "[\"discogs:release:4829\", \"discogs:release:4829\"]"
+            ]
+          },
+          "keysExamined": 3,
+          "seeks": 1,
+          "dupsTested": 0,
+          "dupsDropped": 0
+        }
+      }
+    },
+    "queryShapeHash": "E41BAF3817094EF5F94CE42112967047A18C585E8EC0ED1C7D99A4C6D6254931",
+    "command": {
+      "find": "tracks",
+      "filter": {
+        "release_id": "discogs:release:4829",
+        "position": "A"
+      },
+      "skip": 0,
+      "limit": 0,
+      "maxTimeMS": 60000,
+      "$db": "music_catalog_structured"
+    },
+    "serverInfo": {
+      "host": "LAPTOP-QGQ17FCA",
+      "port": 27019,
+      "version": "8.0.38",
+      "gitVersion": "b2f7afe3a6838999fd375c7a7ea678189f795568"
+    },
+    "serverParameters": {
+      "internalQueryFacetBufferSizeBytes": 104857600,
+      "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+      "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+      "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+      "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+      "internalQueryProhibitBlockingMergeOnMongoS": 0,
+      "internalQueryMaxAddToSetBytes": 104857600,
+      "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+      "internalQueryFrameworkControl": "trySbeRestricted",
+      "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+    },
+    "ok": 1
+  }

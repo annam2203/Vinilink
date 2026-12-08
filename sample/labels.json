@@ -1,0 +1,7002 @@
+[
+  {
+    "_id": "discogs:label:445018",
+    "name": "Saultone Limited",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "445018"
+  },
+  {
+    "_id": "musicbrainz:label:dd4f5745-8e2e-4f25-9865-8c1a7b831440",
+    "name": "Signature Riff",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "dd4f5745-8e2e-4f25-9865-8c1a7b831440"
+  },
+  {
+    "_id": "discogs:label:174278",
+    "name": "Monokulturell Productions",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "174278"
+  },
+  {
+    "_id": "discogs:label:910040",
+    "name": "Carsong Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "910040"
+  },
+  {
+    "_id": "discogs:label:48061",
+    "name": "Ylivoima",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "48061"
+  },
+  {
+    "_id": "musicbrainz:label:ee10c914-a326-4a62-8374-666b0c8a12c9",
+    "name": "Zeppelin Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "ee10c914-a326-4a62-8374-666b0c8a12c9"
+  },
+  {
+    "_id": "discogs:label:137501",
+    "name": "Xtreme Gold",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "137501"
+  },
+  {
+    "_id": "discogs:label:1742465",
+    "name": "LI Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1742465"
+  },
+  {
+    "_id": "discogs:label:16242",
+    "name": "Mushroom World",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "16242"
+  },
+  {
+    "_id": "discogs:label:1700667",
+    "name": "Konghost",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1700667"
+  },
+  {
+    "_id": "musicbrainz:label:da850985-7de9-4861-b237-a50222505d10",
+    "name": "Arcade Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "da850985-7de9-4861-b237-a50222505d10"
+  },
+  {
+    "_id": "discogs:label:146552",
+    "name": "Problem? Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "146552"
+  },
+  {
+    "_id": "discogs:label:354095",
+    "name": "The Smoke Salesmen",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "354095"
+  },
+  {
+    "_id": "discogs:label:165363",
+    "name": "Not On Label (Necros (2))",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "165363"
+  },
+  {
+    "_id": "discogs:label:259049",
+    "name": "Mac Records (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "259049"
+  },
+  {
+    "_id": "discogs:label:273510",
+    "name": "Thrashwax Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "273510"
+  },
+  {
+    "_id": "discogs:label:1776624",
+    "name": "CosmXploreR",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1776624"
+  },
+  {
+    "_id": "discogs:label:813879",
+    "name": "Music Attractor",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "813879"
+  },
+  {
+    "_id": "discogs:label:819978",
+    "name": "Deutsche Post AG",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "819978"
+  },
+  {
+    "_id": "discogs:label:1013499",
+    "name": "La Boîte à Malice",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1013499"
+  },
+  {
+    "_id": "musicbrainz:release:ee185e4e-8f2a-4f90-94c5-72af928e6c57#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "discogs:label:348906",
+    "name": "JRG",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "348906"
+  },
+  {
+    "_id": "musicbrainz:label:23339116-a8b0-4c3b-9e91-0da8c6e0e4cf",
+    "name": "Full Time Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "23339116-a8b0-4c3b-9e91-0da8c6e0e4cf"
+  },
+  {
+    "_id": "discogs:label:114570",
+    "name": "Musicheads",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "114570"
+  },
+  {
+    "_id": "musicbrainz:label:4d0a7eca-8c22-46d1-bc9e-ed309b4c7777",
+    "name": "Pergola",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "4d0a7eca-8c22-46d1-bc9e-ed309b4c7777"
+  },
+  {
+    "_id": "musicbrainz:label:d3af5932-163a-46a1-9152-10695268b661",
+    "name": "Solist‐Musikverlag",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "d3af5932-163a-46a1-9152-10695268b661"
+  },
+  {
+    "_id": "discogs:label:108128",
+    "name": "Drills Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "108128"
+  },
+  {
+    "_id": "discogs:label:2904965",
+    "name": "Soul In Vinile",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2904965"
+  },
+  {
+    "_id": "musicbrainz:label:9b9d4231-099f-44b2-8672-359b356ef934",
+    "name": "Clubvision Recordings",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "9b9d4231-099f-44b2-8672-359b356ef934"
+  },
+  {
+    "_id": "discogs:label:256946",
+    "name": "Schulanfang '77",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "256946"
+  },
+  {
+    "_id": "discogs:label:424574",
+    "name": "Pharaway Sounds",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "424574"
+  },
+  {
+    "_id": "musicbrainz:label:7653a33a-af74-48f3-a38a-6ce35acceb86",
+    "name": "Step Ahead Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "7653a33a-af74-48f3-a38a-6ce35acceb86"
+  },
+  {
+    "_id": "discogs:label:415938",
+    "name": "Pan Am Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "415938"
+  },
+  {
+    "_id": "discogs:label:1527449",
+    "name": "Not On Label (Nef Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1527449"
+  },
+  {
+    "_id": "discogs:label:4374961",
+    "name": "Stony Sugarskull Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4374961"
+  },
+  {
+    "_id": "discogs:label:419858",
+    "name": "Kalaka",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "419858"
+  },
+  {
+    "_id": "discogs:label:786737",
+    "name": "Not On Label (Najoua Belyzel Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "786737"
+  },
+  {
+    "_id": "discogs:label:1358284",
+    "name": "Disques C.O.S.",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1358284"
+  },
+  {
+    "_id": "discogs:label:632619",
+    "name": "Troglodyt Produktion",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "632619"
+  },
+  {
+    "_id": "discogs:label:539612",
+    "name": "Externa S.r.l.",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "539612"
+  },
+  {
+    "_id": "discogs:label:1932177",
+    "name": "René Moynat",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1932177"
+  },
+  {
+    "_id": "discogs:label:186082",
+    "name": "Lick It Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "186082"
+  },
+  {
+    "_id": "discogs:label:1112728",
+    "name": "Groslapin Productions",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1112728"
+  },
+  {
+    "_id": "discogs:label:3516406",
+    "name": "Novara Plus",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3516406"
+  },
+  {
+    "_id": "musicbrainz:label:b9fa1270-a95c-4d64-9880-9b4eba5510b3",
+    "name": "2nd Rec",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "b9fa1270-a95c-4d64-9880-9b4eba5510b3"
+  },
+  {
+    "_id": "discogs:label:1468305",
+    "name": "Not On Label (Quirino Do Canto Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1468305"
+  },
+  {
+    "_id": "discogs:label:254631",
+    "name": "Capella (4)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "254631"
+  },
+  {
+    "_id": "musicbrainz:label:0cf5a6a0-eeb9-4346-b3a6-f5583f44ee13",
+    "name": "X‐Energy Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "0cf5a6a0-eeb9-4346-b3a6-f5583f44ee13"
+  },
+  {
+    "_id": "discogs:label:129575",
+    "name": "Snowflake Records (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "129575"
+  },
+  {
+    "_id": "musicbrainz:label:82fef7ac-cbe2-478a-bb89-97f163b15e97",
+    "name": "Patterns",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "82fef7ac-cbe2-478a-bb89-97f163b15e97"
+  },
+  {
+    "_id": "discogs:label:418052",
+    "name": "Burning Feet Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "418052"
+  },
+  {
+    "_id": "discogs:label:729098",
+    "name": "Rebel Records (29)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "729098"
+  },
+  {
+    "_id": "discogs:label:315929",
+    "name": "One Voice (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "315929"
+  },
+  {
+    "_id": "discogs:label:3464",
+    "name": "Idyllic Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3464"
+  },
+  {
+    "_id": "musicbrainz:release:92121911-d1f7-4d80-a0dc-92ef9810efb3#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "discogs:label:458180",
+    "name": "Roy Music (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "458180"
+  },
+  {
+    "_id": "discogs:label:4167649",
+    "name": "Vista Lagarto Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4167649"
+  },
+  {
+    "_id": "discogs:label:63253",
+    "name": "Leptit Label",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "63253"
+  },
+  {
+    "_id": "discogs:label:1887209",
+    "name": "Kunstlicht",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1887209"
+  },
+  {
+    "_id": "discogs:label:13427",
+    "name": "Pandaimonium Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "13427"
+  },
+  {
+    "_id": "discogs:label:1279752",
+    "name": "Arvikaskivan",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1279752"
+  },
+  {
+    "_id": "discogs:label:117989",
+    "name": "Blue Jean (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "117989"
+  },
+  {
+    "_id": "discogs:label:215197",
+    "name": "Ratas Music Group",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "215197"
+  },
+  {
+    "_id": "discogs:label:3126538",
+    "name": "H.M.D (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3126538"
+  },
+  {
+    "_id": "discogs:label:1410079",
+    "name": "The Night Day",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1410079"
+  },
+  {
+    "_id": "musicbrainz:release:62b3d4c9-58b5-460f-af24-1608113ba4a3#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "discogs:label:4016019",
+    "name": "Monolito Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4016019"
+  },
+  {
+    "_id": "discogs:label:76035",
+    "name": "Bodyfunk Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "76035"
+  },
+  {
+    "_id": "discogs:label:1807416",
+    "name": "EfG (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1807416"
+  },
+  {
+    "_id": "discogs:label:333042",
+    "name": "Acasso Music AB",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "333042"
+  },
+  {
+    "_id": "discogs:label:387142",
+    "name": "339 Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "387142"
+  },
+  {
+    "_id": "discogs:label:406807",
+    "name": "Not On Label (Dolores Keane Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "406807"
+  },
+  {
+    "_id": "discogs:label:139251",
+    "name": "Condom Records (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "139251"
+  },
+  {
+    "_id": "discogs:label:39917",
+    "name": "Boundless Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "39917"
+  },
+  {
+    "_id": "discogs:label:1963563",
+    "name": "Petrichord Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1963563"
+  },
+  {
+    "_id": "discogs:label:1646907",
+    "name": "Gotama Studio",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1646907"
+  },
+  {
+    "_id": "discogs:label:313054",
+    "name": "Otherside (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "313054"
+  },
+  {
+    "_id": "discogs:label:8737",
+    "name": "Kailash",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "8737"
+  },
+  {
+    "_id": "discogs:label:1886757",
+    "name": "Not On Label (Annika Hoydal Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1886757"
+  },
+  {
+    "_id": "musicbrainz:label:c8c15cfb-1902-4f35-b280-7a3b34679263",
+    "name": "Delta",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "c8c15cfb-1902-4f35-b280-7a3b34679263"
+  },
+  {
+    "_id": "discogs:label:2564332",
+    "name": "Wavehouse Entertainment GmbH",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2564332"
+  },
+  {
+    "_id": "discogs:label:301825",
+    "name": "KO Productions Inc",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "301825"
+  },
+  {
+    "_id": "discogs:label:2163751",
+    "name": "Staff 22",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2163751"
+  },
+  {
+    "_id": "discogs:label:621232",
+    "name": "Mitzvah Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "621232"
+  },
+  {
+    "_id": "discogs:label:2596756",
+    "name": "Cookin Soul Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2596756"
+  },
+  {
+    "_id": "discogs:label:9063",
+    "name": "BWC Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "9063"
+  },
+  {
+    "_id": "discogs:label:1389873",
+    "name": "Les Éditions Du Trident",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1389873"
+  },
+  {
+    "_id": "discogs:label:950008",
+    "name": "Primo Manolín Recordings",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "950008"
+  },
+  {
+    "_id": "discogs:label:7238",
+    "name": "Four:Twenty Recordings",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "7238"
+  },
+  {
+    "_id": "musicbrainz:label:27e180ee-9a98-40ff-b1e3-5ec16c8c954f",
+    "name": "Ariola Montana",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "27e180ee-9a98-40ff-b1e3-5ec16c8c954f"
+  },
+  {
+    "_id": "discogs:label:223285",
+    "name": "Lorby",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "223285"
+  },
+  {
+    "_id": "discogs:label:25612",
+    "name": "Dole-Gate",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "25612"
+  },
+  {
+    "_id": "discogs:label:1496206",
+    "name": "Locomotive Records (5)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1496206"
+  },
+  {
+    "_id": "musicbrainz:label:5fa96bc4-793c-4562-941a-9abcfb8e476b",
+    "name": "Try And Stop Me Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "5fa96bc4-793c-4562-941a-9abcfb8e476b"
+  },
+  {
+    "_id": "discogs:label:495626",
+    "name": "Cinema Noir",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "495626"
+  },
+  {
+    "_id": "discogs:label:257337",
+    "name": "Underground Investigation",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "257337"
+  },
+  {
+    "_id": "musicbrainz:label:c0368588-a216-40e6-8462-39509b1cb16e",
+    "name": "The Jokers",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "c0368588-a216-40e6-8462-39509b1cb16e"
+  },
+  {
+    "_id": "musicbrainz:label:3f6649b0-b489-473d-9245-50c9f530d562",
+    "name": "Uncontrolled Pussy Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "3f6649b0-b489-473d-9245-50c9f530d562"
+  },
+  {
+    "_id": "discogs:label:225027",
+    "name": "Europunion",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "225027"
+  },
+  {
+    "_id": "discogs:label:203295",
+    "name": "Dockland Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "203295"
+  },
+  {
+    "_id": "discogs:label:30362",
+    "name": "Tape Modern",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "30362"
+  },
+  {
+    "_id": "discogs:label:4933",
+    "name": "Koch Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4933"
+  },
+  {
+    "_id": "musicbrainz:label:0b1f9d82-260c-456b-a39a-a4b855d148de",
+    "name": "Sham Recordings",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "0b1f9d82-260c-456b-a39a-a4b855d148de"
+  },
+  {
+    "_id": "discogs:label:169938",
+    "name": "Era Ora Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "169938"
+  },
+  {
+    "_id": "discogs:label:907",
+    "name": "Mindworx Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "907"
+  },
+  {
+    "_id": "discogs:label:62225",
+    "name": "Service & Security",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "62225"
+  },
+  {
+    "_id": "discogs:label:730821",
+    "name": "Noizion Recordz",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "730821"
+  },
+  {
+    "_id": "discogs:label:939074",
+    "name": "Duplitape (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "939074"
+  },
+  {
+    "_id": "musicbrainz:label:873e3f16-827c-4e85-853c-597928d60d35",
+    "name": "A Second Smell",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "873e3f16-827c-4e85-853c-597928d60d35"
+  },
+  {
+    "_id": "discogs:label:134121",
+    "name": "Syllart Production",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "134121"
+  },
+  {
+    "_id": "discogs:label:2049388",
+    "name": "L.R.A.M.",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2049388"
+  },
+  {
+    "_id": "discogs:label:75860",
+    "name": "Parlophon",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "75860"
+  },
+  {
+    "_id": "discogs:label:1389092",
+    "name": "AMSM",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1389092"
+  },
+  {
+    "_id": "discogs:label:449910",
+    "name": "Nube",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "449910"
+  },
+  {
+    "_id": "discogs:label:112127",
+    "name": "MCA Dance Department",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "112127"
+  },
+  {
+    "_id": "discogs:label:891907",
+    "name": "Mötley Records (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "891907"
+  },
+  {
+    "_id": "discogs:label:1539112",
+    "name": "Kösel-Verlag GmbH & Co.",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1539112"
+  },
+  {
+    "_id": "musicbrainz:label:3bb52e44-9f33-4e49-8bbf-157f240d0f93",
+    "name": "Echovolt Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "3bb52e44-9f33-4e49-8bbf-157f240d0f93"
+  },
+  {
+    "_id": "discogs:label:259526",
+    "name": "La Huella Sonora",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "259526"
+  },
+  {
+    "_id": "musicbrainz:label:583fa4c5-bf4a-4742-a946-c11fd899ac97",
+    "name": "Lifetime Music",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "583fa4c5-bf4a-4742-a946-c11fd899ac97"
+  },
+  {
+    "_id": "discogs:label:82739",
+    "name": "Box Records (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "82739"
+  },
+  {
+    "_id": "discogs:label:3799157",
+    "name": "Hardcore King",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3799157"
+  },
+  {
+    "_id": "discogs:label:926446",
+    "name": "Talisman (5)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "926446"
+  },
+  {
+    "_id": "discogs:label:788324",
+    "name": "Quiet Spring",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "788324"
+  },
+  {
+    "_id": "discogs:label:196073",
+    "name": "Production AM",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "196073"
+  },
+  {
+    "_id": "discogs:label:1662595",
+    "name": "Network Discs",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1662595"
+  },
+  {
+    "_id": "discogs:label:21168",
+    "name": "RAK",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "21168"
+  },
+  {
+    "_id": "discogs:label:117998",
+    "name": "Ivry Disco South",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "117998"
+  },
+  {
+    "_id": "discogs:label:101252",
+    "name": "Sassem Produkties",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "101252"
+  },
+  {
+    "_id": "discogs:label:4708377",
+    "name": "Not On Label (Primal Creation Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4708377"
+  },
+  {
+    "_id": "discogs:label:45017",
+    "name": "Psyl",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "45017"
+  },
+  {
+    "_id": "discogs:label:1917292",
+    "name": "Υπόγα Κ94",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1917292"
+  },
+  {
+    "_id": "discogs:label:127413",
+    "name": "Ottonecker",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "127413"
+  },
+  {
+    "_id": "discogs:label:813625",
+    "name": "Cold Turkey",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "813625"
+  },
+  {
+    "_id": "discogs:label:1320819",
+    "name": "Siegton",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1320819"
+  },
+  {
+    "_id": "discogs:label:363097",
+    "name": "Festivo (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "363097"
+  },
+  {
+    "_id": "discogs:label:1820930",
+    "name": "SNA Disques",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1820930"
+  },
+  {
+    "_id": "musicbrainz:label:948c9eef-5602-4205-959e-402d803a580a",
+    "name": "Dimora Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "948c9eef-5602-4205-959e-402d803a580a"
+  },
+  {
+    "_id": "discogs:label:549838",
+    "name": "Jorda",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "549838"
+  },
+  {
+    "_id": "discogs:label:961174",
+    "name": "Erres",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "961174"
+  },
+  {
+    "_id": "musicbrainz:label:7ad1e779-21a5-4fe2-a827-7a2bab8ce95c",
+    "name": "Ruby Red Editora",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "7ad1e779-21a5-4fe2-a827-7a2bab8ce95c"
+  },
+  {
+    "_id": "discogs:label:2488243",
+    "name": "Redfish",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2488243"
+  },
+  {
+    "_id": "discogs:label:3528118",
+    "name": "The Red Goes Black",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3528118"
+  },
+  {
+    "_id": "discogs:label:13",
+    "name": "Glasgow Underground",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "13"
+  },
+  {
+    "_id": "discogs:label:698720",
+    "name": "Clube Internacional Do Disco",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "698720"
+  },
+  {
+    "_id": "discogs:label:43769",
+    "name": "SL Recordings",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "43769"
+  },
+  {
+    "_id": "discogs:label:383638",
+    "name": "Sandiego",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "383638"
+  },
+  {
+    "_id": "discogs:label:3540748",
+    "name": "Europrocess",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3540748"
+  },
+  {
+    "_id": "discogs:label:541787",
+    "name": "Lullaby (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "541787"
+  },
+  {
+    "_id": "discogs:label:4310698",
+    "name": "Laatu Control",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4310698"
+  },
+  {
+    "_id": "discogs:label:617700",
+    "name": "Self-Abuse Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "617700"
+  },
+  {
+    "_id": "discogs:label:651331",
+    "name": "Vinylove",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "651331"
+  },
+  {
+    "_id": "discogs:label:280470",
+    "name": "No Bread!",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "280470"
+  },
+  {
+    "_id": "discogs:label:364879",
+    "name": "Bauchklang",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "364879"
+  },
+  {
+    "_id": "musicbrainz:label:016f09e0-c02a-4731-9d25-e05d4c3b8b8f",
+    "name": "PDI, S.A.",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "016f09e0-c02a-4731-9d25-e05d4c3b8b8f"
+  },
+  {
+    "_id": "discogs:label:244260",
+    "name": "Lysergia",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "244260"
+  },
+  {
+    "_id": "discogs:label:999756",
+    "name": "J.V.L. Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "999756"
+  },
+  {
+    "_id": "discogs:label:4355497",
+    "name": "Not On Label (Ismatricule Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4355497"
+  },
+  {
+    "_id": "discogs:label:1818032",
+    "name": "J.M.L. Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1818032"
+  },
+  {
+    "_id": "discogs:label:41072",
+    "name": "Left Wing Records (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "41072"
+  },
+  {
+    "_id": "discogs:label:1468604",
+    "name": "Santa Tecla Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1468604"
+  },
+  {
+    "_id": "discogs:label:716228",
+    "name": "JB Records (4)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "716228"
+  },
+  {
+    "_id": "discogs:label:174168",
+    "name": "Not On Label (Paul A. R. Timmermans Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "174168"
+  },
+  {
+    "_id": "discogs:label:63138",
+    "name": "Candid",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "63138"
+  },
+  {
+    "_id": "discogs:label:569906",
+    "name": "SSGC",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "569906"
+  },
+  {
+    "_id": "discogs:label:178572",
+    "name": "Jetaime Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "178572"
+  },
+  {
+    "_id": "musicbrainz:label:ac7eafef-3ae5-4254-aca4-503df7fcbfdc",
+    "name": "Lilla Himmel",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "ac7eafef-3ae5-4254-aca4-503df7fcbfdc"
+  },
+  {
+    "_id": "discogs:label:1018262",
+    "name": "Grotto Editions",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1018262"
+  },
+  {
+    "_id": "discogs:label:1241536",
+    "name": "Carosserie Monnin",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1241536"
+  },
+  {
+    "_id": "discogs:label:160674",
+    "name": "Stay Free",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "160674"
+  },
+  {
+    "_id": "discogs:label:163555",
+    "name": "Initial (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "163555"
+  },
+  {
+    "_id": "discogs:label:472585",
+    "name": "Gipsy Production",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "472585"
+  },
+  {
+    "_id": "discogs:label:487924",
+    "name": "AMY (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "487924"
+  },
+  {
+    "_id": "discogs:label:709841",
+    "name": "S.E.G.A",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "709841"
+  },
+  {
+    "_id": "discogs:label:1015331",
+    "name": "ku-praxis",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1015331"
+  },
+  {
+    "_id": "musicbrainz:label:23b45458-c6da-4323-8d8d-595a4d2f6572",
+    "name": "Tänäänkin Menee Hyvin",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "23b45458-c6da-4323-8d8d-595a4d2f6572"
+  },
+  {
+    "_id": "discogs:label:596801",
+    "name": "Oh My Gard!",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "596801"
+  },
+  {
+    "_id": "discogs:label:497358",
+    "name": "Eternal Productions",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "497358"
+  },
+  {
+    "_id": "discogs:label:448039",
+    "name": "Vault Records (France)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "448039"
+  },
+  {
+    "_id": "discogs:label:3043726",
+    "name": "MB Vinilomanija",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3043726"
+  },
+  {
+    "_id": "discogs:label:4309411",
+    "name": "Vestfjord",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4309411"
+  },
+  {
+    "_id": "discogs:label:481963",
+    "name": "Pesttanz Klangschmiede",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "481963"
+  },
+  {
+    "_id": "discogs:label:29134",
+    "name": "La Mue",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "29134"
+  },
+  {
+    "_id": "musicbrainz:label:a8935ad3-3946-47a1-8e02-ad607cba196a",
+    "name": "veraBra Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "a8935ad3-3946-47a1-8e02-ad607cba196a"
+  },
+  {
+    "_id": "discogs:label:260023",
+    "name": "Rosa Music",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "260023"
+  },
+  {
+    "_id": "musicbrainz:label:c00ed6c6-6da4-4974-b113-a3811eae25b4",
+    "name": "Vvilderness Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "c00ed6c6-6da4-4974-b113-a3811eae25b4"
+  },
+  {
+    "_id": "discogs:label:1429588",
+    "name": "Estopi",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1429588"
+  },
+  {
+    "_id": "discogs:label:4104072",
+    "name": "Kandikorn Rekord",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4104072"
+  },
+  {
+    "_id": "discogs:label:307002",
+    "name": "Flairs",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "307002"
+  },
+  {
+    "_id": "discogs:label:14860",
+    "name": "Darkroom Dubs",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "14860"
+  },
+  {
+    "_id": "discogs:label:49418",
+    "name": "Archiv",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "49418"
+  },
+  {
+    "_id": "discogs:label:168687",
+    "name": "Starburst Records (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "168687"
+  },
+  {
+    "_id": "musicbrainz:label:7ba57b76-6690-4aa5-84a1-92f0271c1c3d",
+    "name": "SFAX Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "7ba57b76-6690-4aa5-84a1-92f0271c1c3d"
+  },
+  {
+    "_id": "musicbrainz:label:8446a5c5-b8ed-454d-89b0-d074e08552c7",
+    "name": "Green",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "8446a5c5-b8ed-454d-89b0-d074e08552c7"
+  },
+  {
+    "_id": "musicbrainz:label:9a24b48f-499a-45c7-bedc-6d13e8b03d78",
+    "name": "Calumet",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "9a24b48f-499a-45c7-bedc-6d13e8b03d78"
+  },
+  {
+    "_id": "discogs:label:4186111",
+    "name": "Raving Molecules",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4186111"
+  },
+  {
+    "_id": "discogs:label:185671",
+    "name": "Ferry Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "185671"
+  },
+  {
+    "_id": "discogs:label:2732609",
+    "name": "TMS Records (8)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2732609"
+  },
+  {
+    "_id": "discogs:label:102955",
+    "name": "Disques Mouloudji",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "102955"
+  },
+  {
+    "_id": "discogs:label:806766",
+    "name": "Disques Starlett",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "806766"
+  },
+  {
+    "_id": "discogs:label:34920",
+    "name": "Disc International",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "34920"
+  },
+  {
+    "_id": "discogs:label:754847",
+    "name": "Mohabeer Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "754847"
+  },
+  {
+    "_id": "discogs:label:849162",
+    "name": "Ti Gwenn",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "849162"
+  },
+  {
+    "_id": "discogs:label:86869",
+    "name": "6de Kolonne",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "86869"
+  },
+  {
+    "_id": "discogs:label:920674",
+    "name": "Djasans Walon asbl",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "920674"
+  },
+  {
+    "_id": "discogs:label:132734",
+    "name": "Not On Label (Fleetwood Mac)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "132734"
+  },
+  {
+    "_id": "discogs:label:92123",
+    "name": "Creve",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "92123"
+  },
+  {
+    "_id": "discogs:label:1879398",
+    "name": "12 Gates Music",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1879398"
+  },
+  {
+    "_id": "discogs:label:1313670",
+    "name": "Jesus Records (5)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1313670"
+  },
+  {
+    "_id": "discogs:label:239411",
+    "name": "Clan Orate",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "239411"
+  },
+  {
+    "_id": "discogs:label:97079",
+    "name": "Disques Salvador",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "97079"
+  },
+  {
+    "_id": "discogs:label:83659",
+    "name": "Dirty Ego",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "83659"
+  },
+  {
+    "_id": "discogs:label:1459347",
+    "name": "La Grande Ours",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1459347"
+  },
+  {
+    "_id": "discogs:label:2813681",
+    "name": "Golden Child (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2813681"
+  },
+  {
+    "_id": "discogs:label:75011",
+    "name": "Mocambo",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "75011"
+  },
+  {
+    "_id": "musicbrainz:label:87f38032-e566-43a2-a226-6bdd0850eb67",
+    "name": "OKra Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "87f38032-e566-43a2-a226-6bdd0850eb67"
+  },
+  {
+    "_id": "discogs:label:210162",
+    "name": "Not On Label (Night Watch (2) Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "210162"
+  },
+  {
+    "_id": "discogs:label:39660",
+    "name": "Infrastition",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "39660"
+  },
+  {
+    "_id": "discogs:label:1209459",
+    "name": "Sunnuntai Team",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1209459"
+  },
+  {
+    "_id": "discogs:label:220741",
+    "name": "Blow Gods Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "220741"
+  },
+  {
+    "_id": "discogs:label:3338802",
+    "name": "Hund & Hybris",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3338802"
+  },
+  {
+    "_id": "musicbrainz:label:73e8e22b-e87c-4b88-851f-fdf3073dcd3b",
+    "name": "Audiolith Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "73e8e22b-e87c-4b88-851f-fdf3073dcd3b"
+  },
+  {
+    "_id": "discogs:label:1970373",
+    "name": "TPF Records (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1970373"
+  },
+  {
+    "_id": "discogs:label:93200",
+    "name": "Channel Records (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "93200"
+  },
+  {
+    "_id": "discogs:label:23892",
+    "name": "Sun Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "23892"
+  },
+  {
+    "_id": "discogs:label:264607",
+    "name": "Δίσκοι Virgin ΕΠΕ",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "264607"
+  },
+  {
+    "_id": "discogs:label:1403352",
+    "name": "Boomy",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1403352"
+  },
+  {
+    "_id": "discogs:label:19615",
+    "name": "Freaky House",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "19615"
+  },
+  {
+    "_id": "discogs:label:903667",
+    "name": "Not On Label (Los De Nadau Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "903667"
+  },
+  {
+    "_id": "discogs:label:698632",
+    "name": "Tuskegee Music",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "698632"
+  },
+  {
+    "_id": "musicbrainz:label:7c588bf3-d6da-4e29-912f-55296a80f8fd",
+    "name": "M.A Music - The European Jazz Lable",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "7c588bf3-d6da-4e29-912f-55296a80f8fd"
+  },
+  {
+    "_id": "musicbrainz:label:39716867-2e74-408e-bac5-6dfbc3aa7d39",
+    "name": "Zèbres Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "39716867-2e74-408e-bac5-6dfbc3aa7d39"
+  },
+  {
+    "_id": "discogs:label:79094",
+    "name": "ADHD Recordings",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "79094"
+  },
+  {
+    "_id": "discogs:label:398503",
+    "name": "Original Formula",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "398503"
+  },
+  {
+    "_id": "discogs:label:2510995",
+    "name": "From The Vaults (6)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2510995"
+  },
+  {
+    "_id": "discogs:label:899839",
+    "name": "Not On Label (Death SS)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "899839"
+  },
+  {
+    "_id": "discogs:label:87160",
+    "name": "Nix Checking People Rec.",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "87160"
+  },
+  {
+    "_id": "discogs:label:193757",
+    "name": "Tazzor Existence",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "193757"
+  },
+  {
+    "_id": "discogs:label:1450400",
+    "name": "MBR Film & Video",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1450400"
+  },
+  {
+    "_id": "discogs:label:13503",
+    "name": "Electrotunes",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "13503"
+  },
+  {
+    "_id": "discogs:label:1098398",
+    "name": "Les Clés D'or",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1098398"
+  },
+  {
+    "_id": "discogs:label:1610478",
+    "name": "Cloudcore Music",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1610478"
+  },
+  {
+    "_id": "musicbrainz:label:60e2bd78-d7af-41c8-9dcb-34d655cb151b",
+    "name": "Everydayhate",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "60e2bd78-d7af-41c8-9dcb-34d655cb151b"
+  },
+  {
+    "_id": "discogs:label:233958",
+    "name": "Arac",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "233958"
+  },
+  {
+    "_id": "discogs:label:111553",
+    "name": "Zaff Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "111553"
+  },
+  {
+    "_id": "musicbrainz:label:6cac0569-5002-4d67-92c6-421afb71c76d",
+    "name": "Avant-Propos",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "6cac0569-5002-4d67-92c6-421afb71c76d"
+  },
+  {
+    "_id": "discogs:label:8891",
+    "name": "House Tempo",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "8891"
+  },
+  {
+    "_id": "discogs:label:4505862",
+    "name": "Tymoteusz",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4505862"
+  },
+  {
+    "_id": "discogs:label:974078",
+    "name": "Waynote",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "974078"
+  },
+  {
+    "_id": "musicbrainz:label:d83ad23b-d530-4aa4-aff7-f75a93eb51ee",
+    "name": "Mabel",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "d83ad23b-d530-4aa4-aff7-f75a93eb51ee"
+  },
+  {
+    "_id": "musicbrainz:label:945ecb2d-15d4-4996-a9f4-614390d68cae",
+    "name": "TXOS Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "945ecb2d-15d4-4996-a9f4-614390d68cae"
+  },
+  {
+    "_id": "discogs:label:440356",
+    "name": "JLB (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "440356"
+  },
+  {
+    "_id": "discogs:label:3843011",
+    "name": "Not On Label (Jean-Pierre Massiera Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3843011"
+  },
+  {
+    "_id": "discogs:label:98819",
+    "name": "Penniman Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "98819"
+  },
+  {
+    "_id": "discogs:label:1474240",
+    "name": "Golden Opera Highlights",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1474240"
+  },
+  {
+    "_id": "discogs:label:1388549",
+    "name": "The_Hidden_Art",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1388549"
+  },
+  {
+    "_id": "discogs:label:86694",
+    "name": "Blind Records (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "86694"
+  },
+  {
+    "_id": "musicbrainz:release:0e7b79c5-271e-47a6-a305-4c487e5bcb4a#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "discogs:label:1041264",
+    "name": "Loth Of Sounds",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1041264"
+  },
+  {
+    "_id": "discogs:label:75824",
+    "name": "Tiliqua Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "75824"
+  },
+  {
+    "_id": "discogs:label:1204553",
+    "name": "Discolux (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1204553"
+  },
+  {
+    "_id": "discogs:label:4403521",
+    "name": "Massive M",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4403521"
+  },
+  {
+    "_id": "musicbrainz:release:099d38ff-77ac-42c0-a2f4-8f5acacebaf4#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "discogs:label:977563",
+    "name": "SiPi",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "977563"
+  },
+  {
+    "_id": "musicbrainz:label:f6c09cf9-be4f-4aec-b3fd-b60514c38865",
+    "name": "Trance Wave",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "f6c09cf9-be4f-4aec-b3fd-b60514c38865"
+  },
+  {
+    "_id": "discogs:label:52400",
+    "name": "Hi Lite Productions",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "52400"
+  },
+  {
+    "_id": "discogs:label:1220870",
+    "name": "FAMM (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1220870"
+  },
+  {
+    "_id": "discogs:label:701407",
+    "name": "Auditório de Espinho",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "701407"
+  },
+  {
+    "_id": "discogs:label:793977",
+    "name": "Low-Brow (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "793977"
+  },
+  {
+    "_id": "discogs:label:152096",
+    "name": "Time S.p.A.",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "152096"
+  },
+  {
+    "_id": "musicbrainz:label:3541d513-727e-488c-bf58-5719423d37d8",
+    "name": "Fifth Era",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "3541d513-727e-488c-bf58-5719423d37d8"
+  },
+  {
+    "_id": "discogs:label:116620",
+    "name": "Credit Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "116620"
+  },
+  {
+    "_id": "discogs:label:1617482",
+    "name": "Colorau Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1617482"
+  },
+  {
+    "_id": "discogs:label:37145",
+    "name": "Anthology's",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "37145"
+  },
+  {
+    "_id": "musicbrainz:label:4c6bbc94-1715-4dd7-beec-e7227815fc81",
+    "name": "Axoso",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "4c6bbc94-1715-4dd7-beec-e7227815fc81"
+  },
+  {
+    "_id": "musicbrainz:label:c29067d9-792c-4bb4-ae5e-371a39d79ad5",
+    "name": "GETTRAUM",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "c29067d9-792c-4bb4-ae5e-371a39d79ad5"
+  },
+  {
+    "_id": "discogs:label:2274160",
+    "name": "Social Impact Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2274160"
+  },
+  {
+    "_id": "discogs:label:3943443",
+    "name": "Christmas A Go Go!",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3943443"
+  },
+  {
+    "_id": "discogs:label:1538346",
+    "name": "Prenom",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1538346"
+  },
+  {
+    "_id": "discogs:label:156602",
+    "name": "Quick Record",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "156602"
+  },
+  {
+    "_id": "discogs:label:1759138",
+    "name": "Not On Label (Manfred Burzlaff Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1759138"
+  },
+  {
+    "_id": "discogs:label:1378804",
+    "name": "Electronic Leatherette",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1378804"
+  },
+  {
+    "_id": "musicbrainz:label:cf6fb484-4723-489f-8554-997cdf9c16f0",
+    "name": "Amsys Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "cf6fb484-4723-489f-8554-997cdf9c16f0"
+  },
+  {
+    "_id": "discogs:label:2403463",
+    "name": "Oasisphone",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2403463"
+  },
+  {
+    "_id": "discogs:label:3794162",
+    "name": "Tunnel (4)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3794162"
+  },
+  {
+    "_id": "discogs:label:1225669",
+    "name": "Giant (13)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1225669"
+  },
+  {
+    "_id": "discogs:label:83299",
+    "name": "Don't Worry Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "83299"
+  },
+  {
+    "_id": "musicbrainz:label:05898284-4b72-4eed-8cd1-705492eeda1a",
+    "name": "Esquisi-tekk Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "05898284-4b72-4eed-8cd1-705492eeda1a"
+  },
+  {
+    "_id": "discogs:label:82922",
+    "name": "Radical Pigeon Recordings",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "82922"
+  },
+  {
+    "_id": "discogs:label:665285",
+    "name": "KAD",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "665285"
+  },
+  {
+    "_id": "discogs:label:982930",
+    "name": "Meltdown Deejays Recordings",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "982930"
+  },
+  {
+    "_id": "discogs:label:13565",
+    "name": "Techno Zone",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "13565"
+  },
+  {
+    "_id": "discogs:label:237170",
+    "name": "Commitment",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "237170"
+  },
+  {
+    "_id": "discogs:label:714266",
+    "name": "Vision Records Belgium",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "714266"
+  },
+  {
+    "_id": "discogs:label:4083765",
+    "name": "Mythra",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4083765"
+  },
+  {
+    "_id": "discogs:label:3076945",
+    "name": "Not On Label (Fru Fortuna Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3076945"
+  },
+  {
+    "_id": "discogs:label:656889",
+    "name": "Cash Money Records (4)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "656889"
+  },
+  {
+    "_id": "discogs:label:127058",
+    "name": "Hardmunich Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "127058"
+  },
+  {
+    "_id": "discogs:label:505646",
+    "name": "Varietas Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "505646"
+  },
+  {
+    "_id": "discogs:label:1670595",
+    "name": "Toscana Young Fashion",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1670595"
+  },
+  {
+    "_id": "musicbrainz:release:5139da50-ee83-4b52-8890-d6a521e169c4#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "musicbrainz:release:8d7c5a4e-b4be-4ec0-ac1b-30efb76bb4b8#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "discogs:label:889378",
+    "name": "Office Du Tourisme De La Ville De Mons",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "889378"
+  },
+  {
+    "_id": "discogs:label:91847",
+    "name": "Ammonite Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "91847"
+  },
+  {
+    "_id": "discogs:label:528422",
+    "name": "Not On Label (Bëlga Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "528422"
+  },
+  {
+    "_id": "discogs:label:3231806",
+    "name": "Tofu Neon Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3231806"
+  },
+  {
+    "_id": "discogs:label:849817",
+    "name": "Frontmusik",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "849817"
+  },
+  {
+    "_id": "discogs:label:1242645",
+    "name": "Not On Label (Fuzz (28) Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1242645"
+  },
+  {
+    "_id": "discogs:label:3796100",
+    "name": "Not On Label (Truck Stop Cutie Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3796100"
+  },
+  {
+    "_id": "discogs:label:1015173",
+    "name": "Interceptor Editions",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1015173"
+  },
+  {
+    "_id": "discogs:label:1103036",
+    "name": "With Compliments (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1103036"
+  },
+  {
+    "_id": "discogs:label:86443",
+    "name": "Front Kick",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "86443"
+  },
+  {
+    "_id": "discogs:label:1460331",
+    "name": "Serie Ebano",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1460331"
+  },
+  {
+    "_id": "discogs:label:18661",
+    "name": "Inna Riddim",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "18661"
+  },
+  {
+    "_id": "discogs:label:157994",
+    "name": "Devil Records (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "157994"
+  },
+  {
+    "_id": "discogs:label:1444292",
+    "name": "Cado Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1444292"
+  },
+  {
+    "_id": "musicbrainz:label:93100a14-18b3-402d-9e0c-42c059d41b8f",
+    "name": "Vision Soundcarriers",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "93100a14-18b3-402d-9e0c-42c059d41b8f"
+  },
+  {
+    "_id": "discogs:label:1189846",
+    "name": "Midnight Themes",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1189846"
+  },
+  {
+    "_id": "discogs:label:180274",
+    "name": "T.K. Disco (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "180274"
+  },
+  {
+    "_id": "discogs:label:115685",
+    "name": "Averell Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "115685"
+  },
+  {
+    "_id": "discogs:label:303442",
+    "name": "Collection Ages-Memnon",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "303442"
+  },
+  {
+    "_id": "discogs:label:1940974",
+    "name": "Extraconscious Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1940974"
+  },
+  {
+    "_id": "discogs:label:37199",
+    "name": "Fantabulous",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "37199"
+  },
+  {
+    "_id": "discogs:label:2833277",
+    "name": "Nexilis",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2833277"
+  },
+  {
+    "_id": "musicbrainz:label:8a435380-6e7f-406a-9d18-958bd08f921c",
+    "name": "Ouf Village",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "8a435380-6e7f-406a-9d18-958bd08f921c"
+  },
+  {
+    "_id": "discogs:label:2549",
+    "name": "Equator",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2549"
+  },
+  {
+    "_id": "discogs:label:947495",
+    "name": "Mercury Starday",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "947495"
+  },
+  {
+    "_id": "discogs:label:768403",
+    "name": "Some More Music",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "768403"
+  },
+  {
+    "_id": "discogs:label:903519",
+    "name": "Stale",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "903519"
+  },
+  {
+    "_id": "musicbrainz:label:9f4cf50a-366d-464b-9619-f038c2552249",
+    "name": "Evil Killing Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "9f4cf50a-366d-464b-9619-f038c2552249"
+  },
+  {
+    "_id": "discogs:label:19012",
+    "name": "Test Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "19012"
+  },
+  {
+    "_id": "discogs:label:1432228",
+    "name": "Coucou Label",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1432228"
+  },
+  {
+    "_id": "discogs:label:2135947",
+    "name": "Shame Records (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2135947"
+  },
+  {
+    "_id": "discogs:label:87436",
+    "name": "Electric Art Recordings",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "87436"
+  },
+  {
+    "_id": "discogs:label:2894",
+    "name": "Clear Cuts",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2894"
+  },
+  {
+    "_id": "musicbrainz:label:8fc66e09-4707-451e-8c8a-63e07cb90222",
+    "name": "Mulligan Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "8fc66e09-4707-451e-8c8a-63e07cb90222"
+  },
+  {
+    "_id": "discogs:label:290386",
+    "name": "Diamonicbeat",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "290386"
+  },
+  {
+    "_id": "discogs:label:368535",
+    "name": "Labelle69",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "368535"
+  },
+  {
+    "_id": "musicbrainz:label:e63e6b0f-8be6-4c8a-8a8c-f59640e4e837",
+    "name": "Casse Tête",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "e63e6b0f-8be6-4c8a-8a8c-f59640e4e837"
+  },
+  {
+    "_id": "discogs:label:10209",
+    "name": "Mental Madness",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "10209"
+  },
+  {
+    "_id": "musicbrainz:label:f98c7310-95e2-4dae-9ac7-3bbe349bd2e7",
+    "name": "Cadeaux",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "f98c7310-95e2-4dae-9ac7-3bbe349bd2e7"
+  },
+  {
+    "_id": "discogs:label:113505",
+    "name": "Locomotive Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "113505"
+  },
+  {
+    "_id": "discogs:label:212780",
+    "name": "ANK",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "212780"
+  },
+  {
+    "_id": "musicbrainz:label:7381de14-2e26-4c15-8503-7d8cd91bc447",
+    "name": "Grazil Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "7381de14-2e26-4c15-8503-7d8cd91bc447"
+  },
+  {
+    "_id": "discogs:label:286",
+    "name": "Royal Drums",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "286"
+  },
+  {
+    "_id": "discogs:label:130153",
+    "name": "Disques Tropiques",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "130153"
+  },
+  {
+    "_id": "discogs:label:129631",
+    "name": "Drachenwerkstatt Krachpunk",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "129631"
+  },
+  {
+    "_id": "discogs:label:137287",
+    "name": "Sulphur Sonic",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "137287"
+  },
+  {
+    "_id": "discogs:label:792915",
+    "name": "Object Relations",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "792915"
+  },
+  {
+    "_id": "musicbrainz:release:95d533fd-9ef7-4776-bb02-c82e846992bd#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "discogs:label:279999",
+    "name": "Souls Of Underworld Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "279999"
+  },
+  {
+    "_id": "discogs:label:2396650",
+    "name": "Noche Afrodelica Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2396650"
+  },
+  {
+    "_id": "discogs:label:1739283",
+    "name": "Die Welt Gehört Uns Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1739283"
+  },
+  {
+    "_id": "discogs:label:292192",
+    "name": "Dischi Vogue",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "292192"
+  },
+  {
+    "_id": "discogs:label:1601231",
+    "name": "Bon Vivant Ltd.",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1601231"
+  },
+  {
+    "_id": "musicbrainz:label:412f08ad-8888-42b5-a98a-1ae1f21e1a2c",
+    "name": "Off Cloud Nine Label",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "412f08ad-8888-42b5-a98a-1ae1f21e1a2c"
+  },
+  {
+    "_id": "discogs:label:302214",
+    "name": "The Library Of Congress",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "302214"
+  },
+  {
+    "_id": "musicbrainz:label:c513ee82-1726-48be-becf-5894c3f527e6",
+    "name": "PIV",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "c513ee82-1726-48be-becf-5894c3f527e6"
+  },
+  {
+    "_id": "discogs:label:193924",
+    "name": "Number Of The Beast Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "193924"
+  },
+  {
+    "_id": "discogs:label:1055998",
+    "name": "Swing 6",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1055998"
+  },
+  {
+    "_id": "discogs:label:243569",
+    "name": "Volta Records (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "243569"
+  },
+  {
+    "_id": "musicbrainz:label:f7cf5ca9-675d-4443-b2dd-429ccffefc8e",
+    "name": "PMB Music",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "f7cf5ca9-675d-4443-b2dd-429ccffefc8e"
+  },
+  {
+    "_id": "discogs:label:147987",
+    "name": "United Dairies (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "147987"
+  },
+  {
+    "_id": "discogs:label:2012832",
+    "name": "Blowtorch records (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2012832"
+  },
+  {
+    "_id": "musicbrainz:label:96b14d74-f00c-4d2b-a113-e0c87c966d76",
+    "name": "River Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "96b14d74-f00c-4d2b-a113-e0c87c966d76"
+  },
+  {
+    "_id": "discogs:label:196414",
+    "name": "Sharkcore Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "196414"
+  },
+  {
+    "_id": "discogs:label:1900135",
+    "name": "Cliché Records (4)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1900135"
+  },
+  {
+    "_id": "discogs:label:450757",
+    "name": "Audiotuotanto Oy",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "450757"
+  },
+  {
+    "_id": "discogs:label:120906",
+    "name": "Dark Road Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "120906"
+  },
+  {
+    "_id": "discogs:label:318227",
+    "name": "Powder & Louder",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "318227"
+  },
+  {
+    "_id": "discogs:label:148426",
+    "name": "Disque Dan's",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "148426"
+  },
+  {
+    "_id": "discogs:label:180213",
+    "name": "Djamoul Production",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "180213"
+  },
+  {
+    "_id": "discogs:label:1180245",
+    "name": "Limited Access",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1180245"
+  },
+  {
+    "_id": "discogs:label:556512",
+    "name": "Dem Bones Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "556512"
+  },
+  {
+    "_id": "discogs:label:476906",
+    "name": "Circle Production",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "476906"
+  },
+  {
+    "_id": "discogs:label:1532634",
+    "name": "Hurry Records (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1532634"
+  },
+  {
+    "_id": "discogs:label:77478",
+    "name": "Dogma Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "77478"
+  },
+  {
+    "_id": "discogs:label:316864",
+    "name": "Peer Southern Productions",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "316864"
+  },
+  {
+    "_id": "discogs:label:1126831",
+    "name": "Goasco Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1126831"
+  },
+  {
+    "_id": "discogs:label:1717743",
+    "name": "Furinyaki Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1717743"
+  },
+  {
+    "_id": "discogs:label:1055775",
+    "name": "Pureline Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1055775"
+  },
+  {
+    "_id": "discogs:label:605649",
+    "name": "Iron Dubz",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "605649"
+  },
+  {
+    "_id": "discogs:label:1604143",
+    "name": "Not On Label (Mood Sellers Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1604143"
+  },
+  {
+    "_id": "discogs:label:104271",
+    "name": "Marginal Face Production",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "104271"
+  },
+  {
+    "_id": "discogs:label:13570",
+    "name": "Superstud Recordings",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "13570"
+  },
+  {
+    "_id": "discogs:label:198601",
+    "name": "Future (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "198601"
+  },
+  {
+    "_id": "discogs:label:4558149",
+    "name": "ZSENGÉLŐ CAFÉ",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4558149"
+  },
+  {
+    "_id": "musicbrainz:label:61a2ade5-0d5f-406d-8162-4f55cae3edc8",
+    "name": "Houseum Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "61a2ade5-0d5f-406d-8162-4f55cae3edc8"
+  },
+  {
+    "_id": "discogs:label:331746",
+    "name": "Sonic Rendezvous DCM BV",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "331746"
+  },
+  {
+    "_id": "discogs:label:34682",
+    "name": "Rosa Honung Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "34682"
+  },
+  {
+    "_id": "discogs:label:746518",
+    "name": "Age Crisis Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "746518"
+  },
+  {
+    "_id": "discogs:label:551913",
+    "name": "Guns Of La Garonne",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "551913"
+  },
+  {
+    "_id": "discogs:label:733822",
+    "name": "Europhon (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "733822"
+  },
+  {
+    "_id": "discogs:label:614171",
+    "name": "Alto Edition",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "614171"
+  },
+  {
+    "_id": "discogs:label:779372",
+    "name": "Injustice Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "779372"
+  },
+  {
+    "_id": "discogs:label:625584",
+    "name": "Das Zeughaus",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "625584"
+  },
+  {
+    "_id": "musicbrainz:label:0b2518c9-1dda-4f77-9fec-4f269b46bc0c",
+    "name": "Headline",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "0b2518c9-1dda-4f77-9fec-4f269b46bc0c"
+  },
+  {
+    "_id": "discogs:label:53130",
+    "name": "Mind Control (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "53130"
+  },
+  {
+    "_id": "discogs:label:1045314",
+    "name": "Mangiadisco",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1045314"
+  },
+  {
+    "_id": "discogs:label:65287",
+    "name": "MAKRO Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "65287"
+  },
+  {
+    "_id": "discogs:label:1630722",
+    "name": "Tasty Treats Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1630722"
+  },
+  {
+    "_id": "discogs:label:717936",
+    "name": "Disque Eden",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "717936"
+  },
+  {
+    "_id": "discogs:label:1717387",
+    "name": "Music For Movies (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1717387"
+  },
+  {
+    "_id": "discogs:label:364343",
+    "name": "Cornelsen-Velhagen & Klasing",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "364343"
+  },
+  {
+    "_id": "discogs:label:1101322",
+    "name": "Yetagain",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1101322"
+  },
+  {
+    "_id": "musicbrainz:label:4871cb87-9b82-4109-baaf-38ff34c96823",
+    "name": "Discos Pinya",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "4871cb87-9b82-4109-baaf-38ff34c96823"
+  },
+  {
+    "_id": "discogs:label:104851",
+    "name": "COrneMUse",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "104851"
+  },
+  {
+    "_id": "discogs:label:336579",
+    "name": "Not On Label (Slums Attack)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "336579"
+  },
+  {
+    "_id": "musicbrainz:label:444b564f-03a7-47d6-a787-23ba5939f0c6",
+    "name": "Tænia Solium",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "444b564f-03a7-47d6-a787-23ba5939f0c6"
+  },
+  {
+    "_id": "musicbrainz:label:532ea38a-4325-4301-a046-401260a88f1c",
+    "name": "Testimony Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "532ea38a-4325-4301-a046-401260a88f1c"
+  },
+  {
+    "_id": "discogs:label:1549776",
+    "name": "Darkroom Debuts",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1549776"
+  },
+  {
+    "_id": "discogs:label:688016",
+    "name": "Tinfoil",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "688016"
+  },
+  {
+    "_id": "discogs:label:227431",
+    "name": "Georges Sevele - Branché",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "227431"
+  },
+  {
+    "_id": "musicbrainz:release:54465d78-7206-4533-a51c-804214bfdfb7#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "discogs:label:1072313",
+    "name": "Anna & Atsu Production",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1072313"
+  },
+  {
+    "_id": "discogs:label:2565154",
+    "name": "Faith In Truth",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2565154"
+  },
+  {
+    "_id": "musicbrainz:release:6ed1c563-e82f-4584-a82b-71132d640803#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "discogs:label:910771",
+    "name": "Osmium Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "910771"
+  },
+  {
+    "_id": "discogs:label:1480425",
+    "name": "Spinda Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1480425"
+  },
+  {
+    "_id": "discogs:label:34951",
+    "name": "Infinity Records (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "34951"
+  },
+  {
+    "_id": "discogs:label:314134",
+    "name": "World Attractions Ltd",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "314134"
+  },
+  {
+    "_id": "discogs:label:59389",
+    "name": "Nophono",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "59389"
+  },
+  {
+    "_id": "discogs:label:559342",
+    "name": "Royal (7)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "559342"
+  },
+  {
+    "_id": "discogs:label:130972",
+    "name": "TourGuignonne",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "130972"
+  },
+  {
+    "_id": "discogs:label:95465",
+    "name": "Mister X Produzioni",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "95465"
+  },
+  {
+    "_id": "discogs:label:572493",
+    "name": "ITT Austria",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "572493"
+  },
+  {
+    "_id": "discogs:label:780667",
+    "name": "Airforce1 Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "780667"
+  },
+  {
+    "_id": "musicbrainz:label:0efbff2c-58bc-4ee7-bd54-351a6b18afc7",
+    "name": "shhpuma",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "0efbff2c-58bc-4ee7-bd54-351a6b18afc7"
+  },
+  {
+    "_id": "discogs:label:167791",
+    "name": "Rapublik Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "167791"
+  },
+  {
+    "_id": "musicbrainz:label:286c7ac6-9018-4565-a26d-e5000d5d0b72",
+    "name": "Robot Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "286c7ac6-9018-4565-a26d-e5000d5d0b72"
+  },
+  {
+    "_id": "musicbrainz:label:e8af3afa-cff6-48a2-855b-b3f15af1919b",
+    "name": "TPE-Productions",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "e8af3afa-cff6-48a2-855b-b3f15af1919b"
+  },
+  {
+    "_id": "discogs:label:4490236",
+    "name": "Not On Label (Paulinho Lêmos Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4490236"
+  },
+  {
+    "_id": "discogs:label:6440",
+    "name": "Elastic",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "6440"
+  },
+  {
+    "_id": "discogs:label:566230",
+    "name": "Undergroundtekno",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "566230"
+  },
+  {
+    "_id": "discogs:label:489568",
+    "name": "[ZiK']",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "489568"
+  },
+  {
+    "_id": "discogs:label:1689882",
+    "name": "GS&S",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1689882"
+  },
+  {
+    "_id": "discogs:label:935884",
+    "name": "Forces Of Ghetto Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "935884"
+  },
+  {
+    "_id": "musicbrainz:label:3fa554d8-32ea-46b2-875d-9211cbe59d61",
+    "name": "Barsa Promociones",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "3fa554d8-32ea-46b2-875d-9211cbe59d61"
+  },
+  {
+    "_id": "discogs:label:1575704",
+    "name": "AMGUN",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1575704"
+  },
+  {
+    "_id": "discogs:label:203171",
+    "name": "Born2Grill",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "203171"
+  },
+  {
+    "_id": "discogs:label:1852538",
+    "name": "Not On Label (Premier (4) Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1852538"
+  },
+  {
+    "_id": "discogs:label:95285",
+    "name": "Milord Music",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "95285"
+  },
+  {
+    "_id": "discogs:label:2914448",
+    "name": "At-Swim-Two-Birds Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2914448"
+  },
+  {
+    "_id": "discogs:label:174633",
+    "name": "Mastro Titta Produzioni",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "174633"
+  },
+  {
+    "_id": "discogs:label:900962",
+    "name": "Theater am Goetheplatz, Bremen",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "900962"
+  },
+  {
+    "_id": "discogs:label:113385",
+    "name": "Meldor",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "113385"
+  },
+  {
+    "_id": "musicbrainz:label:9c7405b5-f45e-4b0e-b031-53bf56c3d830",
+    "name": "Impetus Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "9c7405b5-f45e-4b0e-b031-53bf56c3d830"
+  },
+  {
+    "_id": "musicbrainz:label:31d22d34-9e5d-4192-9b58-677423d9c44b",
+    "name": "Backyard Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "31d22d34-9e5d-4192-9b58-677423d9c44b"
+  },
+  {
+    "_id": "discogs:label:256275",
+    "name": "Jalons De La Musique Sacrée",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "256275"
+  },
+  {
+    "_id": "discogs:label:1907147",
+    "name": "Not On Label (Tristan Garner Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1907147"
+  },
+  {
+    "_id": "musicbrainz:release:95ba795e-b1b0-4c91-b589-f2e4a0f0069d#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "discogs:label:2473",
+    "name": "Pimento",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2473"
+  },
+  {
+    "_id": "musicbrainz:label:7605e8ea-9a98-4025-bc42-ba19735a0cc7",
+    "name": "P∴C∴P∴ Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "7605e8ea-9a98-4025-bc42-ba19735a0cc7"
+  },
+  {
+    "_id": "musicbrainz:label:32401bee-ae52-4a4c-bd72-f907b55a71ee",
+    "name": "Self Immolation",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "32401bee-ae52-4a4c-bd72-f907b55a71ee"
+  },
+  {
+    "_id": "musicbrainz:label:4020dd2e-5522-44ee-a52e-180adf3c9bdb",
+    "name": "Phone Traxxx",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "4020dd2e-5522-44ee-a52e-180adf3c9bdb"
+  },
+  {
+    "_id": "discogs:label:40084",
+    "name": "Big Body Parts",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "40084"
+  },
+  {
+    "_id": "discogs:label:1821487",
+    "name": "Fort (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1821487"
+  },
+  {
+    "_id": "discogs:label:596886",
+    "name": "Not On Label (Herr Griner Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "596886"
+  },
+  {
+    "_id": "discogs:label:1405280",
+    "name": "Not On Label (Cruor Hilla Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1405280"
+  },
+  {
+    "_id": "discogs:label:457035",
+    "name": "Disques BS",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "457035"
+  },
+  {
+    "_id": "discogs:label:1454318",
+    "name": "Hemmets Veckotidning",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1454318"
+  },
+  {
+    "_id": "discogs:label:1066903",
+    "name": "Delta Monde Musique",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1066903"
+  },
+  {
+    "_id": "discogs:label:2213566",
+    "name": "Turbocharger International",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2213566"
+  },
+  {
+    "_id": "musicbrainz:label:d72d7f2a-ce00-4e3a-a4c2-1bba89dda206",
+    "name": "Disco Mabele",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "d72d7f2a-ce00-4e3a-a4c2-1bba89dda206"
+  },
+  {
+    "_id": "discogs:label:713010",
+    "name": "SamhällsGemenskap",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "713010"
+  },
+  {
+    "_id": "musicbrainz:label:6c78ade7-9a97-4efc-8ed0-78092841b8a1",
+    "name": "Light House Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "6c78ade7-9a97-4efc-8ed0-78092841b8a1"
+  },
+  {
+    "_id": "discogs:label:194373",
+    "name": "D.B. Productions",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "194373"
+  },
+  {
+    "_id": "musicbrainz:label:abb758f4-4817-49d3-9360-f950c231520c",
+    "name": "Terra-Ton",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "abb758f4-4817-49d3-9360-f950c231520c"
+  },
+  {
+    "_id": "discogs:label:620052",
+    "name": "Panoramic (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "620052"
+  },
+  {
+    "_id": "musicbrainz:label:b0964ec3-3672-4dfe-ac94-eba7a13e4e25",
+    "name": "de Rap Winkel Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "b0964ec3-3672-4dfe-ac94-eba7a13e4e25"
+  },
+  {
+    "_id": "discogs:label:4294192",
+    "name": "Cero Negativo",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4294192"
+  },
+  {
+    "_id": "discogs:label:2052697",
+    "name": "Baïkal Productions",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2052697"
+  },
+  {
+    "_id": "discogs:label:2350894",
+    "name": "Not On Label (Don Joaquin Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2350894"
+  },
+  {
+    "_id": "discogs:label:2325241",
+    "name": "Cyprus Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2325241"
+  },
+  {
+    "_id": "musicbrainz:release:fd0d34e3-22a1-4751-8870-eee736fa989a#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "discogs:label:1741320",
+    "name": "Snapshot Productions (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1741320"
+  },
+  {
+    "_id": "discogs:label:188833",
+    "name": "Kick Rock",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "188833"
+  },
+  {
+    "_id": "musicbrainz:label:2d66ef23-f65f-4847-beb3-96e9c54ef4a9",
+    "name": "UN-Platte",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "2d66ef23-f65f-4847-beb3-96e9c54ef4a9"
+  },
+  {
+    "_id": "discogs:label:483271",
+    "name": "Buscemi Record",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "483271"
+  },
+  {
+    "_id": "discogs:label:1622943",
+    "name": "Kow",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1622943"
+  },
+  {
+    "_id": "discogs:label:101908",
+    "name": "4Elements Recordings",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "101908"
+  },
+  {
+    "_id": "discogs:label:1721379",
+    "name": "Wikings Inn",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1721379"
+  },
+  {
+    "_id": "musicbrainz:label:2cf909a6-a2e8-47ec-bef4-11c86880da08",
+    "name": "RoXour",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "2cf909a6-a2e8-47ec-bef4-11c86880da08"
+  },
+  {
+    "_id": "discogs:label:12382",
+    "name": "Atcha Recordings",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "12382"
+  },
+  {
+    "_id": "discogs:label:1411662",
+    "name": "Grooves Of Fury",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1411662"
+  },
+  {
+    "_id": "musicbrainz:label:86518838-037b-4eba-8e4f-5af527c54d1e",
+    "name": "A. Decap-Sound",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "86518838-037b-4eba-8e4f-5af527c54d1e"
+  },
+  {
+    "_id": "discogs:label:82057",
+    "name": "Vista",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "82057"
+  },
+  {
+    "_id": "discogs:label:3715650",
+    "name": "Winklers Verlag",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3715650"
+  },
+  {
+    "_id": "discogs:label:11371",
+    "name": "Shortcut Recordings",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "11371"
+  },
+  {
+    "_id": "discogs:label:4539144",
+    "name": "NAPA",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4539144"
+  },
+  {
+    "_id": "discogs:label:1580358",
+    "name": "Beat Down",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1580358"
+  },
+  {
+    "_id": "discogs:label:472447",
+    "name": "Well All Right Music Co",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "472447"
+  },
+  {
+    "_id": "discogs:label:525686",
+    "name": "Tartak Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "525686"
+  },
+  {
+    "_id": "discogs:label:1593747",
+    "name": "Not On Label (Albinö Rhino Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1593747"
+  },
+  {
+    "_id": "discogs:label:4625253",
+    "name": "Not On Label (Pifou (2) Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4625253"
+  },
+  {
+    "_id": "discogs:label:700574",
+    "name": "Freebase Records (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "700574"
+  },
+  {
+    "_id": "discogs:label:165179",
+    "name": "Dreft",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "165179"
+  },
+  {
+    "_id": "discogs:label:1767240",
+    "name": "Frikyrkliga Filmbyrån",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1767240"
+  },
+  {
+    "_id": "discogs:label:3812",
+    "name": "Choice House",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3812"
+  },
+  {
+    "_id": "musicbrainz:label:08fd303d-53e3-4f6b-9821-c47d956628bf",
+    "name": "Shadow Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "08fd303d-53e3-4f6b-9821-c47d956628bf"
+  },
+  {
+    "_id": "discogs:label:1605955",
+    "name": "Nantes musique",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1605955"
+  },
+  {
+    "_id": "discogs:label:753681",
+    "name": "Seacrest Oy",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "753681"
+  },
+  {
+    "_id": "discogs:label:229926",
+    "name": "Chocolate LTD",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "229926"
+  },
+  {
+    "_id": "discogs:label:1343218",
+    "name": "Vampire (4)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1343218"
+  },
+  {
+    "_id": "discogs:label:86926",
+    "name": "Genou System",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "86926"
+  },
+  {
+    "_id": "discogs:label:752371",
+    "name": "How Sweet The Sound Music Sweden AB",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "752371"
+  },
+  {
+    "_id": "discogs:label:740555",
+    "name": "BMM Record",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "740555"
+  },
+  {
+    "_id": "discogs:label:2055559",
+    "name": "Kettu-Tuotanto",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2055559"
+  },
+  {
+    "_id": "discogs:label:799825",
+    "name": "Eken Cup",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "799825"
+  },
+  {
+    "_id": "discogs:label:1476477",
+    "name": "Am Hi.fi Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1476477"
+  },
+  {
+    "_id": "discogs:label:87556",
+    "name": "Back And For Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "87556"
+  },
+  {
+    "_id": "discogs:label:883900",
+    "name": "Jean Gillis",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "883900"
+  },
+  {
+    "_id": "discogs:label:185748",
+    "name": "Disques Tromblas",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "185748"
+  },
+  {
+    "_id": "discogs:label:1054029",
+    "name": "Greentown Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1054029"
+  },
+  {
+    "_id": "discogs:label:1355122",
+    "name": "Almquist & Wiksell Läromedel AB",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1355122"
+  },
+  {
+    "_id": "discogs:label:640656",
+    "name": "Cherrypopper Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "640656"
+  },
+  {
+    "_id": "discogs:label:282506",
+    "name": "Izarra",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "282506"
+  },
+  {
+    "_id": "musicbrainz:label:089029cf-47ba-4078-ab79-19dca3114f94",
+    "name": "Sauvage Musique",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "089029cf-47ba-4078-ab79-19dca3114f94"
+  },
+  {
+    "_id": "discogs:label:1485842",
+    "name": "Muziekhoekje",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1485842"
+  },
+  {
+    "_id": "musicbrainz:label:1cfbd398-1035-4fb6-babc-a201f7aead48",
+    "name": "Mode Grande Diffusion",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "1cfbd398-1035-4fb6-babc-a201f7aead48"
+  },
+  {
+    "_id": "discogs:label:1026858",
+    "name": "Entez Anomicos",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1026858"
+  },
+  {
+    "_id": "discogs:label:14630",
+    "name": "ERC Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "14630"
+  },
+  {
+    "_id": "musicbrainz:label:bcc3cf29-4a83-4614-95e0-c095433e8ca0",
+    "name": "Gynoid Limited",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "bcc3cf29-4a83-4614-95e0-c095433e8ca0"
+  },
+  {
+    "_id": "discogs:label:152951",
+    "name": "Twisted Justice",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "152951"
+  },
+  {
+    "_id": "musicbrainz:label:088f3ac5-ada2-457a-b5f1-0769761bef82",
+    "name": "Arbetarnas Bildningsförbund",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "088f3ac5-ada2-457a-b5f1-0769761bef82"
+  },
+  {
+    "_id": "discogs:label:923750",
+    "name": "Erdkugel Recordings",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "923750"
+  },
+  {
+    "_id": "discogs:label:2171167",
+    "name": "Piromanus Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2171167"
+  },
+  {
+    "_id": "musicbrainz:label:fce0212e-b76f-4388-b8e6-1a89536640d3",
+    "name": "Terminal Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "fce0212e-b76f-4388-b8e6-1a89536640d3"
+  },
+  {
+    "_id": "discogs:label:2179246",
+    "name": "Sad React Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2179246"
+  },
+  {
+    "_id": "discogs:label:3847121",
+    "name": "Not On Label (The Rats (13) Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3847121"
+  },
+  {
+    "_id": "musicbrainz:label:89245633-246d-4789-96f3-884506f72283",
+    "name": "Jumpstylerz",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "89245633-246d-4789-96f3-884506f72283"
+  },
+  {
+    "_id": "discogs:label:426283",
+    "name": "FakeHunters",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "426283"
+  },
+  {
+    "_id": "musicbrainz:label:aa798976-6c91-41c4-a475-8b4bbfd7c3da",
+    "name": "YoY",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "aa798976-6c91-41c4-a475-8b4bbfd7c3da"
+  },
+  {
+    "_id": "discogs:label:862541",
+    "name": "Autoproduzioni Anti Atomiche!",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "862541"
+  },
+  {
+    "_id": "musicbrainz:label:cb27b1dd-c203-4da4-a3f3-33ef9e1f89bc",
+    "name": "Attack Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "cb27b1dd-c203-4da4-a3f3-33ef9e1f89bc"
+  },
+  {
+    "_id": "discogs:label:2272",
+    "name": "Sellwell Productions",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2272"
+  },
+  {
+    "_id": "discogs:label:2347708",
+    "name": "Retroparade",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2347708"
+  },
+  {
+    "_id": "discogs:label:525603",
+    "name": "Bund Der Eghalanda Gmoin E.V.",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "525603"
+  },
+  {
+    "_id": "discogs:label:487584",
+    "name": "Mama Records (5)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "487584"
+  },
+  {
+    "_id": "discogs:label:192570",
+    "name": "Libreria Editrice Vaticana",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "192570"
+  },
+  {
+    "_id": "discogs:label:1648385",
+    "name": "Stone Music (4)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1648385"
+  },
+  {
+    "_id": "discogs:label:4492906",
+    "name": "Not On Label (Gruppe Schal Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4492906"
+  },
+  {
+    "_id": "discogs:label:86613",
+    "name": "Bang Records (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "86613"
+  },
+  {
+    "_id": "discogs:label:1046109",
+    "name": "Rectum Records (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1046109"
+  },
+  {
+    "_id": "discogs:label:4565031",
+    "name": "Not On Label (Midva Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4565031"
+  },
+  {
+    "_id": "discogs:label:259318",
+    "name": "POSTMUSIC",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "259318"
+  },
+  {
+    "_id": "discogs:label:161468",
+    "name": "Classic Grooves",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "161468"
+  },
+  {
+    "_id": "discogs:label:79024",
+    "name": "Magnetic Records (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "79024"
+  },
+  {
+    "_id": "discogs:label:46946",
+    "name": "Austrocore Productions",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "46946"
+  },
+  {
+    "_id": "discogs:label:19107",
+    "name": "Putovski",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "19107"
+  },
+  {
+    "_id": "discogs:label:148502",
+    "name": "Metronome Juwel",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "148502"
+  },
+  {
+    "_id": "discogs:label:864448",
+    "name": "Memory Music (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "864448"
+  },
+  {
+    "_id": "discogs:label:173434",
+    "name": "Mundo Novo",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "173434"
+  },
+  {
+    "_id": "discogs:label:114526",
+    "name": "Despotz Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "114526"
+  },
+  {
+    "_id": "discogs:label:696519",
+    "name": "Υπουργείο Πολιτισμού Και Επιστημών",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "696519"
+  },
+  {
+    "_id": "discogs:label:426563",
+    "name": "Corrosive Productions",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "426563"
+  },
+  {
+    "_id": "musicbrainz:label:09fd5ac4-ab63-424e-9db3-05da914b5115",
+    "name": "Rebel Up!",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "09fd5ac4-ab63-424e-9db3-05da914b5115"
+  },
+  {
+    "_id": "musicbrainz:label:409e94f3-9a1f-40a6-9157-505e11d40b34",
+    "name": "Smokin System Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "409e94f3-9a1f-40a6-9157-505e11d40b34"
+  },
+  {
+    "_id": "musicbrainz:label:70386258-216d-4037-879b-0b2a8cdeaa2c",
+    "name": "Club National du Disque",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "70386258-216d-4037-879b-0b2a8cdeaa2c"
+  },
+  {
+    "_id": "discogs:label:1371922",
+    "name": "The Cortina Collective",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1371922"
+  },
+  {
+    "_id": "discogs:label:71194",
+    "name": "bzoing",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "71194"
+  },
+  {
+    "_id": "discogs:label:78431",
+    "name": "33rpm Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "78431"
+  },
+  {
+    "_id": "musicbrainz:label:921e1d2d-7034-4df3-b781-1e9075c9d894",
+    "name": "Klassisk Ära",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "921e1d2d-7034-4df3-b781-1e9075c9d894"
+  },
+  {
+    "_id": "discogs:label:33958",
+    "name": "Copenhagen Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "33958"
+  },
+  {
+    "_id": "discogs:label:806697",
+    "name": "Score Records (7)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "806697"
+  },
+  {
+    "_id": "discogs:label:1743806",
+    "name": "Rawbeats Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1743806"
+  },
+  {
+    "_id": "discogs:label:120551",
+    "name": "CRD Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "120551"
+  },
+  {
+    "_id": "discogs:label:471313",
+    "name": "Rat Records (11)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "471313"
+  },
+  {
+    "_id": "musicbrainz:label:be14aa98-403a-4337-8a1e-d104b90d4f3c",
+    "name": "Tuff Gong",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "be14aa98-403a-4337-8a1e-d104b90d4f3c"
+  },
+  {
+    "_id": "discogs:label:43329",
+    "name": "Titbit Music",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "43329"
+  },
+  {
+    "_id": "discogs:label:54516",
+    "name": "Kaleidoscope Records Limited",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "54516"
+  },
+  {
+    "_id": "discogs:label:89863",
+    "name": "Isitluv",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "89863"
+  },
+  {
+    "_id": "musicbrainz:label:f22ba3d9-2163-46b6-be98-d7d4114c057e",
+    "name": "Vinylstore.gr",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "f22ba3d9-2163-46b6-be98-d7d4114c057e"
+  },
+  {
+    "_id": "discogs:label:564",
+    "name": "Question",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "564"
+  },
+  {
+    "_id": "discogs:label:130112",
+    "name": "Prof-Art",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "130112"
+  },
+  {
+    "_id": "discogs:label:212490",
+    "name": "INaudible (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "212490"
+  },
+  {
+    "_id": "discogs:label:83380",
+    "name": "Trip",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "83380"
+  },
+  {
+    "_id": "musicbrainz:label:e6996954-b5c8-4c23-9c99-95f4fa25ffa5",
+    "name": "Tooney Loons Publishing",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "e6996954-b5c8-4c23-9c99-95f4fa25ffa5"
+  },
+  {
+    "_id": "discogs:label:25431",
+    "name": "Rustblade",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "25431"
+  },
+  {
+    "_id": "discogs:label:74805",
+    "name": "Bang Gang 12 Inches",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "74805"
+  },
+  {
+    "_id": "discogs:label:246615",
+    "name": "Cityrat Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "246615"
+  },
+  {
+    "_id": "discogs:label:2112247",
+    "name": "Not On Label (Porte 53 Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2112247"
+  },
+  {
+    "_id": "musicbrainz:label:c51574dc-751e-4989-80d9-979a006a8da4",
+    "name": "Tigers & Tomatoes",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "c51574dc-751e-4989-80d9-979a006a8da4"
+  },
+  {
+    "_id": "discogs:label:73125",
+    "name": "XYZ Music",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "73125"
+  },
+  {
+    "_id": "discogs:label:921861",
+    "name": "Bel-Air Glamour Records / The Vinyl Factory",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "921861"
+  },
+  {
+    "_id": "discogs:label:484318",
+    "name": "Europäischer Phonoklub",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "484318"
+  },
+  {
+    "_id": "discogs:label:816469",
+    "name": "Neo Records (8)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "816469"
+  },
+  {
+    "_id": "musicbrainz:label:0ffb6ee5-a2f5-48d5-95c2-a339f30f7b28",
+    "name": "Bloodshed666 Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "0ffb6ee5-a2f5-48d5-95c2-a339f30f7b28"
+  },
+  {
+    "_id": "discogs:label:1041418",
+    "name": "Not On Label (Bonne Aparte Self-Released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1041418"
+  },
+  {
+    "_id": "discogs:label:617655",
+    "name": "Stare Dobre Małżeństwo",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "617655"
+  },
+  {
+    "_id": "discogs:label:706711",
+    "name": "Rangers",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "706711"
+  },
+  {
+    "_id": "musicbrainz:label:48119a26-66a9-406d-8d20-3d9b83875326",
+    "name": "Countdown 2000",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "48119a26-66a9-406d-8d20-3d9b83875326"
+  },
+  {
+    "_id": "discogs:label:4484437",
+    "name": "Patris Verlag",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4484437"
+  },
+  {
+    "_id": "discogs:label:664196",
+    "name": "Editions Berbères",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "664196"
+  },
+  {
+    "_id": "discogs:label:104555",
+    "name": "Soul Posters",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "104555"
+  },
+  {
+    "_id": "discogs:label:234346",
+    "name": "Dirty Old Man Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "234346"
+  },
+  {
+    "_id": "musicbrainz:release:078b8033-d842-40f4-8622-3ef5c36f406c#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "discogs:label:3395191",
+    "name": "Exit Does Not Exist Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3395191"
+  },
+  {
+    "_id": "discogs:label:137578",
+    "name": "JMP",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "137578"
+  },
+  {
+    "_id": "discogs:label:1087416",
+    "name": "Raretone (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1087416"
+  },
+  {
+    "_id": "discogs:label:784289",
+    "name": "la entropia grabaciones",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "784289"
+  },
+  {
+    "_id": "musicbrainz:label:888d6737-4230-403e-a577-38d80bf1dd83",
+    "name": "AEDO",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "888d6737-4230-403e-a577-38d80bf1dd83"
+  },
+  {
+    "_id": "musicbrainz:label:81a50f10-99a1-4773-845b-5941dd733b0a",
+    "name": "Flower Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "81a50f10-99a1-4773-845b-5941dd733b0a"
+  },
+  {
+    "_id": "discogs:label:85648",
+    "name": "White Label (6)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "85648"
+  },
+  {
+    "_id": "musicbrainz:label:8d2e0dc4-4395-4448-a068-d238a366a93f",
+    "name": "Les Délires De J & B",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "8d2e0dc4-4395-4448-a068-d238a366a93f"
+  },
+  {
+    "_id": "discogs:label:3709056",
+    "name": "Why We Sing",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3709056"
+  },
+  {
+    "_id": "discogs:label:311408",
+    "name": "G Records (8)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "311408"
+  },
+  {
+    "_id": "musicbrainz:label:60ecfd07-3a04-4c45-8934-ba23fcf36092",
+    "name": "Love Ghoul Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "60ecfd07-3a04-4c45-8934-ba23fcf36092"
+  },
+  {
+    "_id": "musicbrainz:label:2a63055d-bb5e-42b5-8861-12c37d7353e1",
+    "name": "Studio 1",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "2a63055d-bb5e-42b5-8861-12c37d7353e1"
+  },
+  {
+    "_id": "discogs:label:123500",
+    "name": "Tribecore Fighters",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "123500"
+  },
+  {
+    "_id": "discogs:label:60957",
+    "name": "Monarch Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "60957"
+  },
+  {
+    "_id": "discogs:label:1652938",
+    "name": "Helmer",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1652938"
+  },
+  {
+    "_id": "discogs:label:305204",
+    "name": "Tejo",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "305204"
+  },
+  {
+    "_id": "discogs:label:871179",
+    "name": "Altar Records (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "871179"
+  },
+  {
+    "_id": "discogs:label:53892",
+    "name": "X-On Medien",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "53892"
+  },
+  {
+    "_id": "discogs:label:145518",
+    "name": "XDOX",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "145518"
+  },
+  {
+    "_id": "discogs:label:829436",
+    "name": "Voices Voices",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "829436"
+  },
+  {
+    "_id": "discogs:label:148023",
+    "name": "Breakin' Records (4)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "148023"
+  },
+  {
+    "_id": "musicbrainz:release:c4111837-c5cf-4a7d-9e26-398054eae237#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "discogs:label:4718796",
+    "name": "Mind Rays",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4718796"
+  },
+  {
+    "_id": "discogs:label:823103",
+    "name": "Unsere Kleine Welt (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "823103"
+  },
+  {
+    "_id": "discogs:label:3884094",
+    "name": "Kaleko Soinuak Kaleak Astintzen",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3884094"
+  },
+  {
+    "_id": "discogs:label:6056",
+    "name": "Uptide Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "6056"
+  },
+  {
+    "_id": "discogs:label:541691",
+    "name": "Kingsize (4)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "541691"
+  },
+  {
+    "_id": "discogs:label:1710199",
+    "name": "Profil (9)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1710199"
+  },
+  {
+    "_id": "discogs:label:4552689",
+    "name": "Sensitive Records (7)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4552689"
+  },
+  {
+    "_id": "discogs:label:54083",
+    "name": "Ipnotika Pump",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "54083"
+  },
+  {
+    "_id": "discogs:label:183140",
+    "name": "Not On Label (Xymox Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "183140"
+  },
+  {
+    "_id": "musicbrainz:label:e8261a89-4ed5-469b-8359-d5c10b503284",
+    "name": "Zeitgeist",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "e8261a89-4ed5-469b-8359-d5c10b503284"
+  },
+  {
+    "_id": "musicbrainz:label:9511bf58-fcdb-4733-a229-2ec8419e7913",
+    "name": "Old Europa Cafe",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "9511bf58-fcdb-4733-a229-2ec8419e7913"
+  },
+  {
+    "_id": "discogs:label:129946",
+    "name": "Fonovox",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "129946"
+  },
+  {
+    "_id": "discogs:label:112135",
+    "name": "Orange Recordings (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "112135"
+  },
+  {
+    "_id": "musicbrainz:label:8c509659-6884-4d99-9b08-f84b9d0f9df3",
+    "name": "Dubquake Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "8c509659-6884-4d99-9b08-f84b9d0f9df3"
+  },
+  {
+    "_id": "discogs:label:1128818",
+    "name": "Trata Birata",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1128818"
+  },
+  {
+    "_id": "discogs:label:145642",
+    "name": "Batty Bass",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "145642"
+  },
+  {
+    "_id": "discogs:label:1855874",
+    "name": "Not On Label (Arditi Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1855874"
+  },
+  {
+    "_id": "discogs:label:551356",
+    "name": "Pop God Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "551356"
+  },
+  {
+    "_id": "discogs:label:3426532",
+    "name": "Wittewijk Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3426532"
+  },
+  {
+    "_id": "discogs:label:59644",
+    "name": "Euros Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "59644"
+  },
+  {
+    "_id": "discogs:label:8942",
+    "name": "Start Stop Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "8942"
+  },
+  {
+    "_id": "discogs:label:851912",
+    "name": "Kontingent Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "851912"
+  },
+  {
+    "_id": "discogs:label:1977312",
+    "name": "Not On Label (Voltaica Self-Released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1977312"
+  },
+  {
+    "_id": "discogs:label:1480286",
+    "name": "Jamn Ensemble",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1480286"
+  },
+  {
+    "_id": "musicbrainz:label:61c0c88f-93b5-4a75-946b-d264f415a1dd",
+    "name": "ESP Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "61c0c88f-93b5-4a75-946b-d264f415a1dd"
+  },
+  {
+    "_id": "musicbrainz:release:193fd2a6-b0f2-4f9c-9800-78daf7348aee#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "discogs:label:1483724",
+    "name": "Rosita Records (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1483724"
+  },
+  {
+    "_id": "discogs:label:925964",
+    "name": "Shall Not Fade",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "925964"
+  },
+  {
+    "_id": "discogs:label:25327",
+    "name": "Brainshakaz",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "25327"
+  },
+  {
+    "_id": "discogs:label:635128",
+    "name": "Jet Sound Music",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "635128"
+  },
+  {
+    "_id": "discogs:label:1080828",
+    "name": "asymmetry symptom",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1080828"
+  },
+  {
+    "_id": "discogs:label:262332",
+    "name": "Verenigde Heijmans Bedrijven B.V.",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "262332"
+  },
+  {
+    "_id": "discogs:label:167974",
+    "name": "Still Muzik",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "167974"
+  },
+  {
+    "_id": "discogs:label:16606",
+    "name": "HeartPower Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "16606"
+  },
+  {
+    "_id": "musicbrainz:label:35515729-1f2c-4cc9-9390-9af2764bc56c",
+    "name": "A&M Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "35515729-1f2c-4cc9-9390-9af2764bc56c"
+  },
+  {
+    "_id": "discogs:label:213604",
+    "name": "Disco-Paic",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "213604"
+  },
+  {
+    "_id": "discogs:label:711589",
+    "name": "Wizz Music",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "711589"
+  },
+  {
+    "_id": "discogs:label:42174",
+    "name": "MN Productions",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "42174"
+  },
+  {
+    "_id": "discogs:label:845030",
+    "name": "Quadratisch Rekords",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "845030"
+  },
+  {
+    "_id": "discogs:label:1192029",
+    "name": "PantaSounds",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1192029"
+  },
+  {
+    "_id": "musicbrainz:label:71a54826-dbce-4832-a7ca-4cb8a6636f9e",
+    "name": "Creaton",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "71a54826-dbce-4832-a7ca-4cb8a6636f9e"
+  },
+  {
+    "_id": "discogs:label:31919",
+    "name": "Sign Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "31919"
+  },
+  {
+    "_id": "discogs:label:778173",
+    "name": "Sana Ja Sävel",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "778173"
+  },
+  {
+    "_id": "discogs:label:2781188",
+    "name": "Nüwa Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2781188"
+  },
+  {
+    "_id": "discogs:label:1465990",
+    "name": "Herrenhäuser",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1465990"
+  },
+  {
+    "_id": "musicbrainz:label:92118dfe-4bf4-4156-86d3-1c5e6b6ea84a",
+    "name": "Hola Pola",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "92118dfe-4bf4-4156-86d3-1c5e6b6ea84a"
+  },
+  {
+    "_id": "discogs:label:316250",
+    "name": "P.E.S.",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "316250"
+  },
+  {
+    "_id": "discogs:label:6884",
+    "name": "Alluv Recordings",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "6884"
+  },
+  {
+    "_id": "discogs:label:1193734",
+    "name": "Arte (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1193734"
+  },
+  {
+    "_id": "musicbrainz:label:96a1d074-5616-46a7-af3a-bb1f8da119cb",
+    "name": "Edition Société",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "96a1d074-5616-46a7-af3a-bb1f8da119cb"
+  },
+  {
+    "_id": "discogs:label:119268",
+    "name": "Liikuttaja",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "119268"
+  },
+  {
+    "_id": "discogs:label:619952",
+    "name": "Risk City Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "619952"
+  },
+  {
+    "_id": "discogs:label:650539",
+    "name": "SMU",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "650539"
+  },
+  {
+    "_id": "discogs:label:557238",
+    "name": "Himalaya (4)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "557238"
+  },
+  {
+    "_id": "discogs:label:4222697",
+    "name": "Minitrue",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4222697"
+  },
+  {
+    "_id": "discogs:label:463265",
+    "name": "Rhythmic Theory",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "463265"
+  },
+  {
+    "_id": "discogs:label:312846",
+    "name": "Enja Records Horst Weber GmbH",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "312846"
+  },
+  {
+    "_id": "discogs:label:1866768",
+    "name": "WHDProduction",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1866768"
+  },
+  {
+    "_id": "discogs:label:3338193",
+    "name": "Mint Underground Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3338193"
+  },
+  {
+    "_id": "discogs:label:414515",
+    "name": "Midland Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "414515"
+  },
+  {
+    "_id": "discogs:label:104876",
+    "name": "Justine Melody",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "104876"
+  },
+  {
+    "_id": "discogs:label:4868",
+    "name": "Raving To 6 A.M.",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4868"
+  },
+  {
+    "_id": "musicbrainz:label:0faa51d0-b6d2-4c75-a5cb-f3f511ab8008",
+    "name": "Ariete",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "0faa51d0-b6d2-4c75-a5cb-f3f511ab8008"
+  },
+  {
+    "_id": "discogs:label:427438",
+    "name": "ORF Studio Vienna",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "427438"
+  },
+  {
+    "_id": "discogs:label:3687703",
+    "name": "Production Nando Ripa",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3687703"
+  },
+  {
+    "_id": "musicbrainz:label:809bdf8c-0d27-4bcb-a254-594ba425ed8b",
+    "name": "Compagnia Nuove Indye",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "809bdf8c-0d27-4bcb-a254-594ba425ed8b"
+  },
+  {
+    "_id": "discogs:label:4287229",
+    "name": "Not On Label (Dromó Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4287229"
+  },
+  {
+    "_id": "discogs:label:1246598",
+    "name": "Notger Music",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1246598"
+  },
+  {
+    "_id": "discogs:label:2949512",
+    "name": "United - Music",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2949512"
+  },
+  {
+    "_id": "discogs:label:1244388",
+    "name": "Creacar",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1244388"
+  },
+  {
+    "_id": "musicbrainz:label:a3829325-7e59-4bbe-947e-66d1ca061428",
+    "name": "Lucky Mojo Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "a3829325-7e59-4bbe-947e-66d1ca061428"
+  },
+  {
+    "_id": "discogs:label:64279",
+    "name": "Ashandan",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "64279"
+  },
+  {
+    "_id": "discogs:label:3814852",
+    "name": "DOMU Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3814852"
+  },
+  {
+    "_id": "musicbrainz:label:50db5881-4700-4628-a081-1d4961cb4d6b",
+    "name": "Devil Records Valencia",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "50db5881-4700-4628-a081-1d4961cb4d6b"
+  },
+  {
+    "_id": "discogs:label:3620773",
+    "name": "Taka Taka",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3620773"
+  },
+  {
+    "_id": "discogs:label:2188798",
+    "name": "Dia-Dia",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2188798"
+  },
+  {
+    "_id": "discogs:label:131418",
+    "name": "Lystring",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "131418"
+  },
+  {
+    "_id": "discogs:label:408958",
+    "name": "General Bacardi Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "408958"
+  },
+  {
+    "_id": "discogs:label:1138988",
+    "name": "Dame De Cœur Productions",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1138988"
+  },
+  {
+    "_id": "discogs:label:739446",
+    "name": "Mond Musik",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "739446"
+  },
+  {
+    "_id": "discogs:label:101382",
+    "name": "Jade",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "101382"
+  },
+  {
+    "_id": "discogs:label:15294",
+    "name": "Bassic Instinct",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "15294"
+  },
+  {
+    "_id": "discogs:label:464904",
+    "name": "Free Son Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "464904"
+  },
+  {
+    "_id": "musicbrainz:label:232c72ea-8580-4dd2-92b1-a820dfe00869",
+    "name": "Information",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "232c72ea-8580-4dd2-92b1-a820dfe00869"
+  },
+  {
+    "_id": "discogs:label:94164",
+    "name": "JB Production",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "94164"
+  },
+  {
+    "_id": "discogs:label:70820",
+    "name": "Splendid Groove Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "70820"
+  },
+  {
+    "_id": "discogs:label:731929",
+    "name": "Bottle Records (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "731929"
+  },
+  {
+    "_id": "discogs:label:4111917",
+    "name": "Exuma (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4111917"
+  },
+  {
+    "_id": "discogs:label:254648",
+    "name": "Not On Label (Deutschlands Erben Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "254648"
+  },
+  {
+    "_id": "musicbrainz:label:51d44e93-e8fa-4378-8c55-159c34ac1e65",
+    "name": "Corn Dog Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "51d44e93-e8fa-4378-8c55-159c34ac1e65"
+  },
+  {
+    "_id": "musicbrainz:label:e08bdfd3-b0dd-4b14-9a40-92a881a43f4c",
+    "name": "Spitfire Music",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "e08bdfd3-b0dd-4b14-9a40-92a881a43f4c"
+  },
+  {
+    "_id": "discogs:label:444805",
+    "name": "Room",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "444805"
+  },
+  {
+    "_id": "discogs:label:101303",
+    "name": "Century 21 Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "101303"
+  },
+  {
+    "_id": "discogs:label:1528816",
+    "name": "Le Ciment",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1528816"
+  },
+  {
+    "_id": "discogs:label:498310",
+    "name": "Den Magiska Cirkeln",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "498310"
+  },
+  {
+    "_id": "discogs:label:266706",
+    "name": "Francis Dreyfus Music",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "266706"
+  },
+  {
+    "_id": "musicbrainz:label:17ee5fc1-8362-4fc6-b911-d27fc8946ace",
+    "name": "Disques Line",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "17ee5fc1-8362-4fc6-b911-d27fc8946ace"
+  },
+  {
+    "_id": "discogs:label:209041",
+    "name": "Gamma (6)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "209041"
+  },
+  {
+    "_id": "discogs:label:150518",
+    "name": "Screeech!!! Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "150518"
+  },
+  {
+    "_id": "discogs:label:212298",
+    "name": "Container Rock Produktion",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "212298"
+  },
+  {
+    "_id": "musicbrainz:label:76dc59b8-6bd8-41ec-90ec-2c0c89c00387",
+    "name": "Parallax Recordings",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "76dc59b8-6bd8-41ec-90ec-2c0c89c00387"
+  },
+  {
+    "_id": "discogs:label:177449",
+    "name": "Difusió Mediterránia",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "177449"
+  },
+  {
+    "_id": "discogs:label:2120605",
+    "name": "Not On Label (ORT Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2120605"
+  },
+  {
+    "_id": "discogs:label:1639591",
+    "name": "Not On Label (Pfropfen Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1639591"
+  },
+  {
+    "_id": "musicbrainz:label:0e717ff1-6bf4-42d7-ae76-054d50489d19",
+    "name": "Titan Woods Productions",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "0e717ff1-6bf4-42d7-ae76-054d50489d19"
+  },
+  {
+    "_id": "discogs:label:90544",
+    "name": "Accord (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "90544"
+  },
+  {
+    "_id": "discogs:label:229367",
+    "name": "Saint Pol Recordings",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "229367"
+  },
+  {
+    "_id": "discogs:label:1827419",
+    "name": "Hipster Vinyl Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1827419"
+  },
+  {
+    "_id": "discogs:label:203645",
+    "name": "Saucissong Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "203645"
+  },
+  {
+    "_id": "discogs:label:3114310",
+    "name": "Stay At Home",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3114310"
+  },
+  {
+    "_id": "discogs:label:78329",
+    "name": "Black And Blue",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "78329"
+  },
+  {
+    "_id": "discogs:label:676191",
+    "name": "Cassenorte",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "676191"
+  },
+  {
+    "_id": "musicbrainz:label:a02bd6d1-ac07-4153-bbbb-75ce4fbc6890",
+    "name": "EFA",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "a02bd6d1-ac07-4153-bbbb-75ce4fbc6890"
+  },
+  {
+    "_id": "musicbrainz:release:9889eda3-d3b8-4a1d-8ed8-f6f608c591d4#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "musicbrainz:label:5b980a07-5e89-4984-a8ea-1a84e4903b5f",
+    "name": "Low Budget Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "5b980a07-5e89-4984-a8ea-1a84e4903b5f"
+  },
+  {
+    "_id": "discogs:label:982941",
+    "name": "Ervall",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "982941"
+  },
+  {
+    "_id": "discogs:label:2838104",
+    "name": "Plus Plus Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2838104"
+  },
+  {
+    "_id": "discogs:label:611730",
+    "name": "Abekeit Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "611730"
+  },
+  {
+    "_id": "discogs:label:603832",
+    "name": "PCL Jazz",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "603832"
+  },
+  {
+    "_id": "musicbrainz:label:b920ecb2-08d9-4a2b-bb09-f23ff5ffd28e",
+    "name": "Transcendent",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "b920ecb2-08d9-4a2b-bb09-f23ff5ffd28e"
+  },
+  {
+    "_id": "discogs:label:58857",
+    "name": "3 Headz",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "58857"
+  },
+  {
+    "_id": "musicbrainz:label:e024d405-33e1-4cae-80a8-563d1dadfb73",
+    "name": "Circus Company",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "e024d405-33e1-4cae-80a8-563d1dadfb73"
+  },
+  {
+    "_id": "discogs:label:170198",
+    "name": "KNTRST",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "170198"
+  },
+  {
+    "_id": "discogs:label:4192939",
+    "name": "Nonni Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4192939"
+  },
+  {
+    "_id": "discogs:label:1618553",
+    "name": "Amniote Editions",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1618553"
+  },
+  {
+    "_id": "discogs:label:379273",
+    "name": "Editions De L'Ajoupa Club",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "379273"
+  },
+  {
+    "_id": "discogs:label:1906707",
+    "name": "Not On Label (The Niftys Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1906707"
+  },
+  {
+    "_id": "discogs:label:177934",
+    "name": "Phoenix Records (9)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "177934"
+  },
+  {
+    "_id": "discogs:label:226998",
+    "name": "Musikverlag Wolfgang Zipfel",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "226998"
+  },
+  {
+    "_id": "discogs:label:109081",
+    "name": "Kotzetapez",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "109081"
+  },
+  {
+    "_id": "discogs:label:426525",
+    "name": "Electric Ballroom (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "426525"
+  },
+  {
+    "_id": "discogs:label:64190",
+    "name": "Application",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "64190"
+  },
+  {
+    "_id": "discogs:label:154783",
+    "name": "Not On Label (Mütiilation Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "154783"
+  },
+  {
+    "_id": "discogs:label:40634",
+    "name": "Bleurk Production",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "40634"
+  },
+  {
+    "_id": "discogs:label:901266",
+    "name": "Not On Label (Jean-Claude Quesnelle Trio Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "901266"
+  },
+  {
+    "_id": "discogs:label:1605655",
+    "name": "Tribe Recordings (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1605655"
+  },
+  {
+    "_id": "discogs:label:2235088",
+    "name": "Not On Label (Karjalatalon Kantelekoulu Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2235088"
+  },
+  {
+    "_id": "discogs:label:1743450",
+    "name": "Löwenbräu",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1743450"
+  },
+  {
+    "_id": "discogs:label:1533334",
+    "name": "Floch Nonnon",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1533334"
+  },
+  {
+    "_id": "musicbrainz:label:dcf9223a-da2d-4495-b134-e5cddd6f687e",
+    "name": "Cretaphon",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "dcf9223a-da2d-4495-b134-e5cddd6f687e"
+  },
+  {
+    "_id": "discogs:label:4543728",
+    "name": "Banco Pinto & Sotto Mayor",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4543728"
+  },
+  {
+    "_id": "discogs:label:990963",
+    "name": "Desperate Records (5)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "990963"
+  },
+  {
+    "_id": "musicbrainz:label:71604bf7-6c7c-462b-b405-b79757686c7b",
+    "name": "Naked Man Recordings",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "71604bf7-6c7c-462b-b405-b79757686c7b"
+  },
+  {
+    "_id": "discogs:label:3671924",
+    "name": "La Chance Musique",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3671924"
+  },
+  {
+    "_id": "discogs:label:1918888",
+    "name": "Rainbow (43)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1918888"
+  },
+  {
+    "_id": "discogs:label:1504708",
+    "name": "Rocca Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1504708"
+  },
+  {
+    "_id": "discogs:label:323701",
+    "name": "Niuitaly Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "323701"
+  },
+  {
+    "_id": "discogs:label:3198368",
+    "name": "Public Service (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3198368"
+  },
+  {
+    "_id": "discogs:label:1051929",
+    "name": "Bavaria Records (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1051929"
+  },
+  {
+    "_id": "discogs:label:1921786",
+    "name": "Lunar Seas Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1921786"
+  },
+  {
+    "_id": "discogs:label:8978",
+    "name": "Atmosphera",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "8978"
+  },
+  {
+    "_id": "discogs:label:1811990",
+    "name": "Gitarre und Laute",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1811990"
+  },
+  {
+    "_id": "discogs:label:290363",
+    "name": "DEAG Music GmbH",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "290363"
+  },
+  {
+    "_id": "musicbrainz:label:69263ee2-b66f-491d-9f4e-4bd4da8b954c",
+    "name": "Pandemonium Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "69263ee2-b66f-491d-9f4e-4bd4da8b954c"
+  },
+  {
+    "_id": "discogs:label:3029023",
+    "name": "Rev Stone Music",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3029023"
+  },
+  {
+    "_id": "discogs:label:320492",
+    "name": "Archet",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "320492"
+  },
+  {
+    "_id": "musicbrainz:label:36a30d85-1955-4953-b7a4-da0d82ebb266",
+    "name": "DUPLOC",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "36a30d85-1955-4953-b7a4-da0d82ebb266"
+  },
+  {
+    "_id": "discogs:label:955531",
+    "name": "Understate:ment Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "955531"
+  },
+  {
+    "_id": "discogs:label:4170",
+    "name": "Byteburger Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4170"
+  },
+  {
+    "_id": "discogs:label:1338149",
+    "name": "Ulomanía Coop.",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1338149"
+  },
+  {
+    "_id": "musicbrainz:label:a9ef7cac-ec8f-4684-b4c9-338db2c6b067",
+    "name": "This Is Our Time",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "a9ef7cac-ec8f-4684-b4c9-338db2c6b067"
+  },
+  {
+    "_id": "discogs:label:2071351",
+    "name": "Galerie Du Papier Peint",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2071351"
+  },
+  {
+    "_id": "discogs:label:582225",
+    "name": "Fairlane Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "582225"
+  },
+  {
+    "_id": "discogs:label:927715",
+    "name": "Ozone (9)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "927715"
+  },
+  {
+    "_id": "discogs:label:2894921",
+    "name": "Gabriella Orkestar",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2894921"
+  },
+  {
+    "_id": "musicbrainz:label:c438a793-5d4c-49ab-9ef4-a241f266730c",
+    "name": "Wild Kingdom Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "c438a793-5d4c-49ab-9ef4-a241f266730c"
+  },
+  {
+    "_id": "discogs:label:1837118",
+    "name": "Music Technic Corporation",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1837118"
+  },
+  {
+    "_id": "discogs:label:212710",
+    "name": "Diffusion Music",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "212710"
+  },
+  {
+    "_id": "musicbrainz:label:d744f6e5-0bc3-45bc-b1fe-d26e7d20e2c4",
+    "name": "Bruits de Fond",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "d744f6e5-0bc3-45bc-b1fe-d26e7d20e2c4"
+  },
+  {
+    "_id": "discogs:label:2040450",
+    "name": "Goldband (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2040450"
+  },
+  {
+    "_id": "discogs:label:715974",
+    "name": "BMR Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "715974"
+  },
+  {
+    "_id": "musicbrainz:release:053f7955-9b05-4522-ac0c-ca9947b6ef64#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "discogs:label:250706",
+    "name": "Softworks",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "250706"
+  },
+  {
+    "_id": "discogs:label:113152",
+    "name": "Multiformis",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "113152"
+  },
+  {
+    "_id": "discogs:label:102211",
+    "name": "Trust In Music Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "102211"
+  },
+  {
+    "_id": "discogs:label:177243",
+    "name": "Porno-Pop",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "177243"
+  },
+  {
+    "_id": "discogs:label:2108",
+    "name": "iT Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2108"
+  },
+  {
+    "_id": "discogs:label:321349",
+    "name": "Rideau Rouge",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "321349"
+  },
+  {
+    "_id": "discogs:label:22645",
+    "name": "GNP Crescendo",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "22645"
+  },
+  {
+    "_id": "discogs:label:325228",
+    "name": "Noise Of Sweden",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "325228"
+  },
+  {
+    "_id": "discogs:label:9116",
+    "name": "Ambassade Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "9116"
+  },
+  {
+    "_id": "discogs:label:1332296",
+    "name": "Hörzu Langspielplatte",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1332296"
+  },
+  {
+    "_id": "discogs:label:2578858",
+    "name": "Not On Label (Grischa Kamenew Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2578858"
+  },
+  {
+    "_id": "discogs:label:3476644",
+    "name": "Not On Label (Ric Ridol's Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3476644"
+  },
+  {
+    "_id": "musicbrainz:label:f0c3251c-fac7-4ae7-ab75-ccdc1b943694",
+    "name": "Ol Dirty Dancin'",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "f0c3251c-fac7-4ae7-ab75-ccdc1b943694"
+  },
+  {
+    "_id": "discogs:label:947055",
+    "name": "JPG (5)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "947055"
+  },
+  {
+    "_id": "musicbrainz:label:abea2d3e-eabf-4480-ab24-9382dd642c73",
+    "name": "Capitol Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "abea2d3e-eabf-4480-ab24-9382dd642c73"
+  },
+  {
+    "_id": "discogs:label:226196",
+    "name": "Megadisc Classics",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "226196"
+  },
+  {
+    "_id": "discogs:label:962503",
+    "name": "Erorr",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "962503"
+  },
+  {
+    "_id": "discogs:label:552227",
+    "name": "Not On Label (Presage (3) Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "552227"
+  },
+  {
+    "_id": "discogs:label:1003654",
+    "name": "Nunn",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1003654"
+  },
+  {
+    "_id": "discogs:label:118366",
+    "name": "Franceval",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "118366"
+  },
+  {
+    "_id": "discogs:label:34777",
+    "name": "Decomposed Sounds",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "34777"
+  },
+  {
+    "_id": "discogs:label:104600",
+    "name": "D'Pom Recordings",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "104600"
+  },
+  {
+    "_id": "discogs:label:402202",
+    "name": "Kraaftpop",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "402202"
+  },
+  {
+    "_id": "discogs:label:148792",
+    "name": "Philadelphia International Records (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "148792"
+  },
+  {
+    "_id": "musicbrainz:release:ee484b91-fcae-40b3-b719-397079c78127#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "discogs:label:281708",
+    "name": "Not On Label (Elvis Presley)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "281708"
+  },
+  {
+    "_id": "discogs:label:681186",
+    "name": "Vanabbe",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "681186"
+  },
+  {
+    "_id": "musicbrainz:label:9e7493c0-280b-446d-9b8a-d56ce61ffb06",
+    "name": "Kontra-Musik",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "9e7493c0-280b-446d-9b8a-d56ce61ffb06"
+  },
+  {
+    "_id": "discogs:label:3602098",
+    "name": "Real-Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3602098"
+  },
+  {
+    "_id": "musicbrainz:label:6dd806fa-038f-4067-95c6-b828f2cc9db3",
+    "name": "Terpsichore",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "6dd806fa-038f-4067-95c6-b828f2cc9db3"
+  },
+  {
+    "_id": "musicbrainz:label:2156c6b5-ef02-41cb-9f2c-fed8fec146b9",
+    "name": "Firecum Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "2156c6b5-ef02-41cb-9f2c-fed8fec146b9"
+  },
+  {
+    "_id": "discogs:label:171271",
+    "name": "Preußen Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "171271"
+  },
+  {
+    "_id": "discogs:label:96171",
+    "name": "The Decca Record Company Limited",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "96171"
+  },
+  {
+    "_id": "discogs:label:220813",
+    "name": "Fast Nuts Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "220813"
+  },
+  {
+    "_id": "discogs:label:1712703",
+    "name": "Claro Oscuro",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1712703"
+  },
+  {
+    "_id": "discogs:label:903499",
+    "name": "Sly Records (5)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "903499"
+  },
+  {
+    "_id": "musicbrainz:label:2efab08a-5d12-4731-89ac-b5c0bf6c6cf2",
+    "name": "Serious Trouble",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "2efab08a-5d12-4731-89ac-b5c0bf6c6cf2"
+  },
+  {
+    "_id": "discogs:label:4466572",
+    "name": "Not On Label (Mads Fisker Self-Released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4466572"
+  },
+  {
+    "_id": "discogs:label:1143644",
+    "name": "Claudius München",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1143644"
+  },
+  {
+    "_id": "discogs:label:775933",
+    "name": "L'Azienda Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "775933"
+  },
+  {
+    "_id": "discogs:label:2737514",
+    "name": "Allt Förlaget",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2737514"
+  },
+  {
+    "_id": "discogs:label:89312",
+    "name": "Jaffa Music",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "89312"
+  },
+  {
+    "_id": "musicbrainz:label:e9004c23-a886-48a3-8647-e73d2bec8102",
+    "name": "Fonopoli",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "e9004c23-a886-48a3-8647-e73d2bec8102"
+  },
+  {
+    "_id": "musicbrainz:label:10244f03-1f8d-480d-8648-99bfa8feb7be",
+    "name": "A Made Up Sound",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "10244f03-1f8d-480d-8648-99bfa8feb7be"
+  },
+  {
+    "_id": "discogs:label:45446",
+    "name": "EPB",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "45446"
+  },
+  {
+    "_id": "discogs:label:250627",
+    "name": "Alter K",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "250627"
+  },
+  {
+    "_id": "discogs:label:12981",
+    "name": "Temmikongi",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "12981"
+  },
+  {
+    "_id": "discogs:label:391735",
+    "name": "OH Musik",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "391735"
+  },
+  {
+    "_id": "discogs:label:4527666",
+    "name": "Hot Paradox Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4527666"
+  },
+  {
+    "_id": "discogs:label:881260",
+    "name": "Knölbert Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "881260"
+  },
+  {
+    "_id": "musicbrainz:label:0e78b4ae-0b5b-4f56-8f96-c27a0860849b",
+    "name": "Make Me Happy",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "0e78b4ae-0b5b-4f56-8f96-c27a0860849b"
+  },
+  {
+    "_id": "discogs:label:876482",
+    "name": "Productions De La Tribu",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "876482"
+  },
+  {
+    "_id": "discogs:label:24757",
+    "name": "amc",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "24757"
+  },
+  {
+    "_id": "discogs:label:4375501",
+    "name": "Anger Production",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4375501"
+  },
+  {
+    "_id": "discogs:label:2101096",
+    "name": "Paillettes",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2101096"
+  },
+  {
+    "_id": "discogs:label:191646",
+    "name": "Rub-A-Dub",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "191646"
+  },
+  {
+    "_id": "discogs:label:400533",
+    "name": "Lucidream",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "400533"
+  },
+  {
+    "_id": "discogs:label:1018398",
+    "name": "Mechatronica",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1018398"
+  },
+  {
+    "_id": "musicbrainz:release:75eeaf2b-3031-490d-b4fa-d99c344df09a#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "discogs:label:3357396",
+    "name": "Inner Entropy Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3357396"
+  },
+  {
+    "_id": "discogs:label:469885",
+    "name": "Pierwszy Milion",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "469885"
+  },
+  {
+    "_id": "discogs:label:162412",
+    "name": "TNT Records (7)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "162412"
+  },
+  {
+    "_id": "musicbrainz:label:104fd0cc-0812-493a-bbb3-54f9d948ab21",
+    "name": "Ordealis Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "104fd0cc-0812-493a-bbb3-54f9d948ab21"
+  },
+  {
+    "_id": "discogs:label:191588",
+    "name": "Vanguard Jazz Showcase",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "191588"
+  },
+  {
+    "_id": "discogs:label:436185",
+    "name": "Square (4)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "436185"
+  },
+  {
+    "_id": "discogs:label:254603",
+    "name": "Not On Label (Joachim Garraud Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "254603"
+  },
+  {
+    "_id": "discogs:label:1653787",
+    "name": "Industrial Projet",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1653787"
+  },
+  {
+    "_id": "discogs:label:595777",
+    "name": "Fundația România Mare",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "595777"
+  },
+  {
+    "_id": "discogs:label:1975107",
+    "name": "Hit Records (59)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1975107"
+  },
+  {
+    "_id": "discogs:label:562531",
+    "name": "Spear Hit Music",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "562531"
+  },
+  {
+    "_id": "discogs:label:255981",
+    "name": "Not On Label (D.S.H. Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "255981"
+  },
+  {
+    "_id": "musicbrainz:label:92b2f788-3f9f-487c-be11-d0a97629bf98",
+    "name": "Indian Redhead",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "92b2f788-3f9f-487c-be11-d0a97629bf98"
+  },
+  {
+    "_id": "discogs:label:2958806",
+    "name": "Not On Label (Maahes Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2958806"
+  },
+  {
+    "_id": "discogs:label:3547189",
+    "name": "Not On Label (Midway (22) Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3547189"
+  },
+  {
+    "_id": "discogs:label:578729",
+    "name": "Jet (6)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "578729"
+  },
+  {
+    "_id": "discogs:label:2941265",
+    "name": "White Bird Records (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2941265"
+  },
+  {
+    "_id": "discogs:label:762811",
+    "name": "Zip-A-Dee-Doo-Dah Discos",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "762811"
+  },
+  {
+    "_id": "discogs:label:1180996",
+    "name": "Pretty Sneaky",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1180996"
+  },
+  {
+    "_id": "discogs:label:2302810",
+    "name": "Wave Planet Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2302810"
+  },
+  {
+    "_id": "discogs:label:128850",
+    "name": "Priority Records (4)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "128850"
+  },
+  {
+    "_id": "musicbrainz:release:7962486c-391f-46b0-8602-ee004566748e#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "discogs:label:4397893",
+    "name": "GIMIC Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4397893"
+  },
+  {
+    "_id": "discogs:label:10659",
+    "name": "Energetic Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "10659"
+  },
+  {
+    "_id": "musicbrainz:label:c5563df5-17ea-48a6-8844-bfa4531fe3ab",
+    "name": "Ages-Memnon",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "c5563df5-17ea-48a6-8844-bfa4531fe3ab"
+  },
+  {
+    "_id": "discogs:label:43909",
+    "name": "Yakisakana Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "43909"
+  },
+  {
+    "_id": "discogs:label:2497885",
+    "name": "Bay Street Records (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2497885"
+  },
+  {
+    "_id": "discogs:label:4020333",
+    "name": "Airamusic",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4020333"
+  },
+  {
+    "_id": "discogs:label:138360",
+    "name": "Urban Soul",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "138360"
+  },
+  {
+    "_id": "discogs:label:1166754",
+    "name": "photra",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1166754"
+  },
+  {
+    "_id": "musicbrainz:label:d56cb8fc-a9a8-4a4d-862c-c56c346e9e81",
+    "name": "L'Or Noir",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "d56cb8fc-a9a8-4a4d-862c-c56c346e9e81"
+  },
+  {
+    "_id": "musicbrainz:label:0b737bca-734b-448b-8fa5-29ec77428a2f",
+    "name": "Roadkill Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "0b737bca-734b-448b-8fa5-29ec77428a2f"
+  },
+  {
+    "_id": "discogs:label:159412",
+    "name": "RYM Musique",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "159412"
+  },
+  {
+    "_id": "discogs:label:187944",
+    "name": "Mosh Part Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "187944"
+  },
+  {
+    "_id": "discogs:label:1631849",
+    "name": "LSDIY Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1631849"
+  },
+  {
+    "_id": "discogs:label:159545",
+    "name": "Melting Pot Records (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "159545"
+  },
+  {
+    "_id": "discogs:label:607447",
+    "name": "Red Tongue B.V.",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "607447"
+  },
+  {
+    "_id": "discogs:label:934408",
+    "name": "Suhde Songs Oy",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "934408"
+  },
+  {
+    "_id": "discogs:label:2247367",
+    "name": "Normandia",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2247367"
+  },
+  {
+    "_id": "discogs:label:188346",
+    "name": "V6",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "188346"
+  },
+  {
+    "_id": "discogs:label:915525",
+    "name": "Cobrafilm",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "915525"
+  },
+  {
+    "_id": "musicbrainz:release:b13a8bad-0098-4400-9c97-f57aeebd6eed#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "discogs:label:216358",
+    "name": "Food Palace Music",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "216358"
+  },
+  {
+    "_id": "discogs:label:929404",
+    "name": "NBDC Productions",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "929404"
+  },
+  {
+    "_id": "discogs:label:427840",
+    "name": "Clairon",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "427840"
+  },
+  {
+    "_id": "discogs:label:194046",
+    "name": "Madama",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "194046"
+  },
+  {
+    "_id": "discogs:label:54346",
+    "name": "Mellow Deep",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "54346"
+  },
+  {
+    "_id": "discogs:label:39663",
+    "name": "Tylyt Levyt",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "39663"
+  },
+  {
+    "_id": "discogs:label:492806",
+    "name": "Work Music Library",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "492806"
+  },
+  {
+    "_id": "discogs:label:1665164",
+    "name": "Hartman Music",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1665164"
+  },
+  {
+    "_id": "discogs:label:1084961",
+    "name": "Milleluci",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1084961"
+  },
+  {
+    "_id": "musicbrainz:release:90c4ebd2-62a6-436a-8a9d-bff48a581a2f#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "discogs:label:2683601",
+    "name": "Moon Records (69)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2683601"
+  },
+  {
+    "_id": "discogs:label:1223974",
+    "name": "The Holy Grail (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1223974"
+  },
+  {
+    "_id": "discogs:label:128086",
+    "name": "R & S",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "128086"
+  },
+  {
+    "_id": "discogs:label:1019047",
+    "name": "Annex (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1019047"
+  },
+  {
+    "_id": "discogs:label:2421634",
+    "name": "Moers Record Store Schallplatten",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2421634"
+  },
+  {
+    "_id": "discogs:label:1308088",
+    "name": "Yara Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1308088"
+  },
+  {
+    "_id": "discogs:label:213767",
+    "name": "Gruby Kot Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "213767"
+  },
+  {
+    "_id": "discogs:label:151799",
+    "name": "Not On Label (Ciara (2))",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "151799"
+  },
+  {
+    "_id": "discogs:label:1744313",
+    "name": "Cristal Sound Production",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1744313"
+  },
+  {
+    "_id": "discogs:label:732907",
+    "name": "L'Austral",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "732907"
+  },
+  {
+    "_id": "discogs:label:1424296",
+    "name": "Sognando E Ballando",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1424296"
+  },
+  {
+    "_id": "discogs:label:324837",
+    "name": "MRI Associated Labels",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "324837"
+  },
+  {
+    "_id": "musicbrainz:label:abd8c08d-63b2-48a9-b164-8a1e0a9c3a2a",
+    "name": "Hands of Time",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "abd8c08d-63b2-48a9-b164-8a1e0a9c3a2a"
+  },
+  {
+    "_id": "discogs:label:525343",
+    "name": "Morforecs",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "525343"
+  },
+  {
+    "_id": "musicbrainz:label:bc0a353e-1f62-4f55-a2e1-d4bec38974f4",
+    "name": "GNP Crescendo Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "bc0a353e-1f62-4f55-a2e1-d4bec38974f4"
+  },
+  {
+    "_id": "discogs:label:146955",
+    "name": "Äsping Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "146955"
+  },
+  {
+    "_id": "musicbrainz:label:8e02b38e-66f1-462d-aa12-a680cbca8313",
+    "name": "KTT Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "8e02b38e-66f1-462d-aa12-a680cbca8313"
+  },
+  {
+    "_id": "musicbrainz:label:4d6cf4e8-40cd-4c08-b543-4d6f0c5167c8",
+    "name": "La Harelle",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "4d6cf4e8-40cd-4c08-b543-4d6f0c5167c8"
+  },
+  {
+    "_id": "discogs:label:93663",
+    "name": "GSE Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "93663"
+  },
+  {
+    "_id": "discogs:label:181035",
+    "name": "Isolering",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "181035"
+  },
+  {
+    "_id": "discogs:label:112380",
+    "name": "Rolling Acres",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "112380"
+  },
+  {
+    "_id": "discogs:label:1195553",
+    "name": "Jaywalk Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1195553"
+  },
+  {
+    "_id": "discogs:label:437839",
+    "name": "Ixthuluh Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "437839"
+  },
+  {
+    "_id": "musicbrainz:label:9b57870a-dcd1-447a-b75f-3c13e00eb1df",
+    "name": "Kalondour",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "9b57870a-dcd1-447a-b75f-3c13e00eb1df"
+  },
+  {
+    "_id": "discogs:label:37464",
+    "name": "World Star Collection",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "37464"
+  },
+  {
+    "_id": "discogs:label:3926424",
+    "name": "St. Odes",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3926424"
+  },
+  {
+    "_id": "musicbrainz:label:b75fe06e-352c-486d-9ac1-907cddb76d10",
+    "name": "Ruin Co Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "b75fe06e-352c-486d-9ac1-907cddb76d10"
+  },
+  {
+    "_id": "discogs:label:1402590",
+    "name": "Time Life Musique",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1402590"
+  },
+  {
+    "_id": "discogs:label:116170",
+    "name": "Parnaso",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "116170"
+  },
+  {
+    "_id": "discogs:label:2232262",
+    "name": "GMD (7)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2232262"
+  },
+  {
+    "_id": "discogs:label:1893467",
+    "name": "Contra Corriente Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1893467"
+  },
+  {
+    "_id": "discogs:label:4441702",
+    "name": "Existence Ztracený Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4441702"
+  },
+  {
+    "_id": "discogs:label:1727569",
+    "name": "Frunk Records Sthlm",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1727569"
+  },
+  {
+    "_id": "discogs:label:27488",
+    "name": "Ranka Recordings",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "27488"
+  },
+  {
+    "_id": "discogs:label:10414",
+    "name": "Sky Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "10414"
+  },
+  {
+    "_id": "discogs:label:1410302",
+    "name": "Sunsurfer",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1410302"
+  },
+  {
+    "_id": "discogs:label:30117",
+    "name": "Royal Records (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "30117"
+  },
+  {
+    "_id": "discogs:label:96080",
+    "name": "Jacques Marouani Productions",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "96080"
+  },
+  {
+    "_id": "discogs:label:2460904",
+    "name": "Planet Records Classics",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2460904"
+  },
+  {
+    "_id": "discogs:label:677688",
+    "name": "Smoke Sessions Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "677688"
+  },
+  {
+    "_id": "discogs:label:426780",
+    "name": "Société Générale",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "426780"
+  },
+  {
+    "_id": "discogs:label:243442",
+    "name": "Serenades (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "243442"
+  },
+  {
+    "_id": "discogs:label:190158",
+    "name": "Sick-Bay Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "190158"
+  },
+  {
+    "_id": "discogs:label:184562",
+    "name": "FM (3)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "184562"
+  },
+  {
+    "_id": "discogs:label:3164594",
+    "name": "Lantern, Leer",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3164594"
+  },
+  {
+    "_id": "discogs:label:1559211",
+    "name": "Not On Label (Clare Sands Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1559211"
+  },
+  {
+    "_id": "discogs:label:968774",
+    "name": "Manland Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "968774"
+  },
+  {
+    "_id": "musicbrainz:label:cafb3190-7463-4b76-8455-b3e91124f9aa",
+    "name": "Nug-Net",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "cafb3190-7463-4b76-8455-b3e91124f9aa"
+  },
+  {
+    "_id": "musicbrainz:label:46a63993-fa3e-45e6-ac61-1735b781307e",
+    "name": "Playmobil Series",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "46a63993-fa3e-45e6-ac61-1735b781307e"
+  },
+  {
+    "_id": "musicbrainz:label:08d5a235-96e1-4b3f-af3b-4907f5982068",
+    "name": "Wax-O Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "08d5a235-96e1-4b3f-af3b-4907f5982068"
+  },
+  {
+    "_id": "musicbrainz:release:fff1da9b-458f-4f5b-99b0-b6b7e5757595#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "discogs:label:416211",
+    "name": "Saphyr",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "416211"
+  },
+  {
+    "_id": "discogs:label:764860",
+    "name": "Dirty Harp Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "764860"
+  },
+  {
+    "_id": "discogs:label:304204",
+    "name": "Sinti-Songs",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "304204"
+  },
+  {
+    "_id": "musicbrainz:label:0d9206cb-a92b-4b41-ad5e-89f9c8e32da2",
+    "name": "Milestone Sounds",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "0d9206cb-a92b-4b41-ad5e-89f9c8e32da2"
+  },
+  {
+    "_id": "discogs:label:589521",
+    "name": "Monotone Discos",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "589521"
+  },
+  {
+    "_id": "musicbrainz:release:80a56f67-bc40-40b6-8799-796a870b8d2d#label:0",
+    "name": null,
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": null
+  },
+  {
+    "_id": "discogs:label:2253538",
+    "name": "Not On Label (Tallinn Chamber Orchestra Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2253538"
+  },
+  {
+    "_id": "discogs:label:639709",
+    "name": "Jazzbook Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "639709"
+  },
+  {
+    "_id": "discogs:label:4525365",
+    "name": "long shadow records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4525365"
+  },
+  {
+    "_id": "discogs:label:27548",
+    "name": "Rough Luxury Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "27548"
+  },
+  {
+    "_id": "discogs:label:241366",
+    "name": "Brio Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "241366"
+  },
+  {
+    "_id": "discogs:label:135020",
+    "name": "Veitikka",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "135020"
+  },
+  {
+    "_id": "discogs:label:2271445",
+    "name": "PF 73",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2271445"
+  },
+  {
+    "_id": "discogs:label:1290447",
+    "name": "Plusprodukties",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1290447"
+  },
+  {
+    "_id": "discogs:label:3939624",
+    "name": "Erhard-Köhler-Film",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3939624"
+  },
+  {
+    "_id": "discogs:label:311741",
+    "name": "Johnny Mofa Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "311741"
+  },
+  {
+    "_id": "discogs:label:2615401",
+    "name": "Tila",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2615401"
+  },
+  {
+    "_id": "discogs:label:1763484",
+    "name": "Not On Label (Anteenagers M.C Self-released)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1763484"
+  },
+  {
+    "_id": "discogs:label:447440",
+    "name": "Not On Label (Lloyd Cole & The Commotions)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "447440"
+  },
+  {
+    "_id": "discogs:label:2471608",
+    "name": "Taverna Relaxy",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2471608"
+  },
+  {
+    "_id": "discogs:label:3101239",
+    "name": "Kidvillain Industry",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "3101239"
+  },
+  {
+    "_id": "discogs:label:4572876",
+    "name": "Rats-Records",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4572876"
+  },
+  {
+    "_id": "discogs:label:72651",
+    "name": "Brilliant Records (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "72651"
+  },
+  {
+    "_id": "discogs:label:675764",
+    "name": "Nouveau Wax",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "675764"
+  },
+  {
+    "_id": "discogs:label:1196641",
+    "name": "Frame Of Mind",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1196641"
+  },
+  {
+    "_id": "discogs:label:4029573",
+    "name": "Friends with Oranges",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4029573"
+  },
+  {
+    "_id": "discogs:label:708192",
+    "name": "Semper Idem (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "708192"
+  },
+  {
+    "_id": "musicbrainz:label:2308d756-5660-46b7-a8ba-3c13fc0d7237",
+    "name": "Crowbar Recordings",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "2308d756-5660-46b7-a8ba-3c13fc0d7237"
+  },
+  {
+    "_id": "discogs:label:1547761",
+    "name": "Damp Oord",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1547761"
+  },
+  {
+    "_id": "discogs:label:105731",
+    "name": "Liquid (2)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "105731"
+  },
+  {
+    "_id": "musicbrainz:label:4bc037c3-af1a-4f7f-8a27-80f9d3c88109",
+    "name": "Eye of the Storm",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "4bc037c3-af1a-4f7f-8a27-80f9d3c88109"
+  },
+  {
+    "_id": "musicbrainz:label:8b29221b-24fc-4506-972d-6d2a8307c3c1",
+    "name": "Earth Plates",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "8b29221b-24fc-4506-972d-6d2a8307c3c1"
+  },
+  {
+    "_id": "discogs:label:653989",
+    "name": "Marina Media",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "653989"
+  },
+  {
+    "_id": "musicbrainz:label:b112eabe-193b-4b68-9344-7c15bdc9fe16",
+    "name": "T.K. Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "b112eabe-193b-4b68-9344-7c15bdc9fe16"
+  },
+  {
+    "_id": "musicbrainz:label:c680db13-89fd-4c40-ad0e-159aac167011",
+    "name": "Fitless Life Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "c680db13-89fd-4c40-ad0e-159aac167011"
+  },
+  {
+    "_id": "discogs:label:542104",
+    "name": "Death",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "542104"
+  },
+  {
+    "_id": "discogs:label:12420",
+    "name": "Capsule Corporation",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "12420"
+  },
+  {
+    "_id": "musicbrainz:label:f88e58c5-6aeb-4f68-82f2-0bb9163bf816",
+    "name": "Cara Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "f88e58c5-6aeb-4f68-82f2-0bb9163bf816"
+  },
+  {
+    "_id": "discogs:label:1782540",
+    "name": "Hankkija",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1782540"
+  },
+  {
+    "_id": "discogs:label:1872688",
+    "name": "USS",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "1872688"
+  },
+  {
+    "_id": "discogs:label:156977",
+    "name": "Nose Til Death",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "156977"
+  },
+  {
+    "_id": "discogs:label:10125",
+    "name": "Deep Cuts",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "10125"
+  },
+  {
+    "_id": "discogs:label:2514028",
+    "name": "Dilty",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "2514028"
+  },
+  {
+    "_id": "discogs:label:4501923",
+    "name": "Bunte Träumerei",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "4501923"
+  },
+  {
+    "_id": "discogs:label:63449",
+    "name": "Blind Test (Spain)",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "63449"
+  },
+  {
+    "_id": "discogs:label:664306",
+    "name": "Acid Reworks",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "664306"
+  },
+  {
+    "_id": "musicbrainz:label:e5ea451a-e13b-42a4-a8d4-c272554f2811",
+    "name": "Bonn-Bons Records",
+    "source": "MusicBrainz",
+    "source_details": {},
+    "source_label_id": "e5ea451a-e13b-42a4-a8d4-c272554f2811"
+  }
+]

@@ -1,0 +1,7002 @@
+[
+  {
+    "_id": "discogs:artist:3221886",
+    "name": "Lonesome Tanny Lant",
+    "source": "Discogs",
+    "source_artist_id": "3221886",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2254162",
+    "name": "Martin Unger",
+    "source": "Discogs",
+    "source_artist_id": "2254162",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2737952",
+    "name": "Nick van Gasteren",
+    "source": "Discogs",
+    "source_artist_id": "2737952",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4426183",
+    "name": "Carola Dieraert",
+    "source": "Discogs",
+    "source_artist_id": "4426183",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6976923",
+    "name": "Bernd Weber (5)",
+    "source": "Discogs",
+    "source_artist_id": "6976923",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:2444155#artist:extra:1",
+    "name": "Eugenio Delacroix 1798-1868 - La \"Marseillaise\"",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:524356",
+    "name": "1999 (2)",
+    "source": "Discogs",
+    "source_artist_id": "524356",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2783407",
+    "name": "Ondřej Klímek",
+    "source": "Discogs",
+    "source_artist_id": "2783407",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:501218",
+    "name": "Avene",
+    "source": "Discogs",
+    "source_artist_id": "501218",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2911449",
+    "name": "Jeanine Theunissen",
+    "source": "Discogs",
+    "source_artist_id": "2911449",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:10010188",
+    "name": "Nahuel Rivas Pallares",
+    "source": "Discogs",
+    "source_artist_id": "10010188",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7342098",
+    "name": "Lúcio Faria",
+    "source": "Discogs",
+    "source_artist_id": "7342098",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6813364",
+    "name": "Len Carrie And His Krackerjacks",
+    "source": "Discogs",
+    "source_artist_id": "6813364",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:117554",
+    "name": "Antrieb",
+    "source": "Discogs",
+    "source_artist_id": "117554",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6446510",
+    "name": "Sara Pettersson",
+    "source": "Discogs",
+    "source_artist_id": "6446510",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3046641",
+    "name": "Division Speed",
+    "source": "Discogs",
+    "source_artist_id": "3046641",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:379636",
+    "name": "Matthew Styles",
+    "source": "Discogs",
+    "source_artist_id": "379636",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:15487188",
+    "name": "Bacht'n de Vulle Moane",
+    "source": "Discogs",
+    "source_artist_id": "15487188",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6380097",
+    "name": "De Nachtegalen (2)",
+    "source": "Discogs",
+    "source_artist_id": "6380097",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1295834",
+    "name": "Andrea Beluzzi",
+    "source": "Discogs",
+    "source_artist_id": "1295834",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4513123",
+    "name": "Geneviève Fontanel",
+    "source": "Discogs",
+    "source_artist_id": "4513123",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:12712940",
+    "name": "Bastian Mokosch",
+    "source": "Discogs",
+    "source_artist_id": "12712940",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:24767960#artist:extra:6",
+    "name": "David Zambelli",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6893479",
+    "name": "Roland Sundberg",
+    "source": "Discogs",
+    "source_artist_id": "6893479",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:121779",
+    "name": "D.N.S.",
+    "source": "Discogs",
+    "source_artist_id": "121779",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:828961",
+    "name": "Fireball (3)",
+    "source": "Discogs",
+    "source_artist_id": "828961",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:8607462",
+    "name": "Roberto \"Ras\"",
+    "source": "Discogs",
+    "source_artist_id": "8607462",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:12480787",
+    "name": "Andrew Tribe (2)",
+    "source": "Discogs",
+    "source_artist_id": "12480787",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1531526",
+    "name": "Philippe Dermont",
+    "source": "Discogs",
+    "source_artist_id": "1531526",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2571314",
+    "name": "Gisèle Poitras",
+    "source": "Discogs",
+    "source_artist_id": "2571314",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:887d9ae7-583c-424e-bd29-a4f63b04f9f5",
+    "name": "Lust for Youth",
+    "source": "MusicBrainz",
+    "source_artist_id": "887d9ae7-583c-424e-bd29-a4f63b04f9f5",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:145771",
+    "name": "Simple But Effective",
+    "source": "Discogs",
+    "source_artist_id": "145771",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:671584",
+    "name": "G. Kouwenhoven",
+    "source": "Discogs",
+    "source_artist_id": "671584",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2024391",
+    "name": "Gérard Martinez",
+    "source": "Discogs",
+    "source_artist_id": "2024391",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:34108",
+    "name": "Big Bang",
+    "source": "Discogs",
+    "source_artist_id": "34108",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:91f88adb-959b-4c2f-a1c5-6ef51fbbdfd2",
+    "name": "Chinese Takeaway",
+    "source": "MusicBrainz",
+    "source_artist_id": "91f88adb-959b-4c2f-a1c5-6ef51fbbdfd2",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:17719047",
+    "name": "Paul Brown (87)",
+    "source": "Discogs",
+    "source_artist_id": "17719047",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:179117",
+    "name": "David Prescott",
+    "source": "Discogs",
+    "source_artist_id": "179117",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:e0b29e2e-9d48-42bd-abb3-b64abb292ce6",
+    "name": "Bileams åsna",
+    "source": "MusicBrainz",
+    "source_artist_id": "e0b29e2e-9d48-42bd-abb3-b64abb292ce6",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4203001",
+    "name": "Alexandra Groseiller",
+    "source": "Discogs",
+    "source_artist_id": "4203001",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3833627",
+    "name": "Marion McCrary",
+    "source": "Discogs",
+    "source_artist_id": "3833627",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:b3a35974-4703-4423-92bf-a1b5ac6cac3b",
+    "name": "The Advent",
+    "source": "MusicBrainz",
+    "source_artist_id": "b3a35974-4703-4423-92bf-a1b5ac6cac3b",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1406242",
+    "name": "Splassh",
+    "source": "Discogs",
+    "source_artist_id": "1406242",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1861284",
+    "name": "Ruffin André",
+    "source": "Discogs",
+    "source_artist_id": "1861284",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3069809",
+    "name": "F.U.T.",
+    "source": "Discogs",
+    "source_artist_id": "3069809",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:11739029",
+    "name": "Bee Gees (Lonely Hearts Club Band)",
+    "source": "Discogs",
+    "source_artist_id": "11739029",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:14487587",
+    "name": "Saverio Spicciariello",
+    "source": "Discogs",
+    "source_artist_id": "14487587",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:13368213",
+    "name": "Hic (3)",
+    "source": "Discogs",
+    "source_artist_id": "13368213",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2326688",
+    "name": "Vincent Sannier",
+    "source": "Discogs",
+    "source_artist_id": "2326688",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:8074974",
+    "name": "Connie Korsten",
+    "source": "Discogs",
+    "source_artist_id": "8074974",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4990661",
+    "name": "The World's Greatest Orchestras And Vocalists",
+    "source": "Discogs",
+    "source_artist_id": "4990661",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:12222616",
+    "name": "Keckson_Baritonhorn",
+    "source": "Discogs",
+    "source_artist_id": "12222616",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4446374",
+    "name": "Paolo Crotti",
+    "source": "Discogs",
+    "source_artist_id": "4446374",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:c9e57af0-b0d2-44b2-b01e-bbaeeadbf609",
+    "name": "Erkki Salmenhaara",
+    "source": "MusicBrainz",
+    "source_artist_id": "c9e57af0-b0d2-44b2-b01e-bbaeeadbf609",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3180912",
+    "name": "Mal Melling",
+    "source": "Discogs",
+    "source_artist_id": "3180912",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3066291",
+    "name": "Wokkel",
+    "source": "Discogs",
+    "source_artist_id": "3066291",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:3216898#artist:extra:29",
+    "name": "Beverlee Vance",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1309332",
+    "name": "Frank Bekedorf",
+    "source": "Discogs",
+    "source_artist_id": "1309332",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:f3ba149c-9271-43af-b2f8-76fa58914ae8",
+    "name": "Mario Aldini",
+    "source": "MusicBrainz",
+    "source_artist_id": "f3ba149c-9271-43af-b2f8-76fa58914ae8",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7317671",
+    "name": "Tomáš Frkal",
+    "source": "Discogs",
+    "source_artist_id": "7317671",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:410894",
+    "name": "Philadelphia 3",
+    "source": "Discogs",
+    "source_artist_id": "410894",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3274617",
+    "name": "Charles Valentin",
+    "source": "Discogs",
+    "source_artist_id": "3274617",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1106774",
+    "name": "Tatsuhiko Watanabe",
+    "source": "Discogs",
+    "source_artist_id": "1106774",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:218985",
+    "name": "Ollie Bolds",
+    "source": "Discogs",
+    "source_artist_id": "218985",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:52717",
+    "name": "Masque",
+    "source": "Discogs",
+    "source_artist_id": "52717",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3984650",
+    "name": "Matti Skoutti",
+    "source": "Discogs",
+    "source_artist_id": "3984650",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:12930059",
+    "name": "Miki Bangs",
+    "source": "Discogs",
+    "source_artist_id": "12930059",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5345703",
+    "name": "Chorea Minor (2)",
+    "source": "Discogs",
+    "source_artist_id": "5345703",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:510410",
+    "name": "Gysterieux",
+    "source": "Discogs",
+    "source_artist_id": "510410",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:63e43168-9f2f-4c84-b723-fd2d95d18eba",
+    "name": "Nixon",
+    "source": "MusicBrainz",
+    "source_artist_id": "63e43168-9f2f-4c84-b723-fd2d95d18eba",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:16362478",
+    "name": "Lennart Bengtsson (6)",
+    "source": "Discogs",
+    "source_artist_id": "16362478",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1622726",
+    "name": "Tom Shaw",
+    "source": "Discogs",
+    "source_artist_id": "1622726",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:22245859#artist:extra:12",
+    "name": "Jukka Pakarinen",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:8017470",
+    "name": "Daniel Bengtsson (2)",
+    "source": "Discogs",
+    "source_artist_id": "8017470",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:28bc20fd-52dc-4012-a0cd-5ce724b52901",
+    "name": "dRamatic",
+    "source": "MusicBrainz",
+    "source_artist_id": "28bc20fd-52dc-4012-a0cd-5ce724b52901",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2221062",
+    "name": "Alby Greenhalgh",
+    "source": "Discogs",
+    "source_artist_id": "2221062",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2240891",
+    "name": "Paul Till",
+    "source": "Discogs",
+    "source_artist_id": "2240891",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:402447",
+    "name": "Marco Galli",
+    "source": "Discogs",
+    "source_artist_id": "402447",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4884599",
+    "name": "Mathilda Haynes",
+    "source": "Discogs",
+    "source_artist_id": "4884599",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:67d79cb6-32ee-4d0d-a89e-dc819903f758",
+    "name": "High Hi",
+    "source": "MusicBrainz",
+    "source_artist_id": "67d79cb6-32ee-4d0d-a89e-dc819903f758",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3356008",
+    "name": "Luciano Marcheselli",
+    "source": "Discogs",
+    "source_artist_id": "3356008",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:589717",
+    "name": "Hartmut Karez",
+    "source": "Discogs",
+    "source_artist_id": "589717",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3954681",
+    "name": "John Strange (2)",
+    "source": "Discogs",
+    "source_artist_id": "3954681",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3102944",
+    "name": "Matthias Weiner",
+    "source": "Discogs",
+    "source_artist_id": "3102944",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:750335",
+    "name": "Hans (10)",
+    "source": "Discogs",
+    "source_artist_id": "750335",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2267729",
+    "name": "Les Journalistes De RTL",
+    "source": "Discogs",
+    "source_artist_id": "2267729",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:14797730",
+    "name": "W.K. (2)",
+    "source": "Discogs",
+    "source_artist_id": "14797730",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:a0f570e3-eb18-47b6-9826-e12491977164",
+    "name": "The Allegiance",
+    "source": "MusicBrainz",
+    "source_artist_id": "a0f570e3-eb18-47b6-9826-e12491977164",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2785207",
+    "name": "Edgar Walthert",
+    "source": "Discogs",
+    "source_artist_id": "2785207",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4399117",
+    "name": "Ekaterina Docheva",
+    "source": "Discogs",
+    "source_artist_id": "4399117",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2302863",
+    "name": "Bernard Berkhout's Swingmates",
+    "source": "Discogs",
+    "source_artist_id": "2302863",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4621767",
+    "name": "Karel Rouw",
+    "source": "Discogs",
+    "source_artist_id": "4621767",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:10530076",
+    "name": "Francesco Pieroni",
+    "source": "Discogs",
+    "source_artist_id": "10530076",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:5fc959f2-a634-4d93-8f18-87bd744ec3e0",
+    "name": "Petra Prinz",
+    "source": "MusicBrainz",
+    "source_artist_id": "5fc959f2-a634-4d93-8f18-87bd744ec3e0",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:12541028",
+    "name": "Bÿro",
+    "source": "Discogs",
+    "source_artist_id": "12541028",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6083652",
+    "name": "The Italian Royal Family",
+    "source": "Discogs",
+    "source_artist_id": "6083652",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1231268",
+    "name": "Riccardo Bartolotti",
+    "source": "Discogs",
+    "source_artist_id": "1231268",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:2d4f1bc9-a41f-4b74-820b-98443837cb98",
+    "name": "Thesyre",
+    "source": "MusicBrainz",
+    "source_artist_id": "2d4f1bc9-a41f-4b74-820b-98443837cb98",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:624346",
+    "name": "DJ P-Lu",
+    "source": "Discogs",
+    "source_artist_id": "624346",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3462450",
+    "name": "Ernest Czech",
+    "source": "Discogs",
+    "source_artist_id": "3462450",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:389816",
+    "name": "Frank Delle",
+    "source": "Discogs",
+    "source_artist_id": "389816",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:732561",
+    "name": "Saverio Ariemma",
+    "source": "Discogs",
+    "source_artist_id": "732561",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4272844",
+    "name": "Jürgen Haver",
+    "source": "Discogs",
+    "source_artist_id": "4272844",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4871056",
+    "name": "Toti Cannistraro",
+    "source": "Discogs",
+    "source_artist_id": "4871056",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3736769",
+    "name": "Teddy Petersen Og Hans Orkester",
+    "source": "Discogs",
+    "source_artist_id": "3736769",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:13ab7709-b687-4fb5-a5c3-bb9a9ef9a5cb",
+    "name": "Daniel Humair",
+    "source": "MusicBrainz",
+    "source_artist_id": "13ab7709-b687-4fb5-a5c3-bb9a9ef9a5cb",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:9729980#artist:extra:7",
+    "name": "Tom Gundelfinger O'Neal",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:265343",
+    "name": "Fil Brown",
+    "source": "Discogs",
+    "source_artist_id": "265343",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1019073",
+    "name": "Alan Francis (3)",
+    "source": "Discogs",
+    "source_artist_id": "1019073",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:703010",
+    "name": "Ryszard Szmit",
+    "source": "Discogs",
+    "source_artist_id": "703010",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:12566946#artist:extra:1",
+    "name": "Jaekel-Hoffmann",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:fe94fdd1-b75a-413c-af14-662f50b31437",
+    "name": "Piropo Dance Club",
+    "source": "MusicBrainz",
+    "source_artist_id": "fe94fdd1-b75a-413c-af14-662f50b31437",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6396043",
+    "name": "Dave Johnston (10)",
+    "source": "Discogs",
+    "source_artist_id": "6396043",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:2676597#artist:extra:3",
+    "name": "Albin Meskes",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1842682",
+    "name": "MJT",
+    "source": "Discogs",
+    "source_artist_id": "1842682",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:1460749#artist:extra:3",
+    "name": "Alain Duverne / Loup",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6717939",
+    "name": "Ulli Verstappen",
+    "source": "Discogs",
+    "source_artist_id": "6717939",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:15647349",
+    "name": "The Baby (6)",
+    "source": "Discogs",
+    "source_artist_id": "15647349",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3708226",
+    "name": "Francesco Zambelli",
+    "source": "Discogs",
+    "source_artist_id": "3708226",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:acd43cb1-18cd-42f9-9ec4-76be4f76242d",
+    "name": "Ina Deter & Band",
+    "source": "MusicBrainz",
+    "source_artist_id": "acd43cb1-18cd-42f9-9ec4-76be4f76242d",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:5fd7461f-2c90-4627-a8c8-cb0ba0e53abd",
+    "name": "Adelbert von Deyen",
+    "source": "MusicBrainz",
+    "source_artist_id": "5fd7461f-2c90-4627-a8c8-cb0ba0e53abd",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1771501",
+    "name": "Britta (3)",
+    "source": "Discogs",
+    "source_artist_id": "1771501",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:7af54721-3563-4a86-b9d8-ffc1e2a49f8f",
+    "name": "Jim Ford",
+    "source": "MusicBrainz",
+    "source_artist_id": "7af54721-3563-4a86-b9d8-ffc1e2a49f8f",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5039261",
+    "name": "Safir Music Prod AB",
+    "source": "Discogs",
+    "source_artist_id": "5039261",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:261071",
+    "name": "Christina (3)",
+    "source": "Discogs",
+    "source_artist_id": "261071",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1471196",
+    "name": "Press (3)",
+    "source": "Discogs",
+    "source_artist_id": "1471196",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:269537",
+    "name": "The Feel",
+    "source": "Discogs",
+    "source_artist_id": "269537",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1478694",
+    "name": "K. McGill",
+    "source": "Discogs",
+    "source_artist_id": "1478694",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7731989",
+    "name": "Katia Roudiak",
+    "source": "Discogs",
+    "source_artist_id": "7731989",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:583293",
+    "name": "Павел Есенин",
+    "source": "Discogs",
+    "source_artist_id": "583293",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4187685",
+    "name": "Leonie Singt",
+    "source": "Discogs",
+    "source_artist_id": "4187685",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:741856",
+    "name": "Dimitris Bikos",
+    "source": "Discogs",
+    "source_artist_id": "741856",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:532039",
+    "name": "Horned Almighty",
+    "source": "Discogs",
+    "source_artist_id": "532039",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:ee83dd14-4609-49a6-9bfc-84c7aab2c3b5",
+    "name": "Zap Shaker",
+    "source": "MusicBrainz",
+    "source_artist_id": "ee83dd14-4609-49a6-9bfc-84c7aab2c3b5",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:542879",
+    "name": "The Mexicali Brass",
+    "source": "Discogs",
+    "source_artist_id": "542879",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2626826",
+    "name": "Dan Mangs",
+    "source": "Discogs",
+    "source_artist_id": "2626826",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3900235",
+    "name": "Grupo Outubro",
+    "source": "Discogs",
+    "source_artist_id": "3900235",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1833257",
+    "name": "Pavel Kopřiva",
+    "source": "Discogs",
+    "source_artist_id": "1833257",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:9557fdd9-41a0-4029-84d9-cb3ae944ee8a",
+    "name": "The Business",
+    "source": "MusicBrainz",
+    "source_artist_id": "9557fdd9-41a0-4029-84d9-cb3ae944ee8a",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:16184146",
+    "name": "E van Zwol",
+    "source": "Discogs",
+    "source_artist_id": "16184146",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:109416",
+    "name": "Mike Skinner",
+    "source": "Discogs",
+    "source_artist_id": "109416",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:11253200",
+    "name": "Kankaan Pelimannien Jousikvartetti",
+    "source": "Discogs",
+    "source_artist_id": "11253200",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:15423669",
+    "name": "Phil Dowling (2)",
+    "source": "Discogs",
+    "source_artist_id": "15423669",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:9597391",
+    "name": "Thies Pape",
+    "source": "Discogs",
+    "source_artist_id": "9597391",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:932084",
+    "name": "Gloria Queen",
+    "source": "Discogs",
+    "source_artist_id": "932084",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:786800",
+    "name": "Everald Forrest",
+    "source": "Discogs",
+    "source_artist_id": "786800",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1803602",
+    "name": "Enrico Di Bella",
+    "source": "Discogs",
+    "source_artist_id": "1803602",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:8125096",
+    "name": "Gaetazo Caltabelotta",
+    "source": "Discogs",
+    "source_artist_id": "8125096",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2036944",
+    "name": "Milenrama",
+    "source": "Discogs",
+    "source_artist_id": "2036944",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:0854ae0e-0c4c-45f5-8282-5dd334174c49",
+    "name": "D’r Joep",
+    "source": "MusicBrainz",
+    "source_artist_id": "0854ae0e-0c4c-45f5-8282-5dd334174c49",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:b860686b-25b6-4650-8318-7bfd768afaa4",
+    "name": "Gilbert Holmström",
+    "source": "MusicBrainz",
+    "source_artist_id": "b860686b-25b6-4650-8318-7bfd768afaa4",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1332162",
+    "name": "Sandrine Drigon",
+    "source": "Discogs",
+    "source_artist_id": "1332162",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5633038",
+    "name": "Freja (7)",
+    "source": "Discogs",
+    "source_artist_id": "5633038",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:758796",
+    "name": "Mircea Florian",
+    "source": "Discogs",
+    "source_artist_id": "758796",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2110691",
+    "name": "Richard Kenerson",
+    "source": "Discogs",
+    "source_artist_id": "2110691",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1858935",
+    "name": "Mark Heimback-Nielsen",
+    "source": "Discogs",
+    "source_artist_id": "1858935",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1659752",
+    "name": "Tony Grollier",
+    "source": "Discogs",
+    "source_artist_id": "1659752",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1216589",
+    "name": "Marianne De Chastelaine",
+    "source": "Discogs",
+    "source_artist_id": "1216589",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3553713",
+    "name": "Joanna Gutt",
+    "source": "Discogs",
+    "source_artist_id": "3553713",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2332721",
+    "name": "Peter Michael (6)",
+    "source": "Discogs",
+    "source_artist_id": "2332721",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6689382",
+    "name": "Balkankoor Papucska",
+    "source": "Discogs",
+    "source_artist_id": "6689382",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:11867915",
+    "name": "Fynn Freund",
+    "source": "Discogs",
+    "source_artist_id": "11867915",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4205739",
+    "name": "Mathieu Morin",
+    "source": "Discogs",
+    "source_artist_id": "4205739",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:ac87df84-a493-4375-a94f-323be4029972",
+    "name": "Afrodisia città libera",
+    "source": "MusicBrainz",
+    "source_artist_id": "ac87df84-a493-4375-a94f-323be4029972",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:5698858#artist:extra:0",
+    "name": "X",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:5314023#artist:extra:8",
+    "name": "Gwenaël",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:23098",
+    "name": "Ron Gresham",
+    "source": "Discogs",
+    "source_artist_id": "23098",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1428159",
+    "name": "Rosalinda Robinson",
+    "source": "Discogs",
+    "source_artist_id": "1428159",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2724881",
+    "name": "Robin Armstrong (2)",
+    "source": "Discogs",
+    "source_artist_id": "2724881",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:8065797",
+    "name": "Bianca van Dijk",
+    "source": "Discogs",
+    "source_artist_id": "8065797",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1150619",
+    "name": "Moise Robin",
+    "source": "Discogs",
+    "source_artist_id": "1150619",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:495058",
+    "name": "Roger Taylor (2)",
+    "source": "Discogs",
+    "source_artist_id": "495058",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1280850",
+    "name": "Elephandii",
+    "source": "Discogs",
+    "source_artist_id": "1280850",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7449107",
+    "name": "Lorenz Würtz",
+    "source": "Discogs",
+    "source_artist_id": "7449107",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:1854c232-c8eb-4d2b-9ce9-5ce7b0211bbf",
+    "name": "Larry Collins",
+    "source": "MusicBrainz",
+    "source_artist_id": "1854c232-c8eb-4d2b-9ce9-5ce7b0211bbf",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7654061",
+    "name": "Jean Penavaire",
+    "source": "Discogs",
+    "source_artist_id": "7654061",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:586821",
+    "name": "Primate C",
+    "source": "Discogs",
+    "source_artist_id": "586821",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:2027b08d-45b1-4fb5-aa6d-f6ccc4db78e5",
+    "name": "Horace Andy",
+    "source": "MusicBrainz",
+    "source_artist_id": "2027b08d-45b1-4fb5-aa6d-f6ccc4db78e5",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6530286",
+    "name": "Edgard Philipin",
+    "source": "Discogs",
+    "source_artist_id": "6530286",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:15526440",
+    "name": "Coro Polifonico Luca Marenzio di Darfo",
+    "source": "Discogs",
+    "source_artist_id": "15526440",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:518984",
+    "name": "Mystery P.",
+    "source": "Discogs",
+    "source_artist_id": "518984",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3470508",
+    "name": "Biserka Danova",
+    "source": "Discogs",
+    "source_artist_id": "3470508",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:142209",
+    "name": "Phil Perry (2)",
+    "source": "Discogs",
+    "source_artist_id": "142209",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7191915",
+    "name": "Globus-Arusto-Chor",
+    "source": "Discogs",
+    "source_artist_id": "7191915",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3769408",
+    "name": "Hugo Lycke",
+    "source": "Discogs",
+    "source_artist_id": "3769408",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:acde9b7f-9a2e-4b16-bfb6-b0943288a7a3",
+    "name": "Äffle",
+    "source": "MusicBrainz",
+    "source_artist_id": "acde9b7f-9a2e-4b16-bfb6-b0943288a7a3",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4563098",
+    "name": "Hypnotower",
+    "source": "Discogs",
+    "source_artist_id": "4563098",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2186728",
+    "name": "Gorgon (7)",
+    "source": "Discogs",
+    "source_artist_id": "2186728",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2202",
+    "name": "El-P",
+    "source": "Discogs",
+    "source_artist_id": "2202",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1530133",
+    "name": "Boogsie",
+    "source": "Discogs",
+    "source_artist_id": "1530133",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1297379",
+    "name": "Dumb Pint",
+    "source": "Discogs",
+    "source_artist_id": "1297379",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5005446",
+    "name": "Dorothee Seibert",
+    "source": "Discogs",
+    "source_artist_id": "5005446",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:44ac0be1-d872-4d90-aaaf-509668002119",
+    "name": "Obsessive",
+    "source": "MusicBrainz",
+    "source_artist_id": "44ac0be1-d872-4d90-aaaf-509668002119",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7972078",
+    "name": "Carlo Croce",
+    "source": "Discogs",
+    "source_artist_id": "7972078",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:13670083",
+    "name": "Aldo Leo",
+    "source": "Discogs",
+    "source_artist_id": "13670083",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3416169",
+    "name": "Jackson Blue Boys",
+    "source": "Discogs",
+    "source_artist_id": "3416169",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:9963682",
+    "name": "Boibeige",
+    "source": "Discogs",
+    "source_artist_id": "9963682",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:8ee1b873-520b-4b9d-a975-2946695e0002",
+    "name": "Die kleine Cornelia",
+    "source": "MusicBrainz",
+    "source_artist_id": "8ee1b873-520b-4b9d-a975-2946695e0002",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2121905",
+    "name": "Δημήτρης Πετράκος",
+    "source": "Discogs",
+    "source_artist_id": "2121905",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2036887",
+    "name": "Alfredo Lanza",
+    "source": "Discogs",
+    "source_artist_id": "2036887",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:340652",
+    "name": "François Jeanneau",
+    "source": "Discogs",
+    "source_artist_id": "340652",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:f1ad2e86-b5ed-4850-8704-bcf49e2d9d81",
+    "name": "Franky Tunes",
+    "source": "MusicBrainz",
+    "source_artist_id": "f1ad2e86-b5ed-4850-8704-bcf49e2d9d81",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7087189",
+    "name": "Ricardo Manzanares (2)",
+    "source": "Discogs",
+    "source_artist_id": "7087189",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1644743",
+    "name": "Royal Trance",
+    "source": "Discogs",
+    "source_artist_id": "1644743",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:128513",
+    "name": "Aerosol (3)",
+    "source": "Discogs",
+    "source_artist_id": "128513",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:12630587",
+    "name": "Alex Ristori",
+    "source": "Discogs",
+    "source_artist_id": "12630587",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1361677",
+    "name": "Sadistic (2)",
+    "source": "Discogs",
+    "source_artist_id": "1361677",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3327229",
+    "name": "Rolf Kunz (3)",
+    "source": "Discogs",
+    "source_artist_id": "3327229",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1103317",
+    "name": "D'jamency vs Oliver X",
+    "source": "Discogs",
+    "source_artist_id": "1103317",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4736527",
+    "name": "Gilbert Pot",
+    "source": "Discogs",
+    "source_artist_id": "4736527",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:e2593e33-0ec7-42e4-83e2-4ed35640a01d",
+    "name": "Christophe J.",
+    "source": "MusicBrainz",
+    "source_artist_id": "e2593e33-0ec7-42e4-83e2-4ed35640a01d",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1465753",
+    "name": "Accidia",
+    "source": "Discogs",
+    "source_artist_id": "1465753",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:42c34a84-0f8b-485e-b4d2-8b89a5a51419",
+    "name": "Silly Boy Blue",
+    "source": "MusicBrainz",
+    "source_artist_id": "42c34a84-0f8b-485e-b4d2-8b89a5a51419",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:b1b05ada-0721-4645-9add-37cdc0d05362",
+    "name": "Folk Magic Band",
+    "source": "MusicBrainz",
+    "source_artist_id": "b1b05ada-0721-4645-9add-37cdc0d05362",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:16338754",
+    "name": "Víctor Gutiérrez García",
+    "source": "Discogs",
+    "source_artist_id": "16338754",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5351031",
+    "name": "Marva Productions",
+    "source": "Discogs",
+    "source_artist_id": "5351031",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7326567",
+    "name": "Antartica (7)",
+    "source": "Discogs",
+    "source_artist_id": "7326567",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7517436",
+    "name": "Michael Huber (7)",
+    "source": "Discogs",
+    "source_artist_id": "7517436",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:283125",
+    "name": "Gennadi Rozhdestvensky",
+    "source": "Discogs",
+    "source_artist_id": "283125",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1559717",
+    "name": "Bernard Winsemius",
+    "source": "Discogs",
+    "source_artist_id": "1559717",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:89ab3839-a1f5-480c-aab5-31386eb5d7d6",
+    "name": "Karl Dall",
+    "source": "MusicBrainz",
+    "source_artist_id": "89ab3839-a1f5-480c-aab5-31386eb5d7d6",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:615115#artist:extra:18",
+    "name": "Stephen Pajer",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:15bc2217-5372-4720-82d1-e076b6dd2b88",
+    "name": "el Coro de Ladinamo",
+    "source": "MusicBrainz",
+    "source_artist_id": "15bc2217-5372-4720-82d1-e076b6dd2b88",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:10705936",
+    "name": "M.C. And The Brothers Of Sin",
+    "source": "Discogs",
+    "source_artist_id": "10705936",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1294480",
+    "name": "Piano Club (2)",
+    "source": "Discogs",
+    "source_artist_id": "1294480",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3275347",
+    "name": "Cicerone Ionescu",
+    "source": "Discogs",
+    "source_artist_id": "3275347",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:10750009",
+    "name": "Jens Henrik Dahl",
+    "source": "Discogs",
+    "source_artist_id": "10750009",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7156087",
+    "name": "C. Orange",
+    "source": "Discogs",
+    "source_artist_id": "7156087",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1816974",
+    "name": "Davide Brini",
+    "source": "Discogs",
+    "source_artist_id": "1816974",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7421011",
+    "name": "AGV Bergmannsklang",
+    "source": "Discogs",
+    "source_artist_id": "7421011",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:14687364",
+    "name": "Peter Erdweg",
+    "source": "Discogs",
+    "source_artist_id": "14687364",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2723879",
+    "name": "Laurence Olivier (2)",
+    "source": "Discogs",
+    "source_artist_id": "2723879",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:10567765",
+    "name": "Nino Conti",
+    "source": "Discogs",
+    "source_artist_id": "10567765",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2494782",
+    "name": "Phil Giacobbi",
+    "source": "Discogs",
+    "source_artist_id": "2494782",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2252163",
+    "name": "Aki Aleong And His Licorice Twisters",
+    "source": "Discogs",
+    "source_artist_id": "2252163",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:923148",
+    "name": "Ron Schmidt (3)",
+    "source": "Discogs",
+    "source_artist_id": "923148",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:150098",
+    "name": "Aladin",
+    "source": "Discogs",
+    "source_artist_id": "150098",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1852382",
+    "name": "Chachi (4)",
+    "source": "Discogs",
+    "source_artist_id": "1852382",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3786501",
+    "name": "Lefty Wankers",
+    "source": "Discogs",
+    "source_artist_id": "3786501",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:91881",
+    "name": "2 Dj's At Work",
+    "source": "Discogs",
+    "source_artist_id": "91881",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2853694",
+    "name": "Τζώρτζης (2)",
+    "source": "Discogs",
+    "source_artist_id": "2853694",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5639487",
+    "name": "Ellington - Tizol - Mills",
+    "source": "Discogs",
+    "source_artist_id": "5639487",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3876719",
+    "name": "Gianpaolo Conchedda",
+    "source": "Discogs",
+    "source_artist_id": "3876719",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4288594",
+    "name": "Tony Johansson (2)",
+    "source": "Discogs",
+    "source_artist_id": "4288594",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4847001",
+    "name": "Luca (76)",
+    "source": "Discogs",
+    "source_artist_id": "4847001",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:9463495",
+    "name": "Lars Strandmark (2)",
+    "source": "Discogs",
+    "source_artist_id": "9463495",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:d41466f1-ebd7-4bb2-b3ab-fdcd30cba4b9",
+    "name": "Red Devils",
+    "source": "MusicBrainz",
+    "source_artist_id": "d41466f1-ebd7-4bb2-b3ab-fdcd30cba4b9",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:10277491",
+    "name": "Rotko (4)",
+    "source": "Discogs",
+    "source_artist_id": "10277491",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:d7012ed6-d1e0-4fd7-b7e7-591295a5435f",
+    "name": "Rolando",
+    "source": "MusicBrainz",
+    "source_artist_id": "d7012ed6-d1e0-4fd7-b7e7-591295a5435f",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6775698",
+    "name": "Segadeath",
+    "source": "Discogs",
+    "source_artist_id": "6775698",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:3f2e67c9-5684-4dfd-b582-1b026669ecf7",
+    "name": "Von Gam",
+    "source": "MusicBrainz",
+    "source_artist_id": "3f2e67c9-5684-4dfd-b582-1b026669ecf7",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2277290",
+    "name": "Kati Astraeir",
+    "source": "Discogs",
+    "source_artist_id": "2277290",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:14799782",
+    "name": "Sergio Mantelli",
+    "source": "Discogs",
+    "source_artist_id": "14799782",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:16233367#artist:extra:0",
+    "name": "Identity Lab",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6963503",
+    "name": "Pierre Milanési",
+    "source": "Discogs",
+    "source_artist_id": "6963503",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3372741",
+    "name": "Luostari",
+    "source": "Discogs",
+    "source_artist_id": "3372741",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4881275",
+    "name": "Péter Serediuk",
+    "source": "Discogs",
+    "source_artist_id": "4881275",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:11112542",
+    "name": "Dominique Richard (2)",
+    "source": "Discogs",
+    "source_artist_id": "11112542",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2471763",
+    "name": "Skymning (3)",
+    "source": "Discogs",
+    "source_artist_id": "2471763",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:122678",
+    "name": "3R",
+    "source": "Discogs",
+    "source_artist_id": "122678",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6717055",
+    "name": "Asia Bieńkowska",
+    "source": "Discogs",
+    "source_artist_id": "6717055",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1042130",
+    "name": "Bernd Weitkamp",
+    "source": "Discogs",
+    "source_artist_id": "1042130",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4710880",
+    "name": "Andrea Ravasio",
+    "source": "Discogs",
+    "source_artist_id": "4710880",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:84021",
+    "name": "The Oval Language",
+    "source": "Discogs",
+    "source_artist_id": "84021",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3614715",
+    "name": "Kris Van Hees",
+    "source": "Discogs",
+    "source_artist_id": "3614715",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2188743",
+    "name": "Dave Moynihan",
+    "source": "Discogs",
+    "source_artist_id": "2188743",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1895305",
+    "name": "El Droppo",
+    "source": "Discogs",
+    "source_artist_id": "1895305",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:9653425",
+    "name": "Throw The Zwitch",
+    "source": "Discogs",
+    "source_artist_id": "9653425",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1768693",
+    "name": "Per Karlsson (2)",
+    "source": "Discogs",
+    "source_artist_id": "1768693",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:9634729",
+    "name": "Nude (29)",
+    "source": "Discogs",
+    "source_artist_id": "9634729",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5807950",
+    "name": "Coral Do-Re-Mi",
+    "source": "Discogs",
+    "source_artist_id": "5807950",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5361115",
+    "name": "The Candyman (4)",
+    "source": "Discogs",
+    "source_artist_id": "5361115",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4375329",
+    "name": "Ane Brandt",
+    "source": "Discogs",
+    "source_artist_id": "4375329",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:211734",
+    "name": "Anopheles",
+    "source": "Discogs",
+    "source_artist_id": "211734",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4070228",
+    "name": "Vas Zoltán",
+    "source": "Discogs",
+    "source_artist_id": "4070228",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1074847",
+    "name": "T. T. Thumb",
+    "source": "Discogs",
+    "source_artist_id": "1074847",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5173388",
+    "name": "Craig Willson",
+    "source": "Discogs",
+    "source_artist_id": "5173388",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:4225bd31-10a8-47a3-8645-34dd5493ef98",
+    "name": "De Gesona’s",
+    "source": "MusicBrainz",
+    "source_artist_id": "4225bd31-10a8-47a3-8645-34dd5493ef98",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5396928",
+    "name": "Sam (170)",
+    "source": "Discogs",
+    "source_artist_id": "5396928",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2819676",
+    "name": "Aulataler Volkstumsgruppe Kirchheim",
+    "source": "Discogs",
+    "source_artist_id": "2819676",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3595867",
+    "name": "Bewin",
+    "source": "Discogs",
+    "source_artist_id": "3595867",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2133600",
+    "name": "Bernhard Hunziker",
+    "source": "Discogs",
+    "source_artist_id": "2133600",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1316858",
+    "name": "Daniel Samuelsson",
+    "source": "Discogs",
+    "source_artist_id": "1316858",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5358973",
+    "name": "Carlos Sánchez (17)",
+    "source": "Discogs",
+    "source_artist_id": "5358973",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:8368788",
+    "name": "Peter van Hout (2)",
+    "source": "Discogs",
+    "source_artist_id": "8368788",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2120968",
+    "name": "K. Joe Kaïser",
+    "source": "Discogs",
+    "source_artist_id": "2120968",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:15089426",
+    "name": "Leon Frei",
+    "source": "Discogs",
+    "source_artist_id": "15089426",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3190523",
+    "name": "Rana (5)",
+    "source": "Discogs",
+    "source_artist_id": "3190523",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:594575",
+    "name": "Al Nutrition",
+    "source": "Discogs",
+    "source_artist_id": "594575",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:14191384",
+    "name": "De Heeremannen",
+    "source": "Discogs",
+    "source_artist_id": "14191384",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6141906",
+    "name": "DJ S-FX",
+    "source": "Discogs",
+    "source_artist_id": "6141906",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3861309",
+    "name": "Mur (3)",
+    "source": "Discogs",
+    "source_artist_id": "3861309",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1462889",
+    "name": "The Jaffers",
+    "source": "Discogs",
+    "source_artist_id": "1462889",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3714506",
+    "name": "Sean Pepper",
+    "source": "Discogs",
+    "source_artist_id": "3714506",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3536522",
+    "name": "Jorma Savolainen",
+    "source": "Discogs",
+    "source_artist_id": "3536522",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:87d83457-47f3-4b84-ba51-524010e2f0b2",
+    "name": "Judith Blegen",
+    "source": "MusicBrainz",
+    "source_artist_id": "87d83457-47f3-4b84-ba51-524010e2f0b2",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:14356472",
+    "name": "Global Aphasia",
+    "source": "Discogs",
+    "source_artist_id": "14356472",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:207756#artist:extra:6",
+    "name": "Desurmont / Ahmadzai",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2216935",
+    "name": "Deff Ballin",
+    "source": "Discogs",
+    "source_artist_id": "2216935",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2912007",
+    "name": "Roland Sundelin",
+    "source": "Discogs",
+    "source_artist_id": "2912007",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:9092986",
+    "name": "Elyne Dar",
+    "source": "Discogs",
+    "source_artist_id": "9092986",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2146386",
+    "name": "Michael Schreiber (4)",
+    "source": "Discogs",
+    "source_artist_id": "2146386",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4567504",
+    "name": "Mike En Wendy",
+    "source": "Discogs",
+    "source_artist_id": "4567504",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:37654881#artist:extra:0",
+    "name": "Alain Marouani",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1701285",
+    "name": "Deon (6)",
+    "source": "Discogs",
+    "source_artist_id": "1701285",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1625113",
+    "name": "Frédéric Dard",
+    "source": "Discogs",
+    "source_artist_id": "1625113",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4786397",
+    "name": "Michael Winkel Madsen",
+    "source": "Discogs",
+    "source_artist_id": "4786397",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:9011666f-9c7d-4278-b3db-5af0a96f162b",
+    "name": "Jack Bruins",
+    "source": "MusicBrainz",
+    "source_artist_id": "9011666f-9c7d-4278-b3db-5af0a96f162b",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6724496",
+    "name": "Tuna De La E.T. De Aparejadores",
+    "source": "Discogs",
+    "source_artist_id": "6724496",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4585989",
+    "name": "san2design.de",
+    "source": "Discogs",
+    "source_artist_id": "4585989",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3670512",
+    "name": "Eric Farla",
+    "source": "Discogs",
+    "source_artist_id": "3670512",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:d8bc8d80-5705-4ed4-b358-6235df491f97",
+    "name": "Seidemann",
+    "source": "MusicBrainz",
+    "source_artist_id": "d8bc8d80-5705-4ed4-b358-6235df491f97",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4805783",
+    "name": "Duo Graf-Goergen",
+    "source": "Discogs",
+    "source_artist_id": "4805783",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7701757",
+    "name": "Luis Barragán y su Conjunto",
+    "source": "Discogs",
+    "source_artist_id": "7701757",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:230500",
+    "name": "Sixpence None The Richer",
+    "source": "Discogs",
+    "source_artist_id": "230500",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:1d97244e-d72b-4b8c-967d-ae5eca7b2b5c",
+    "name": "Breakaway",
+    "source": "MusicBrainz",
+    "source_artist_id": "1d97244e-d72b-4b8c-967d-ae5eca7b2b5c",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:349024",
+    "name": "Sultans Of Dance",
+    "source": "Discogs",
+    "source_artist_id": "349024",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6383981",
+    "name": "Les Joyeux Supporters",
+    "source": "Discogs",
+    "source_artist_id": "6383981",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1281767",
+    "name": "Brigitte Hamers",
+    "source": "Discogs",
+    "source_artist_id": "1281767",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2825815",
+    "name": "Jalil (3)",
+    "source": "Discogs",
+    "source_artist_id": "2825815",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3190290",
+    "name": "Harry Edison Sextet",
+    "source": "Discogs",
+    "source_artist_id": "3190290",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4461049",
+    "name": "Helena & John",
+    "source": "Discogs",
+    "source_artist_id": "4461049",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:220807",
+    "name": "Stathis Lazarides",
+    "source": "Discogs",
+    "source_artist_id": "220807",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:1448045#artist:extra:1",
+    "name": "DBS Cru",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:8967952",
+    "name": "Blaskapelle Jahrsdorf",
+    "source": "Discogs",
+    "source_artist_id": "8967952",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1406931",
+    "name": "Hammertown",
+    "source": "Discogs",
+    "source_artist_id": "1406931",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3673680",
+    "name": "Jopper Nacommakote",
+    "source": "Discogs",
+    "source_artist_id": "3673680",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:413354",
+    "name": "Michael Braver",
+    "source": "Discogs",
+    "source_artist_id": "413354",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2130434",
+    "name": "Pupi Legarreta",
+    "source": "Discogs",
+    "source_artist_id": "2130434",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:10959092",
+    "name": "Watson & Holmes",
+    "source": "Discogs",
+    "source_artist_id": "10959092",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:989043",
+    "name": "Bill Hardman Quintet",
+    "source": "Discogs",
+    "source_artist_id": "989043",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1839198",
+    "name": "Daniel Delamard",
+    "source": "Discogs",
+    "source_artist_id": "1839198",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:16356631",
+    "name": "Atom Juice",
+    "source": "Discogs",
+    "source_artist_id": "16356631",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4292966",
+    "name": "Alex Mofa Gang",
+    "source": "Discogs",
+    "source_artist_id": "4292966",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:0cf9eb89-f883-444b-a483-056ba5312739",
+    "name": "Love Generation",
+    "source": "MusicBrainz",
+    "source_artist_id": "0cf9eb89-f883-444b-a483-056ba5312739",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:16077411",
+    "name": "Joèu Meffre",
+    "source": "Discogs",
+    "source_artist_id": "16077411",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2893252",
+    "name": "Jan Ölmeskog",
+    "source": "Discogs",
+    "source_artist_id": "2893252",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:538ad8f5-738e-4242-a661-ce02305984c6",
+    "name": "De Koolmeesjes",
+    "source": "MusicBrainz",
+    "source_artist_id": "538ad8f5-738e-4242-a661-ce02305984c6",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:287771",
+    "name": "Olivia (2)",
+    "source": "Discogs",
+    "source_artist_id": "287771",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:11803106",
+    "name": "Patrick Guyot (3)",
+    "source": "Discogs",
+    "source_artist_id": "11803106",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:844496",
+    "name": "M. Bizzo",
+    "source": "Discogs",
+    "source_artist_id": "844496",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6149204",
+    "name": "Rolf ter Veer",
+    "source": "Discogs",
+    "source_artist_id": "6149204",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:2653330#artist:extra:9",
+    "name": "Marc Liégeois",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:16967320",
+    "name": "Fellax",
+    "source": "Discogs",
+    "source_artist_id": "16967320",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2586749",
+    "name": "Josep Mª Civit",
+    "source": "Discogs",
+    "source_artist_id": "2586749",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4228936",
+    "name": "Latouille",
+    "source": "Discogs",
+    "source_artist_id": "4228936",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:11867972",
+    "name": "Gyorg II",
+    "source": "Discogs",
+    "source_artist_id": "11867972",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1531008",
+    "name": "Marc Fitzek",
+    "source": "Discogs",
+    "source_artist_id": "1531008",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:125b955b-6a0e-4f81-8955-ed8e54136d8d",
+    "name": "Juho Viljanen",
+    "source": "MusicBrainz",
+    "source_artist_id": "125b955b-6a0e-4f81-8955-ed8e54136d8d",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:aa778966-aa07-4c7b-af62-1aefa74ad29b",
+    "name": "Anabis",
+    "source": "MusicBrainz",
+    "source_artist_id": "aa778966-aa07-4c7b-af62-1aefa74ad29b",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3003763",
+    "name": "Maarten Seybel",
+    "source": "Discogs",
+    "source_artist_id": "3003763",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:f4700309-1bb7-48ab-9fab-0f78e924e5b5",
+    "name": "Danellatron",
+    "source": "MusicBrainz",
+    "source_artist_id": "f4700309-1bb7-48ab-9fab-0f78e924e5b5",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:80b77d6e-15c8-4b0b-90e6-824b93d68bd6",
+    "name": "Tournesol",
+    "source": "MusicBrainz",
+    "source_artist_id": "80b77d6e-15c8-4b0b-90e6-824b93d68bd6",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1099714",
+    "name": "Călin Torsan",
+    "source": "Discogs",
+    "source_artist_id": "1099714",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:798348",
+    "name": "Bob-Y",
+    "source": "Discogs",
+    "source_artist_id": "798348",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7390679",
+    "name": "Popadiclo",
+    "source": "Discogs",
+    "source_artist_id": "7390679",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:531d7894-99ef-43c6-92ad-56ab5145ec06",
+    "name": "The Born Free Family",
+    "source": "MusicBrainz",
+    "source_artist_id": "531d7894-99ef-43c6-92ad-56ab5145ec06",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3986843",
+    "name": "Michael Nüchtern",
+    "source": "Discogs",
+    "source_artist_id": "3986843",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1924540",
+    "name": "Raimo Nurmi",
+    "source": "Discogs",
+    "source_artist_id": "1924540",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7055768",
+    "name": "João Marques (11)",
+    "source": "Discogs",
+    "source_artist_id": "7055768",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4393153",
+    "name": "Juha Nuutti",
+    "source": "Discogs",
+    "source_artist_id": "4393153",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6099207",
+    "name": "Joël Bosset",
+    "source": "Discogs",
+    "source_artist_id": "6099207",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1207236",
+    "name": "Strapps",
+    "source": "Discogs",
+    "source_artist_id": "1207236",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:bdc04329-8622-41e1-9aef-7e398905466a",
+    "name": "Heretoir",
+    "source": "MusicBrainz",
+    "source_artist_id": "bdc04329-8622-41e1-9aef-7e398905466a",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:92806edb-a3dc-4d20-9680-a7d36bea5618",
+    "name": "The Kaseko Master",
+    "source": "MusicBrainz",
+    "source_artist_id": "92806edb-a3dc-4d20-9680-a7d36bea5618",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3927349",
+    "name": "Elis Björkman",
+    "source": "Discogs",
+    "source_artist_id": "3927349",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1843258",
+    "name": "George Varra",
+    "source": "Discogs",
+    "source_artist_id": "1843258",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1129360",
+    "name": "Inve",
+    "source": "Discogs",
+    "source_artist_id": "1129360",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4062340",
+    "name": "Nico Wagenkamp",
+    "source": "Discogs",
+    "source_artist_id": "4062340",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:18096006",
+    "name": "Complesso Portigliatti",
+    "source": "Discogs",
+    "source_artist_id": "18096006",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6763296",
+    "name": "Szczepan Inglot",
+    "source": "Discogs",
+    "source_artist_id": "6763296",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:019f73df-915e-477b-b026-a2a2740df534",
+    "name": "Khanate",
+    "source": "MusicBrainz",
+    "source_artist_id": "019f73df-915e-477b-b026-a2a2740df534",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3472507",
+    "name": "Billy Joe Reisch",
+    "source": "Discogs",
+    "source_artist_id": "3472507",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2694955",
+    "name": "Bruno Sinclair (2)",
+    "source": "Discogs",
+    "source_artist_id": "2694955",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:326499",
+    "name": "Pulsar Power",
+    "source": "Discogs",
+    "source_artist_id": "326499",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3374594",
+    "name": "Slim Dortch",
+    "source": "Discogs",
+    "source_artist_id": "3374594",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1979675",
+    "name": "Rikki Ström",
+    "source": "Discogs",
+    "source_artist_id": "1979675",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:fdcaf264-cfae-4179-88a1-67b9712b268a",
+    "name": "Ragnaröck",
+    "source": "MusicBrainz",
+    "source_artist_id": "fdcaf264-cfae-4179-88a1-67b9712b268a",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:19ea9137-1914-4c03-850a-df4c05c524e0",
+    "name": "Moose Dawa",
+    "source": "MusicBrainz",
+    "source_artist_id": "19ea9137-1914-4c03-850a-df4c05c524e0",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:94dcb256-e0fa-4893-b3f7-a0b6985e158a",
+    "name": "No More",
+    "source": "MusicBrainz",
+    "source_artist_id": "94dcb256-e0fa-4893-b3f7-a0b6985e158a",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1455777",
+    "name": "RVIVR",
+    "source": "Discogs",
+    "source_artist_id": "1455777",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4570101",
+    "name": "Phonographic",
+    "source": "Discogs",
+    "source_artist_id": "4570101",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:16170886",
+    "name": "Domking",
+    "source": "Discogs",
+    "source_artist_id": "16170886",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:693472",
+    "name": "Klaus Mitffoch",
+    "source": "Discogs",
+    "source_artist_id": "693472",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:a8e0aec9-a946-44d6-8843-a04e5b5e425e",
+    "name": "Telstar Koor en Orkest",
+    "source": "MusicBrainz",
+    "source_artist_id": "a8e0aec9-a946-44d6-8843-a04e5b5e425e",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:9546697",
+    "name": "Władysław Juroszek",
+    "source": "Discogs",
+    "source_artist_id": "9546697",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2227354",
+    "name": "Lars Larholm",
+    "source": "Discogs",
+    "source_artist_id": "2227354",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4105952",
+    "name": "Kaj Börjesson",
+    "source": "Discogs",
+    "source_artist_id": "4105952",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:133267",
+    "name": "Sarah J. Brown",
+    "source": "Discogs",
+    "source_artist_id": "133267",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:1146248#artist:extra:3",
+    "name": "DJ Arman",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3558112",
+    "name": "Pretty Mery K",
+    "source": "Discogs",
+    "source_artist_id": "3558112",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7393188",
+    "name": "Mats Arnell",
+    "source": "Discogs",
+    "source_artist_id": "7393188",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:8966149",
+    "name": "Old Farmers",
+    "source": "Discogs",
+    "source_artist_id": "8966149",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2443134",
+    "name": "Laure Bergheaud",
+    "source": "Discogs",
+    "source_artist_id": "2443134",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2929899",
+    "name": "Gunnar Nehls",
+    "source": "Discogs",
+    "source_artist_id": "2929899",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:617510",
+    "name": "Chus L. Esteban",
+    "source": "Discogs",
+    "source_artist_id": "617510",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3784437",
+    "name": "Grethe Thordahl",
+    "source": "Discogs",
+    "source_artist_id": "3784437",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3168990",
+    "name": "Matt Smith (31)",
+    "source": "Discogs",
+    "source_artist_id": "3168990",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4259568",
+    "name": "John Rowalt",
+    "source": "Discogs",
+    "source_artist_id": "4259568",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5713887",
+    "name": "Biber Herrmann",
+    "source": "Discogs",
+    "source_artist_id": "5713887",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:12848900",
+    "name": "Heuschreck-Chor",
+    "source": "Discogs",
+    "source_artist_id": "12848900",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1792425",
+    "name": "Ντόρα Γιαννακοπούλου",
+    "source": "Discogs",
+    "source_artist_id": "1792425",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:357469",
+    "name": "Marc Francia",
+    "source": "Discogs",
+    "source_artist_id": "357469",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3105546",
+    "name": "Mascha van Nieuwkerk",
+    "source": "Discogs",
+    "source_artist_id": "3105546",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1069714",
+    "name": "Bill Wood (5)",
+    "source": "Discogs",
+    "source_artist_id": "1069714",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:573403",
+    "name": "Les Objets",
+    "source": "Discogs",
+    "source_artist_id": "573403",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4177275",
+    "name": "Basic School Brno Plovdivská",
+    "source": "Discogs",
+    "source_artist_id": "4177275",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:11957235#artist:extra:5",
+    "name": "T. Carbone",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:460206",
+    "name": "Katarzyna Nosowska",
+    "source": "Discogs",
+    "source_artist_id": "460206",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1584929",
+    "name": "Mads Nørregård",
+    "source": "Discogs",
+    "source_artist_id": "1584929",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:3e24470f-5312-4d8d-809e-040b5076464b",
+    "name": "Limaçon",
+    "source": "MusicBrainz",
+    "source_artist_id": "3e24470f-5312-4d8d-809e-040b5076464b",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5829588",
+    "name": "Λίτσα Μαργαρίτη",
+    "source": "Discogs",
+    "source_artist_id": "5829588",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5064086",
+    "name": "Alain Feliciane",
+    "source": "Discogs",
+    "source_artist_id": "5064086",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1680918",
+    "name": "Ray Cool Orchestra",
+    "source": "Discogs",
+    "source_artist_id": "1680918",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3370490",
+    "name": "The Dance Band (3)",
+    "source": "Discogs",
+    "source_artist_id": "3370490",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:13132419",
+    "name": "Phillip Joseph (2)",
+    "source": "Discogs",
+    "source_artist_id": "13132419",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:9643198",
+    "name": "Gianfranco Marraffa",
+    "source": "Discogs",
+    "source_artist_id": "9643198",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1386095",
+    "name": "Rinaldo Mazzoli",
+    "source": "Discogs",
+    "source_artist_id": "1386095",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:555772",
+    "name": "Kouta",
+    "source": "Discogs",
+    "source_artist_id": "555772",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:4a173ab6-4bc4-4007-bfc8-267db17e2ad6",
+    "name": "Randomize",
+    "source": "MusicBrainz",
+    "source_artist_id": "4a173ab6-4bc4-4007-bfc8-267db17e2ad6",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:7edeeb0b-9915-4dba-ad7e-d98a1a3707d0",
+    "name": "J. Marie",
+    "source": "MusicBrainz",
+    "source_artist_id": "7edeeb0b-9915-4dba-ad7e-d98a1a3707d0",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1118169",
+    "name": "The Legacy (3)",
+    "source": "Discogs",
+    "source_artist_id": "1118169",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1867132",
+    "name": "Radavique",
+    "source": "Discogs",
+    "source_artist_id": "1867132",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4279387",
+    "name": "Lasse Martin-Lönndahl",
+    "source": "Discogs",
+    "source_artist_id": "4279387",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:c72cd63c-b787-4d23-9a2e-48a72a6e3ef5",
+    "name": "Franky",
+    "source": "MusicBrainz",
+    "source_artist_id": "c72cd63c-b787-4d23-9a2e-48a72a6e3ef5",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:18134241",
+    "name": "Hagen Kraag",
+    "source": "Discogs",
+    "source_artist_id": "18134241",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1208107",
+    "name": "PH 7 (4)",
+    "source": "Discogs",
+    "source_artist_id": "1208107",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:9539593",
+    "name": "Orkiestra Kameralna Teatru Wielkiego W Warszawie",
+    "source": "Discogs",
+    "source_artist_id": "9539593",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2665837",
+    "name": "Röda Stjärnan",
+    "source": "Discogs",
+    "source_artist_id": "2665837",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:1095914#artist:extra:4",
+    "name": "Sanji Tandan",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:1148668#artist:extra:1",
+    "name": "Carlos Dekeyrel",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:07147be7-fdb9-444c-94ad-0b1721818e86",
+    "name": "10.000 km² gegen die Zeit",
+    "source": "MusicBrainz",
+    "source_artist_id": "07147be7-fdb9-444c-94ad-0b1721818e86",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7367235",
+    "name": "Gennaro Orefice",
+    "source": "Discogs",
+    "source_artist_id": "7367235",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:772004",
+    "name": "Tyrone Jefferson",
+    "source": "Discogs",
+    "source_artist_id": "772004",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5538831",
+    "name": "Monk Mic",
+    "source": "Discogs",
+    "source_artist_id": "5538831",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:26186813#artist:extra:0",
+    "name": "Thure",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4084367",
+    "name": "Elżbieta Warchałowska-Markowicz",
+    "source": "Discogs",
+    "source_artist_id": "4084367",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:772055",
+    "name": "C. Davard",
+    "source": "Discogs",
+    "source_artist_id": "772055",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3909687",
+    "name": "Jean Poncet",
+    "source": "Discogs",
+    "source_artist_id": "3909687",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:84053",
+    "name": "Art Of Primitive Sound",
+    "source": "Discogs",
+    "source_artist_id": "84053",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2055691",
+    "name": "Stan Getz And His Swedish Jazzmen",
+    "source": "Discogs",
+    "source_artist_id": "2055691",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:85527",
+    "name": "Midnight",
+    "source": "Discogs",
+    "source_artist_id": "85527",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:56903626-66ab-4a2f-8aee-213d0e293eb5",
+    "name": "Johan",
+    "source": "MusicBrainz",
+    "source_artist_id": "56903626-66ab-4a2f-8aee-213d0e293eb5",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:9963949",
+    "name": "Francesco Fusca",
+    "source": "Discogs",
+    "source_artist_id": "9963949",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3133261",
+    "name": "Lord Of Giant",
+    "source": "Discogs",
+    "source_artist_id": "3133261",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:35523622#artist:extra:12",
+    "name": "Phil Chess",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:15826784",
+    "name": "Christa Zwingenberger",
+    "source": "Discogs",
+    "source_artist_id": "15826784",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2940615",
+    "name": "Al Sargent",
+    "source": "Discogs",
+    "source_artist_id": "2940615",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:6778898d-f6ed-4d8c-abb7-61e921818739",
+    "name": "Styles",
+    "source": "MusicBrainz",
+    "source_artist_id": "6778898d-f6ed-4d8c-abb7-61e921818739",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3915733",
+    "name": "Perojan Brothers",
+    "source": "Discogs",
+    "source_artist_id": "3915733",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:361626",
+    "name": "Saulius Sondeckis",
+    "source": "Discogs",
+    "source_artist_id": "361626",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4134986",
+    "name": "Diethelm Von Kühlungsborn",
+    "source": "Discogs",
+    "source_artist_id": "4134986",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:301710",
+    "name": "Ziggy XY",
+    "source": "Discogs",
+    "source_artist_id": "301710",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3291529",
+    "name": "Ko de Visser",
+    "source": "Discogs",
+    "source_artist_id": "3291529",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:853933",
+    "name": "Bobby Siems",
+    "source": "Discogs",
+    "source_artist_id": "853933",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2633441",
+    "name": "Marilyn Graham",
+    "source": "Discogs",
+    "source_artist_id": "2633441",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:476527",
+    "name": "Michele Simonotti",
+    "source": "Discogs",
+    "source_artist_id": "476527",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1449560",
+    "name": "Karim Qqru",
+    "source": "Discogs",
+    "source_artist_id": "1449560",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2174138",
+    "name": "Ryan (71)",
+    "source": "Discogs",
+    "source_artist_id": "2174138",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5495146",
+    "name": "JøBurg",
+    "source": "Discogs",
+    "source_artist_id": "5495146",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:10921849",
+    "name": "Orchestre Albert Cluzet",
+    "source": "Discogs",
+    "source_artist_id": "10921849",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3851387",
+    "name": "Koop Geersing",
+    "source": "Discogs",
+    "source_artist_id": "3851387",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2422608",
+    "name": "James Pulk",
+    "source": "Discogs",
+    "source_artist_id": "2422608",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6627070",
+    "name": "Alessandro Gariazzo",
+    "source": "Discogs",
+    "source_artist_id": "6627070",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2342583",
+    "name": "Abe Frajndlich",
+    "source": "Discogs",
+    "source_artist_id": "2342583",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7083283",
+    "name": "Tomás Fernando Joanes Almaraz",
+    "source": "Discogs",
+    "source_artist_id": "7083283",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7191582",
+    "name": "Antoine Arjac",
+    "source": "Discogs",
+    "source_artist_id": "7191582",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:00611fbe-786b-47ed-b770-94f02fe12ab0",
+    "name": "Effe Plat",
+    "source": "MusicBrainz",
+    "source_artist_id": "00611fbe-786b-47ed-b770-94f02fe12ab0",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:31881694#artist:extra:6",
+    "name": "RB Tayskii",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:63d4a882-dfb1-468b-b3ed-32aa6e31001f",
+    "name": "Smith n Hack",
+    "source": "MusicBrainz",
+    "source_artist_id": "63d4a882-dfb1-468b-b3ed-32aa6e31001f",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3415987",
+    "name": "Vilmo Rossi",
+    "source": "Discogs",
+    "source_artist_id": "3415987",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:16068939",
+    "name": "Peter Björklund (7)",
+    "source": "Discogs",
+    "source_artist_id": "16068939",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2673262",
+    "name": "Nagual (6)",
+    "source": "Discogs",
+    "source_artist_id": "2673262",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2457577",
+    "name": "Jan Broer",
+    "source": "Discogs",
+    "source_artist_id": "2457577",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:773892",
+    "name": "Josef Marc",
+    "source": "Discogs",
+    "source_artist_id": "773892",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:496720",
+    "name": "Arthur Askey",
+    "source": "Discogs",
+    "source_artist_id": "496720",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:8dc8e21c-8656-40ed-9101-be05c9d76c50",
+    "name": "Jean-Marie Redon",
+    "source": "MusicBrainz",
+    "source_artist_id": "8dc8e21c-8656-40ed-9101-be05c9d76c50",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3581875",
+    "name": "Mladen Bačić",
+    "source": "Discogs",
+    "source_artist_id": "3581875",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3551464",
+    "name": "DJ Hypercutz",
+    "source": "Discogs",
+    "source_artist_id": "3551464",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6749347",
+    "name": "Zither-Mandolinen- Und Harmonikaklub Eberstadt",
+    "source": "Discogs",
+    "source_artist_id": "6749347",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2163939",
+    "name": "Kjell-Arne Olsson",
+    "source": "Discogs",
+    "source_artist_id": "2163939",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1611388",
+    "name": "Martin Obermeier",
+    "source": "Discogs",
+    "source_artist_id": "1611388",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1646503",
+    "name": "Franz Reischl",
+    "source": "Discogs",
+    "source_artist_id": "1646503",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:9297430",
+    "name": "Vladdy",
+    "source": "Discogs",
+    "source_artist_id": "9297430",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:15996624",
+    "name": "Rafaparalisis y Los Adictos",
+    "source": "Discogs",
+    "source_artist_id": "15996624",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:15545046",
+    "name": "Friedrich W. Harting",
+    "source": "Discogs",
+    "source_artist_id": "15545046",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2985186",
+    "name": "Aldo Peter",
+    "source": "Discogs",
+    "source_artist_id": "2985186",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2345330",
+    "name": "Radovan Orth",
+    "source": "Discogs",
+    "source_artist_id": "2345330",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3130994",
+    "name": "Shon Cooper",
+    "source": "Discogs",
+    "source_artist_id": "3130994",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:784472b3-42e4-49c2-bb56-aff093c32f9d",
+    "name": "Frieda en Frits",
+    "source": "MusicBrainz",
+    "source_artist_id": "784472b3-42e4-49c2-bb56-aff093c32f9d",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:92050",
+    "name": "The Clark Sisters",
+    "source": "Discogs",
+    "source_artist_id": "92050",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1444419",
+    "name": "Alfonsas Vidugiris",
+    "source": "Discogs",
+    "source_artist_id": "1444419",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6117763",
+    "name": "Bertil Pettersson (4)",
+    "source": "Discogs",
+    "source_artist_id": "6117763",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:276341",
+    "name": "Anal Cunt",
+    "source": "Discogs",
+    "source_artist_id": "276341",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1147913",
+    "name": "Claude Chantal",
+    "source": "Discogs",
+    "source_artist_id": "1147913",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4735101",
+    "name": "The Second Hand Orchestra",
+    "source": "Discogs",
+    "source_artist_id": "4735101",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1724643",
+    "name": "Morganmasondowns",
+    "source": "Discogs",
+    "source_artist_id": "1724643",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1698495",
+    "name": "Santos Martinez",
+    "source": "Discogs",
+    "source_artist_id": "1698495",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:8139036",
+    "name": "Maija-Liisa Nöjd",
+    "source": "Discogs",
+    "source_artist_id": "8139036",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2368393",
+    "name": "Trio Pohjola",
+    "source": "Discogs",
+    "source_artist_id": "2368393",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5769641",
+    "name": "Nils-Erik \"Fiddling\" Sandell Och Hans Kofösare",
+    "source": "Discogs",
+    "source_artist_id": "5769641",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:59811",
+    "name": "T-Cut-F",
+    "source": "Discogs",
+    "source_artist_id": "59811",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:29268886#artist:extra:8",
+    "name": "Bartha Krisztián",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1554060",
+    "name": "Franco Crudo",
+    "source": "Discogs",
+    "source_artist_id": "1554060",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:7560eb60-5eb4-4dd5-8590-6079dbc50d76",
+    "name": "Verenigd Vrouwenkoor",
+    "source": "MusicBrainz",
+    "source_artist_id": "7560eb60-5eb4-4dd5-8590-6079dbc50d76",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4566119",
+    "name": "Γιώργος Σαρρής (2)",
+    "source": "Discogs",
+    "source_artist_id": "4566119",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:540682",
+    "name": "Gas Lipstick",
+    "source": "Discogs",
+    "source_artist_id": "540682",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7022663",
+    "name": "Don Glow",
+    "source": "Discogs",
+    "source_artist_id": "7022663",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6645676",
+    "name": "Co De Nijs",
+    "source": "Discogs",
+    "source_artist_id": "6645676",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5150972",
+    "name": "Παναγιώτης Καμπάνης",
+    "source": "Discogs",
+    "source_artist_id": "5150972",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7677814",
+    "name": "The New Worcester Band",
+    "source": "Discogs",
+    "source_artist_id": "7677814",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:554488",
+    "name": "M. Kutscher",
+    "source": "Discogs",
+    "source_artist_id": "554488",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7705976",
+    "name": "Hanna (47)",
+    "source": "Discogs",
+    "source_artist_id": "7705976",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6362849",
+    "name": "Martyne Hincq",
+    "source": "Discogs",
+    "source_artist_id": "6362849",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:32552613#artist:extra:0",
+    "name": "Mazatl",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2391875",
+    "name": "Rozanne",
+    "source": "Discogs",
+    "source_artist_id": "2391875",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:4500df61-a42d-4ffc-a0fb-ec57c2f190ae",
+    "name": "Bertha & Friends",
+    "source": "MusicBrainz",
+    "source_artist_id": "4500df61-a42d-4ffc-a0fb-ec57c2f190ae",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:848740",
+    "name": "Bruno Schrecker",
+    "source": "Discogs",
+    "source_artist_id": "848740",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:b3188cb4-ba72-4eb0-9565-aea7cc22fd00",
+    "name": "Marina Vlad",
+    "source": "MusicBrainz",
+    "source_artist_id": "b3188cb4-ba72-4eb0-9565-aea7cc22fd00",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1699471",
+    "name": "Marion Wright",
+    "source": "Discogs",
+    "source_artist_id": "1699471",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6691851",
+    "name": "Jacob Sode",
+    "source": "Discogs",
+    "source_artist_id": "6691851",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4559864",
+    "name": "Janne Heino",
+    "source": "Discogs",
+    "source_artist_id": "4559864",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:529399",
+    "name": "Waiting Ad Libitum",
+    "source": "Discogs",
+    "source_artist_id": "529399",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4024623",
+    "name": "Cristina Carvalho (2)",
+    "source": "Discogs",
+    "source_artist_id": "4024623",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:1c92741a-6ba8-44f7-99c6-a27bc13eb930",
+    "name": "Merrell Fankhauser",
+    "source": "MusicBrainz",
+    "source_artist_id": "1c92741a-6ba8-44f7-99c6-a27bc13eb930",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2946180",
+    "name": "Italo Nicoletti",
+    "source": "Discogs",
+    "source_artist_id": "2946180",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2338620",
+    "name": "Owe Thörnqvist Och Hans Loppulärorkester",
+    "source": "Discogs",
+    "source_artist_id": "2338620",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1247467",
+    "name": "Wood Lane",
+    "source": "Discogs",
+    "source_artist_id": "1247467",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:10211530",
+    "name": "Shelley Hicks",
+    "source": "Discogs",
+    "source_artist_id": "10211530",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:977727#artist:extra:0",
+    "name": "Maes J.C.",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2537875",
+    "name": "Gerry Gottus",
+    "source": "Discogs",
+    "source_artist_id": "2537875",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1108608",
+    "name": "Jovan Živanović",
+    "source": "Discogs",
+    "source_artist_id": "1108608",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:740408#artist:extra:3",
+    "name": "Gianfranco Bortolotti",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3027080",
+    "name": "Rita Van Hoof",
+    "source": "Discogs",
+    "source_artist_id": "3027080",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1665148",
+    "name": "G. P. Grand Passion",
+    "source": "Discogs",
+    "source_artist_id": "1665148",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1827824",
+    "name": "Composition Arts",
+    "source": "Discogs",
+    "source_artist_id": "1827824",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:625136",
+    "name": "Lynn Ourso",
+    "source": "Discogs",
+    "source_artist_id": "625136",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2178273",
+    "name": "Stortån",
+    "source": "Discogs",
+    "source_artist_id": "2178273",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1509741",
+    "name": "Sandro Manusso",
+    "source": "Discogs",
+    "source_artist_id": "1509741",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1120509",
+    "name": "Joe Timer",
+    "source": "Discogs",
+    "source_artist_id": "1120509",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:3949bcae-4ee7-443d-80c9-534125d75c55",
+    "name": "H.P. Lovecraft",
+    "source": "MusicBrainz",
+    "source_artist_id": "3949bcae-4ee7-443d-80c9-534125d75c55",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2260329",
+    "name": "Klas Sjöblom",
+    "source": "Discogs",
+    "source_artist_id": "2260329",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5288956",
+    "name": "Jack Roland",
+    "source": "Discogs",
+    "source_artist_id": "5288956",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:003b2747-b74a-46c1-a51e-aeaffe88256c",
+    "name": "Erdmöbel",
+    "source": "MusicBrainz",
+    "source_artist_id": "003b2747-b74a-46c1-a51e-aeaffe88256c",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3561395",
+    "name": "Tuomas Martio",
+    "source": "Discogs",
+    "source_artist_id": "3561395",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4427854",
+    "name": "Timo Lindholm (3)",
+    "source": "Discogs",
+    "source_artist_id": "4427854",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:4539758#artist:extra:16",
+    "name": "Alcindor",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2152391",
+    "name": "Cool Feet",
+    "source": "Discogs",
+    "source_artist_id": "2152391",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2487478",
+    "name": "Luc Verstralen",
+    "source": "Discogs",
+    "source_artist_id": "2487478",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:2899641#artist:extra:8",
+    "name": "Raquel Calvo",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:18057867",
+    "name": "Joan Pérez i Artola",
+    "source": "Discogs",
+    "source_artist_id": "18057867",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:11741129",
+    "name": "Dieter Böhme",
+    "source": "Discogs",
+    "source_artist_id": "11741129",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:77250a7a-12ba-40c5-a16a-cef015abcc98",
+    "name": "Marky Mark and the Funky Bunch",
+    "source": "MusicBrainz",
+    "source_artist_id": "77250a7a-12ba-40c5-a16a-cef015abcc98",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2476650",
+    "name": "Mike Lewthorne",
+    "source": "Discogs",
+    "source_artist_id": "2476650",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4410079",
+    "name": "Dick van Male",
+    "source": "Discogs",
+    "source_artist_id": "4410079",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2501312",
+    "name": "Franchino Gioielli",
+    "source": "Discogs",
+    "source_artist_id": "2501312",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:8323206",
+    "name": "Dominique Piollet",
+    "source": "Discogs",
+    "source_artist_id": "8323206",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:cfeb3b0c-84a4-4220-bf72-0f389de69386",
+    "name": "E.O.G.",
+    "source": "MusicBrainz",
+    "source_artist_id": "cfeb3b0c-84a4-4220-bf72-0f389de69386",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4479734",
+    "name": "Martin Serner",
+    "source": "Discogs",
+    "source_artist_id": "4479734",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2709102",
+    "name": "Les Gougou De Zarzis",
+    "source": "Discogs",
+    "source_artist_id": "2709102",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:9985795",
+    "name": "Werner Saftel",
+    "source": "Discogs",
+    "source_artist_id": "9985795",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:14234986",
+    "name": "Orchestre Attractif International Copacabana",
+    "source": "Discogs",
+    "source_artist_id": "14234986",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6754303",
+    "name": "Αρ. Καλαϊτζάκης",
+    "source": "Discogs",
+    "source_artist_id": "6754303",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4214824",
+    "name": "César Dégano",
+    "source": "Discogs",
+    "source_artist_id": "4214824",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1830031",
+    "name": "Gavin Ross",
+    "source": "Discogs",
+    "source_artist_id": "1830031",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:15406101",
+    "name": "Advisory Board",
+    "source": "Discogs",
+    "source_artist_id": "15406101",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7924337",
+    "name": "Beate Hemmer",
+    "source": "Discogs",
+    "source_artist_id": "7924337",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1967454",
+    "name": "Max Ostberg",
+    "source": "Discogs",
+    "source_artist_id": "1967454",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7400535",
+    "name": "A.I. Vuk",
+    "source": "Discogs",
+    "source_artist_id": "7400535",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:792581",
+    "name": "Reality Souljahs",
+    "source": "Discogs",
+    "source_artist_id": "792581",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3333619",
+    "name": "Marçal Gols",
+    "source": "Discogs",
+    "source_artist_id": "3333619",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:8284061",
+    "name": "Grand Safari Du Zaire",
+    "source": "Discogs",
+    "source_artist_id": "8284061",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1385607",
+    "name": "Jose Luís Frías",
+    "source": "Discogs",
+    "source_artist_id": "1385607",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:273629",
+    "name": "Mark Rivera",
+    "source": "Discogs",
+    "source_artist_id": "273629",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:adc2d601-41de-4da4-833b-1a8528c209eb",
+    "name": "Blanks 77",
+    "source": "MusicBrainz",
+    "source_artist_id": "adc2d601-41de-4da4-833b-1a8528c209eb",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1622568",
+    "name": "Arthur Bernstein (2)",
+    "source": "Discogs",
+    "source_artist_id": "1622568",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1146594",
+    "name": "Bill McCord",
+    "source": "Discogs",
+    "source_artist_id": "1146594",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2101742",
+    "name": "Grupa Wok. \"Sebastian\"",
+    "source": "Discogs",
+    "source_artist_id": "2101742",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:1fb15a78-f73c-4583-8090-ea5e6cfd7e16",
+    "name": "Kirsty Hawkshaw",
+    "source": "MusicBrainz",
+    "source_artist_id": "1fb15a78-f73c-4583-8090-ea5e6cfd7e16",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:54d1d15c-db13-4621-883c-3f9376ea6cc5",
+    "name": "Ernst",
+    "source": "MusicBrainz",
+    "source_artist_id": "54d1d15c-db13-4621-883c-3f9376ea6cc5",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1937851",
+    "name": "David Leinheardt",
+    "source": "Discogs",
+    "source_artist_id": "1937851",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4488925",
+    "name": "Jean Chapelle",
+    "source": "Discogs",
+    "source_artist_id": "4488925",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:70993",
+    "name": "Hacienda (2)",
+    "source": "Discogs",
+    "source_artist_id": "70993",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:925731",
+    "name": "Henri Dutilleux",
+    "source": "Discogs",
+    "source_artist_id": "925731",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:bcd380eb-e265-4650-810f-6e299fa5e5d7",
+    "name": "Dantes Inferno",
+    "source": "MusicBrainz",
+    "source_artist_id": "bcd380eb-e265-4650-810f-6e299fa5e5d7",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1815127",
+    "name": "Metropolitan Opera Children's Chorus",
+    "source": "Discogs",
+    "source_artist_id": "1815127",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1899400",
+    "name": "Alain Dister",
+    "source": "Discogs",
+    "source_artist_id": "1899400",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7237850",
+    "name": "Ensemble Deltas",
+    "source": "Discogs",
+    "source_artist_id": "7237850",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:18115560",
+    "name": "Eugen Gondi Quartet",
+    "source": "Discogs",
+    "source_artist_id": "18115560",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4592195",
+    "name": "Nicole Hohloch",
+    "source": "Discogs",
+    "source_artist_id": "4592195",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:192648",
+    "name": "Pacific Heights (2)",
+    "source": "Discogs",
+    "source_artist_id": "192648",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:b58edfc3-a85b-4daa-b9d3-2cf50cecfa89",
+    "name": "Nikita",
+    "source": "MusicBrainz",
+    "source_artist_id": "b58edfc3-a85b-4daa-b9d3-2cf50cecfa89",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3202498",
+    "name": "Orlando Gherardini",
+    "source": "Discogs",
+    "source_artist_id": "3202498",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:13559128",
+    "name": "Александр Неяченко",
+    "source": "Discogs",
+    "source_artist_id": "13559128",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2825664",
+    "name": "Georg C. Winkler",
+    "source": "Discogs",
+    "source_artist_id": "2825664",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7064228",
+    "name": "Annamaria Boné",
+    "source": "Discogs",
+    "source_artist_id": "7064228",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4200853",
+    "name": "Μιχάλης Συγλέτος",
+    "source": "Discogs",
+    "source_artist_id": "4200853",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2326202",
+    "name": "Alice Wamulume",
+    "source": "Discogs",
+    "source_artist_id": "2326202",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:352832",
+    "name": "The Clement Peerens Explosition",
+    "source": "Discogs",
+    "source_artist_id": "352832",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3908902",
+    "name": "Paul Compton (3)",
+    "source": "Discogs",
+    "source_artist_id": "3908902",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6432736",
+    "name": "Nuovo Canzoniere Molisano",
+    "source": "Discogs",
+    "source_artist_id": "6432736",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:8257179",
+    "name": "Ulrike Vahldiek",
+    "source": "Discogs",
+    "source_artist_id": "8257179",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6838199",
+    "name": "Marianne Nyberg",
+    "source": "Discogs",
+    "source_artist_id": "6838199",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4410143",
+    "name": "Francesco Sarsano",
+    "source": "Discogs",
+    "source_artist_id": "4410143",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7152950",
+    "name": "Jermaine Joseph",
+    "source": "Discogs",
+    "source_artist_id": "7152950",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:6ae56e30-d394-4d18-8118-6a0a2b77eaaf",
+    "name": "Alice Babs",
+    "source": "MusicBrainz",
+    "source_artist_id": "6ae56e30-d394-4d18-8118-6a0a2b77eaaf",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1270609",
+    "name": "Christopher Ferretti",
+    "source": "Discogs",
+    "source_artist_id": "1270609",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:18984907#artist:extra:8",
+    "name": "Paula Díaz",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:239782",
+    "name": "Ralf Hertwig",
+    "source": "Discogs",
+    "source_artist_id": "239782",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7188396",
+    "name": "Roiné",
+    "source": "Discogs",
+    "source_artist_id": "7188396",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5077934",
+    "name": "Jochen Ozorkiewicz",
+    "source": "Discogs",
+    "source_artist_id": "5077934",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:32374299#artist:extra:0",
+    "name": "Alessandro Canu",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7483561",
+    "name": "Magnus Krieg",
+    "source": "Discogs",
+    "source_artist_id": "7483561",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:367440",
+    "name": "Jack Lawrence",
+    "source": "Discogs",
+    "source_artist_id": "367440",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:fe4d29e5-4e5c-4c1d-8a0f-428ae50c02b9",
+    "name": "Tess",
+    "source": "MusicBrainz",
+    "source_artist_id": "fe4d29e5-4e5c-4c1d-8a0f-428ae50c02b9",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2469502",
+    "name": "KHA - YM",
+    "source": "Discogs",
+    "source_artist_id": "2469502",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:15410988",
+    "name": "Paulius Vaitulevičius",
+    "source": "Discogs",
+    "source_artist_id": "15410988",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:12441517",
+    "name": "Annette Sundström",
+    "source": "Discogs",
+    "source_artist_id": "12441517",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:2078162#artist:extra:1",
+    "name": "M. Curtin",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2002276",
+    "name": "Planetary Beat",
+    "source": "Discogs",
+    "source_artist_id": "2002276",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4673511",
+    "name": "Hanspeter Trenkwalder",
+    "source": "Discogs",
+    "source_artist_id": "4673511",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6107164",
+    "name": "Dagmar Prochákova",
+    "source": "Discogs",
+    "source_artist_id": "6107164",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4227958",
+    "name": "Betty Kay",
+    "source": "Discogs",
+    "source_artist_id": "4227958",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5480532",
+    "name": "Charles Schlumberger",
+    "source": "Discogs",
+    "source_artist_id": "5480532",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:18417690",
+    "name": "GISTER",
+    "source": "Discogs",
+    "source_artist_id": "18417690",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1878950",
+    "name": "Nuclear Cult",
+    "source": "Discogs",
+    "source_artist_id": "1878950",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6742594",
+    "name": "Il Tratturo",
+    "source": "Discogs",
+    "source_artist_id": "6742594",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:474358",
+    "name": "Stuart Kellaway",
+    "source": "Discogs",
+    "source_artist_id": "474358",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2268812",
+    "name": "Art 314",
+    "source": "Discogs",
+    "source_artist_id": "2268812",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:3e82014b-faaf-46da-be4d-7b8f72fcc7d8",
+    "name": "Les Vampyrettes",
+    "source": "MusicBrainz",
+    "source_artist_id": "3e82014b-faaf-46da-be4d-7b8f72fcc7d8",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5125235",
+    "name": "Dada (40)",
+    "source": "Discogs",
+    "source_artist_id": "5125235",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1252726",
+    "name": "Broertje Dood",
+    "source": "Discogs",
+    "source_artist_id": "1252726",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:12839324",
+    "name": "J.M. Vanderstukken",
+    "source": "Discogs",
+    "source_artist_id": "12839324",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:8014d8a5-7e25-4b0e-b690-1203e0a9d554",
+    "name": "Twirl",
+    "source": "MusicBrainz",
+    "source_artist_id": "8014d8a5-7e25-4b0e-b690-1203e0a9d554",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1584848",
+    "name": "Tony-Roy Taylor",
+    "source": "Discogs",
+    "source_artist_id": "1584848",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:1ed11dff-a646-431b-a759-d76473f7516f",
+    "name": "Erik Werba",
+    "source": "MusicBrainz",
+    "source_artist_id": "1ed11dff-a646-431b-a759-d76473f7516f",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:7d209631-ccb8-4a87-8516-64abe4c22dba",
+    "name": "Ulver",
+    "source": "MusicBrainz",
+    "source_artist_id": "7d209631-ccb8-4a87-8516-64abe4c22dba",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:15690753",
+    "name": "Michael Giese",
+    "source": "Discogs",
+    "source_artist_id": "15690753",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3332073",
+    "name": "Les Flammes (2)",
+    "source": "Discogs",
+    "source_artist_id": "3332073",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5951050",
+    "name": "Jason Stoops",
+    "source": "Discogs",
+    "source_artist_id": "5951050",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4438305",
+    "name": "Ruth's Fyra",
+    "source": "Discogs",
+    "source_artist_id": "4438305",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7767447",
+    "name": "Otília Montenegro",
+    "source": "Discogs",
+    "source_artist_id": "7767447",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4523664",
+    "name": "Carlo Artero",
+    "source": "Discogs",
+    "source_artist_id": "4523664",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6394069",
+    "name": "Robert \"Rulle\" Bohman",
+    "source": "Discogs",
+    "source_artist_id": "6394069",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:615343",
+    "name": "Katsumi Yanagida",
+    "source": "Discogs",
+    "source_artist_id": "615343",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6244785",
+    "name": "Michael-Kae",
+    "source": "Discogs",
+    "source_artist_id": "6244785",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6489700",
+    "name": "Sven-Olof Gustavsson",
+    "source": "Discogs",
+    "source_artist_id": "6489700",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4727547",
+    "name": "Carlos Llorente Saiz",
+    "source": "Discogs",
+    "source_artist_id": "4727547",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2163608",
+    "name": "Tom Schultz",
+    "source": "Discogs",
+    "source_artist_id": "2163608",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:871244",
+    "name": "P&L Production",
+    "source": "Discogs",
+    "source_artist_id": "871244",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:8b16c145-8e80-4945-a493-cb30f05bc815",
+    "name": "Leonid Hambro",
+    "source": "MusicBrainz",
+    "source_artist_id": "8b16c145-8e80-4945-a493-cb30f05bc815",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1244777",
+    "name": "László Balázs",
+    "source": "Discogs",
+    "source_artist_id": "1244777",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:18082989",
+    "name": "Tobias Lichter",
+    "source": "Discogs",
+    "source_artist_id": "18082989",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6500765",
+    "name": "Neil Bertrand",
+    "source": "Discogs",
+    "source_artist_id": "6500765",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2505781",
+    "name": "James Klosty",
+    "source": "Discogs",
+    "source_artist_id": "2505781",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1647542",
+    "name": "Bunny Aldhizer",
+    "source": "Discogs",
+    "source_artist_id": "1647542",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:14531193#artist:extra:18",
+    "name": "Dóra Diána Horváth",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7083375",
+    "name": "Edelweiss-Trio",
+    "source": "Discogs",
+    "source_artist_id": "7083375",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:f0020ce1-1ea8-409c-8449-274d6e7b5e4f",
+    "name": "Bårsta Barn",
+    "source": "MusicBrainz",
+    "source_artist_id": "f0020ce1-1ea8-409c-8449-274d6e7b5e4f",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1883253",
+    "name": "Will \"Dub\" Jones",
+    "source": "Discogs",
+    "source_artist_id": "1883253",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:96b9f44b-9d62-4537-bf05-a2d5e7092505",
+    "name": "Tiger",
+    "source": "MusicBrainz",
+    "source_artist_id": "96b9f44b-9d62-4537-bf05-a2d5e7092505",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2548971",
+    "name": "Pozo",
+    "source": "Discogs",
+    "source_artist_id": "2548971",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:126335",
+    "name": "Brian McGee",
+    "source": "Discogs",
+    "source_artist_id": "126335",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1171496",
+    "name": "Mauno Järvelä",
+    "source": "Discogs",
+    "source_artist_id": "1171496",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1248634",
+    "name": "Doppler (5)",
+    "source": "Discogs",
+    "source_artist_id": "1248634",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3397091",
+    "name": "Alberto Porro",
+    "source": "Discogs",
+    "source_artist_id": "3397091",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6087283",
+    "name": "Mercedes Llados",
+    "source": "Discogs",
+    "source_artist_id": "6087283",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2470085",
+    "name": "Le Lusignois",
+    "source": "Discogs",
+    "source_artist_id": "2470085",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2499791",
+    "name": "Warren Stewart (3)",
+    "source": "Discogs",
+    "source_artist_id": "2499791",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7500716",
+    "name": "Erik Eriksson (6)",
+    "source": "Discogs",
+    "source_artist_id": "7500716",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6313631",
+    "name": "Werner Rickert",
+    "source": "Discogs",
+    "source_artist_id": "6313631",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:431047#artist:extra:3",
+    "name": "El Lissitzky",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:3f0fb358-2eb0-439e-9fc0-013c5f8efbe7",
+    "name": "Marcus Österdahl Med Sin Kör & Orkester",
+    "source": "MusicBrainz",
+    "source_artist_id": "3f0fb358-2eb0-439e-9fc0-013c5f8efbe7",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2508984",
+    "name": "Dee Ann And The Bad Soul Band",
+    "source": "Discogs",
+    "source_artist_id": "2508984",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:c48830db-3a1b-47a4-bed3-d79408d01bfd",
+    "name": "Classé X",
+    "source": "MusicBrainz",
+    "source_artist_id": "c48830db-3a1b-47a4-bed3-d79408d01bfd",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5973848",
+    "name": "Neoschleim",
+    "source": "Discogs",
+    "source_artist_id": "5973848",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:9248f578-8b03-4997-9cb7-5a1d96b4a885",
+    "name": "Station 17",
+    "source": "MusicBrainz",
+    "source_artist_id": "9248f578-8b03-4997-9cb7-5a1d96b4a885",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6545219",
+    "name": "Alina Pash",
+    "source": "Discogs",
+    "source_artist_id": "6545219",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:472237",
+    "name": "7even Traxx",
+    "source": "Discogs",
+    "source_artist_id": "472237",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:2ac1f5a4-dc95-4578-acd0-e8bf18e49526",
+    "name": "Les Wanted",
+    "source": "MusicBrainz",
+    "source_artist_id": "2ac1f5a4-dc95-4578-acd0-e8bf18e49526",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:892620",
+    "name": "Essense",
+    "source": "Discogs",
+    "source_artist_id": "892620",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:123495",
+    "name": "Xpansul",
+    "source": "Discogs",
+    "source_artist_id": "123495",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5696423",
+    "name": "Jesús Besora",
+    "source": "Discogs",
+    "source_artist_id": "5696423",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:397853",
+    "name": "Toxic (10)",
+    "source": "Discogs",
+    "source_artist_id": "397853",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:788397",
+    "name": "Gregor Imo",
+    "source": "Discogs",
+    "source_artist_id": "788397",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6813506",
+    "name": "La Strada (10)",
+    "source": "Discogs",
+    "source_artist_id": "6813506",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7639054",
+    "name": "Lobak",
+    "source": "Discogs",
+    "source_artist_id": "7639054",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1968640",
+    "name": "Werner (10)",
+    "source": "Discogs",
+    "source_artist_id": "1968640",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1621849",
+    "name": "Sheilla Samiel",
+    "source": "Discogs",
+    "source_artist_id": "1621849",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:436944",
+    "name": "Willi Becker",
+    "source": "Discogs",
+    "source_artist_id": "436944",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:7bae43cd-dd62-4261-a284-a480be4f2f57",
+    "name": "Moser Moser",
+    "source": "MusicBrainz",
+    "source_artist_id": "7bae43cd-dd62-4261-a284-a480be4f2f57",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1060006",
+    "name": "Lira (2)",
+    "source": "Discogs",
+    "source_artist_id": "1060006",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4594051",
+    "name": "Ensio Klemi",
+    "source": "Discogs",
+    "source_artist_id": "4594051",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1602539",
+    "name": "Bob Sande",
+    "source": "Discogs",
+    "source_artist_id": "1602539",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:31116",
+    "name": "Matt's Phantasy Club",
+    "source": "Discogs",
+    "source_artist_id": "31116",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:7c5b5eb8-ab04-4414-a298-5bbb58d0fb1b",
+    "name": "Nacho Sánchez",
+    "source": "MusicBrainz",
+    "source_artist_id": "7c5b5eb8-ab04-4414-a298-5bbb58d0fb1b",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5272374",
+    "name": "Josef Lackner",
+    "source": "Discogs",
+    "source_artist_id": "5272374",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:477993",
+    "name": "Jens Buschhaus",
+    "source": "Discogs",
+    "source_artist_id": "477993",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:971725",
+    "name": "M.S. Subbulakshmi",
+    "source": "Discogs",
+    "source_artist_id": "971725",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6693187",
+    "name": "Thomas Gerwin (2)",
+    "source": "Discogs",
+    "source_artist_id": "6693187",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2211140",
+    "name": "Niklas Eichstädt",
+    "source": "Discogs",
+    "source_artist_id": "2211140",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:9752662",
+    "name": "Kersti Lindström",
+    "source": "Discogs",
+    "source_artist_id": "9752662",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3530500",
+    "name": "Andy Huffine",
+    "source": "Discogs",
+    "source_artist_id": "3530500",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4300694",
+    "name": "Sergio Martinotti",
+    "source": "Discogs",
+    "source_artist_id": "4300694",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7220803",
+    "name": "Ben von der Recke",
+    "source": "Discogs",
+    "source_artist_id": "7220803",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4431836",
+    "name": "Franklin Attali",
+    "source": "Discogs",
+    "source_artist_id": "4431836",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3271250",
+    "name": "Tre Pounds",
+    "source": "Discogs",
+    "source_artist_id": "3271250",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5582363",
+    "name": "Bad Injection",
+    "source": "Discogs",
+    "source_artist_id": "5582363",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:6ccfb909-afb5-458e-ad39-781c70da4d08",
+    "name": "Raivo Tammik",
+    "source": "MusicBrainz",
+    "source_artist_id": "6ccfb909-afb5-458e-ad39-781c70da4d08",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2289340",
+    "name": "Christian Sauter",
+    "source": "Discogs",
+    "source_artist_id": "2289340",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7419740",
+    "name": "Eleanor O'Kelly",
+    "source": "Discogs",
+    "source_artist_id": "7419740",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:980932",
+    "name": "Stig Engström",
+    "source": "Discogs",
+    "source_artist_id": "980932",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1593441",
+    "name": "Michael Dodman",
+    "source": "Discogs",
+    "source_artist_id": "1593441",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6203741",
+    "name": "Diego Granados",
+    "source": "Discogs",
+    "source_artist_id": "6203741",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:10775395",
+    "name": "Annie Jay",
+    "source": "Discogs",
+    "source_artist_id": "10775395",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1325113",
+    "name": "Morgan Andersson",
+    "source": "Discogs",
+    "source_artist_id": "1325113",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:521009#artist:extra:9",
+    "name": "Fania",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4184687",
+    "name": "Kornelius Flowers",
+    "source": "Discogs",
+    "source_artist_id": "4184687",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:363492",
+    "name": "Carole",
+    "source": "Discogs",
+    "source_artist_id": "363492",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:abac0439-8f32-4195-b350-57260210624e",
+    "name": "Tuomari Nurmio & Viides Kolonna",
+    "source": "MusicBrainz",
+    "source_artist_id": "abac0439-8f32-4195-b350-57260210624e",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3790501",
+    "name": "Parallèles",
+    "source": "Discogs",
+    "source_artist_id": "3790501",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3921190",
+    "name": "Claudie (3)",
+    "source": "Discogs",
+    "source_artist_id": "3921190",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1622228",
+    "name": "Leo Nevill",
+    "source": "Discogs",
+    "source_artist_id": "1622228",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1333244",
+    "name": "KKD",
+    "source": "Discogs",
+    "source_artist_id": "1333244",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6479544",
+    "name": "Angelo Lewis",
+    "source": "Discogs",
+    "source_artist_id": "6479544",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7485650",
+    "name": "Janics",
+    "source": "Discogs",
+    "source_artist_id": "7485650",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7225047",
+    "name": "Eva Warg",
+    "source": "Discogs",
+    "source_artist_id": "7225047",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1874380",
+    "name": "Vanessa East",
+    "source": "Discogs",
+    "source_artist_id": "1874380",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5468975",
+    "name": "A.G.H. Bon",
+    "source": "Discogs",
+    "source_artist_id": "5468975",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1990199",
+    "name": "Marcel Beaufils",
+    "source": "Discogs",
+    "source_artist_id": "1990199",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1454818",
+    "name": "Jean-Luc Taccard",
+    "source": "Discogs",
+    "source_artist_id": "1454818",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1218026",
+    "name": "Emiliano Audisio",
+    "source": "Discogs",
+    "source_artist_id": "1218026",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:42d78a7c-ebd2-4d4f-b0c1-5bfb08335cde",
+    "name": "Iridium Gold",
+    "source": "MusicBrainz",
+    "source_artist_id": "42d78a7c-ebd2-4d4f-b0c1-5bfb08335cde",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3044149",
+    "name": "Norma Levister",
+    "source": "Discogs",
+    "source_artist_id": "3044149",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:941822c1-ddf2-4ee3-96e1-65830c2d3531",
+    "name": "Vrävarna",
+    "source": "MusicBrainz",
+    "source_artist_id": "941822c1-ddf2-4ee3-96e1-65830c2d3531",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7150349",
+    "name": "Estudio Perkins",
+    "source": "Discogs",
+    "source_artist_id": "7150349",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:edfbaef5-9bde-45d2-96f0-33131c482117",
+    "name": "Khuda",
+    "source": "MusicBrainz",
+    "source_artist_id": "edfbaef5-9bde-45d2-96f0-33131c482117",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3019647",
+    "name": "Nicole Favart",
+    "source": "Discogs",
+    "source_artist_id": "3019647",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:153340",
+    "name": "Potion",
+    "source": "Discogs",
+    "source_artist_id": "153340",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3645238",
+    "name": "Aline Roux",
+    "source": "Discogs",
+    "source_artist_id": "3645238",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4381962",
+    "name": "Dr. Zimox",
+    "source": "Discogs",
+    "source_artist_id": "4381962",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5784414",
+    "name": "Heinz Wulfestieg",
+    "source": "Discogs",
+    "source_artist_id": "5784414",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4394695",
+    "name": "Matt Bohli",
+    "source": "Discogs",
+    "source_artist_id": "4394695",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3399446",
+    "name": "Paul Roy Camille",
+    "source": "Discogs",
+    "source_artist_id": "3399446",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5590881",
+    "name": "Norman Bowie",
+    "source": "Discogs",
+    "source_artist_id": "5590881",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:13970479",
+    "name": "David Natochen",
+    "source": "Discogs",
+    "source_artist_id": "13970479",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1967867",
+    "name": "Jukebox (3)",
+    "source": "Discogs",
+    "source_artist_id": "1967867",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:13e6be73-75bf-4f17-a7b1-603f0d90097a",
+    "name": "Mono Junk",
+    "source": "MusicBrainz",
+    "source_artist_id": "13e6be73-75bf-4f17-a7b1-603f0d90097a",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2218631",
+    "name": "Phantoms Of Funk",
+    "source": "Discogs",
+    "source_artist_id": "2218631",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:464776",
+    "name": "John Leamy",
+    "source": "Discogs",
+    "source_artist_id": "464776",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:8541075",
+    "name": "Wilfred Fijnvandraat",
+    "source": "Discogs",
+    "source_artist_id": "8541075",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6911609",
+    "name": "Li-bu-da",
+    "source": "Discogs",
+    "source_artist_id": "6911609",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:9662866",
+    "name": "David Edgar (5)",
+    "source": "Discogs",
+    "source_artist_id": "9662866",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1966209",
+    "name": "Marat Dickermann",
+    "source": "Discogs",
+    "source_artist_id": "1966209",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:972372",
+    "name": "Mariusz Ejsmont",
+    "source": "Discogs",
+    "source_artist_id": "972372",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3912223",
+    "name": "The Black Devils (4)",
+    "source": "Discogs",
+    "source_artist_id": "3912223",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6898700",
+    "name": "Maxime Barreau",
+    "source": "Discogs",
+    "source_artist_id": "6898700",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6228399",
+    "name": "Ezio Riboni",
+    "source": "Discogs",
+    "source_artist_id": "6228399",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1443847",
+    "name": "Yogi (13)",
+    "source": "Discogs",
+    "source_artist_id": "1443847",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:349492",
+    "name": "Clyde McCoy And His Orchestra",
+    "source": "Discogs",
+    "source_artist_id": "349492",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2369899",
+    "name": "Cursed Fortress",
+    "source": "Discogs",
+    "source_artist_id": "2369899",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:6a87fae1-6698-412c-9da7-f615cfe9b25f",
+    "name": "De Feesters",
+    "source": "MusicBrainz",
+    "source_artist_id": "6a87fae1-6698-412c-9da7-f615cfe9b25f",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:12561896",
+    "name": "Gildas Flahault",
+    "source": "Discogs",
+    "source_artist_id": "12561896",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1210866",
+    "name": "José De Vargas",
+    "source": "Discogs",
+    "source_artist_id": "1210866",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:458947",
+    "name": "Mirosław Adamowicz",
+    "source": "Discogs",
+    "source_artist_id": "458947",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:10926340",
+    "name": "Garmischer Doppelscharr Musi",
+    "source": "Discogs",
+    "source_artist_id": "10926340",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6460986",
+    "name": "Franco Cittadino",
+    "source": "Discogs",
+    "source_artist_id": "6460986",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:12934205",
+    "name": "Anton Johansson (7)",
+    "source": "Discogs",
+    "source_artist_id": "12934205",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2286312",
+    "name": "Sensation (9)",
+    "source": "Discogs",
+    "source_artist_id": "2286312",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5397331",
+    "name": "Elodie Haddad",
+    "source": "Discogs",
+    "source_artist_id": "5397331",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1346392",
+    "name": "Antonio Urrutia",
+    "source": "Discogs",
+    "source_artist_id": "1346392",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:12011500",
+    "name": "Thoresta Kvarteten",
+    "source": "Discogs",
+    "source_artist_id": "12011500",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1862752",
+    "name": "Staley Peters",
+    "source": "Discogs",
+    "source_artist_id": "1862752",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5020693",
+    "name": "Hachel",
+    "source": "Discogs",
+    "source_artist_id": "5020693",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5759974",
+    "name": "Kevin Kutchaver",
+    "source": "Discogs",
+    "source_artist_id": "5759974",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3255161",
+    "name": "Alessandro Giannelli",
+    "source": "Discogs",
+    "source_artist_id": "3255161",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:285f1351-f9d6-4568-890b-43afda91d372",
+    "name": "Encono",
+    "source": "MusicBrainz",
+    "source_artist_id": "285f1351-f9d6-4568-890b-43afda91d372",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2176030",
+    "name": "Sri Malelo",
+    "source": "Discogs",
+    "source_artist_id": "2176030",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:3507569#artist:extra:0",
+    "name": "W. Neumeister",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4133006",
+    "name": "Gerhard Graf",
+    "source": "Discogs",
+    "source_artist_id": "4133006",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:11899922",
+    "name": "Tradicion",
+    "source": "Discogs",
+    "source_artist_id": "11899922",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1559668",
+    "name": "Anne Berland",
+    "source": "Discogs",
+    "source_artist_id": "1559668",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3000061",
+    "name": "Pascal Rossi",
+    "source": "Discogs",
+    "source_artist_id": "3000061",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2366063",
+    "name": "M.A. Nengdisie",
+    "source": "Discogs",
+    "source_artist_id": "2366063",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5719221",
+    "name": "Großes Musikkorps",
+    "source": "Discogs",
+    "source_artist_id": "5719221",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:13596577",
+    "name": "Michael Elwanger",
+    "source": "Discogs",
+    "source_artist_id": "13596577",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:5de8e7dd-f09c-4370-aef8-0b333dfedfe6",
+    "name": "Konstruktivists",
+    "source": "MusicBrainz",
+    "source_artist_id": "5de8e7dd-f09c-4370-aef8-0b333dfedfe6",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:18234885",
+    "name": "Dario Fiege",
+    "source": "Discogs",
+    "source_artist_id": "18234885",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:2778789#artist:extra:0",
+    "name": "Jey@Softcore",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3294212",
+    "name": "Hellbreath",
+    "source": "Discogs",
+    "source_artist_id": "3294212",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5529606",
+    "name": "Hanne Pedersen",
+    "source": "Discogs",
+    "source_artist_id": "5529606",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1945260",
+    "name": "Wiesław Machan",
+    "source": "Discogs",
+    "source_artist_id": "1945260",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6953876",
+    "name": "Avelãs",
+    "source": "Discogs",
+    "source_artist_id": "6953876",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3921804",
+    "name": "Dennis Ledford",
+    "source": "Discogs",
+    "source_artist_id": "3921804",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4465950",
+    "name": "Chris Murray (8)",
+    "source": "Discogs",
+    "source_artist_id": "4465950",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2870252",
+    "name": "Mapy Brothers",
+    "source": "Discogs",
+    "source_artist_id": "2870252",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:6769e1e7-225d-4460-b7ff-c7c9c8b211d9",
+    "name": "Slanted View",
+    "source": "MusicBrainz",
+    "source_artist_id": "6769e1e7-225d-4460-b7ff-c7c9c8b211d9",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6819145",
+    "name": "Danielle Tocker",
+    "source": "Discogs",
+    "source_artist_id": "6819145",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:198930",
+    "name": "Kevin Johnson (4)",
+    "source": "Discogs",
+    "source_artist_id": "198930",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:867824",
+    "name": "Helen Verney",
+    "source": "Discogs",
+    "source_artist_id": "867824",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:7b788b00-b5f9-4083-abeb-fb53952ce0b9",
+    "name": "Härdstedt",
+    "source": "MusicBrainz",
+    "source_artist_id": "7b788b00-b5f9-4083-abeb-fb53952ce0b9",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:304518",
+    "name": "Kate Musker",
+    "source": "Discogs",
+    "source_artist_id": "304518",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3269412",
+    "name": "AB Graphics",
+    "source": "Discogs",
+    "source_artist_id": "3269412",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7292661",
+    "name": "Brålanda Musikskola",
+    "source": "Discogs",
+    "source_artist_id": "7292661",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:11866796",
+    "name": "Meiju Hakanen",
+    "source": "Discogs",
+    "source_artist_id": "11866796",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:6852afe1-dae7-4b3b-9a8e-ef22df3a3c20",
+    "name": "Kora",
+    "source": "MusicBrainz",
+    "source_artist_id": "6852afe1-dae7-4b3b-9a8e-ef22df3a3c20",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2811164",
+    "name": "3JP2B",
+    "source": "Discogs",
+    "source_artist_id": "2811164",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:9591766",
+    "name": "Joanna Izbińska",
+    "source": "Discogs",
+    "source_artist_id": "9591766",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:bfa232dc-561b-4242-90bc-56a059e7b475",
+    "name": "Coses",
+    "source": "MusicBrainz",
+    "source_artist_id": "bfa232dc-561b-4242-90bc-56a059e7b475",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6845168",
+    "name": "Francke Dol",
+    "source": "Discogs",
+    "source_artist_id": "6845168",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1087213",
+    "name": "Gunnar Norgren",
+    "source": "Discogs",
+    "source_artist_id": "1087213",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:9224932",
+    "name": "Jorge Mesquita",
+    "source": "Discogs",
+    "source_artist_id": "9224932",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5466496",
+    "name": "Borislav Prelević",
+    "source": "Discogs",
+    "source_artist_id": "5466496",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:442104",
+    "name": "Wolfgang Paap",
+    "source": "Discogs",
+    "source_artist_id": "442104",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:789edc91-6362-4e92-b8db-cd6b5456b176",
+    "name": "Salif",
+    "source": "MusicBrainz",
+    "source_artist_id": "789edc91-6362-4e92-b8db-cd6b5456b176",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:396013",
+    "name": "William Schoen",
+    "source": "Discogs",
+    "source_artist_id": "396013",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3443697",
+    "name": "George Ritchie (3)",
+    "source": "Discogs",
+    "source_artist_id": "3443697",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:15784899",
+    "name": "Cara Carpaccio",
+    "source": "Discogs",
+    "source_artist_id": "15784899",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:7219448#artist:extra:4",
+    "name": "Hue-Lan",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2088649",
+    "name": "Henrik Koefoed",
+    "source": "Discogs",
+    "source_artist_id": "2088649",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2831425",
+    "name": "Lil' Buck Sinegal",
+    "source": "Discogs",
+    "source_artist_id": "2831425",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5350109",
+    "name": "Pietro (11)",
+    "source": "Discogs",
+    "source_artist_id": "5350109",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1118715",
+    "name": "David Piget",
+    "source": "Discogs",
+    "source_artist_id": "1118715",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:983965",
+    "name": "Γιώργος Ευσταθίου",
+    "source": "Discogs",
+    "source_artist_id": "983965",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:9977506",
+    "name": "Studio 12 R",
+    "source": "Discogs",
+    "source_artist_id": "9977506",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5375475",
+    "name": "Peter ten Wolde",
+    "source": "Discogs",
+    "source_artist_id": "5375475",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:10900336",
+    "name": "Marcel Contier",
+    "source": "Discogs",
+    "source_artist_id": "10900336",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:320944",
+    "name": "Bästard",
+    "source": "Discogs",
+    "source_artist_id": "320944",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3472479",
+    "name": "Barnaby Keen",
+    "source": "Discogs",
+    "source_artist_id": "3472479",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:932902",
+    "name": "Michael Gersten",
+    "source": "Discogs",
+    "source_artist_id": "932902",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5039270",
+    "name": "Peter Bark",
+    "source": "Discogs",
+    "source_artist_id": "5039270",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3345276",
+    "name": "Cristian Pepino",
+    "source": "Discogs",
+    "source_artist_id": "3345276",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3401245",
+    "name": "Sven I. Ohlsson",
+    "source": "Discogs",
+    "source_artist_id": "3401245",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2958749",
+    "name": "Adam Screen",
+    "source": "Discogs",
+    "source_artist_id": "2958749",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:340111",
+    "name": "Petr Fleischer",
+    "source": "Discogs",
+    "source_artist_id": "340111",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5713310",
+    "name": "Caroll Reyn",
+    "source": "Discogs",
+    "source_artist_id": "5713310",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:753518",
+    "name": "Χρήστος Φούλιας",
+    "source": "Discogs",
+    "source_artist_id": "753518",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4958667",
+    "name": "Black Volume",
+    "source": "Discogs",
+    "source_artist_id": "4958667",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:433077",
+    "name": "Mike Lindeman",
+    "source": "Discogs",
+    "source_artist_id": "433077",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:eed66585-7aa6-447f-9782-858079cdeec2",
+    "name": "My Solid Ground",
+    "source": "MusicBrainz",
+    "source_artist_id": "eed66585-7aa6-447f-9782-858079cdeec2",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5706618",
+    "name": "Paper Boat Sailors",
+    "source": "Discogs",
+    "source_artist_id": "5706618",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:12939968",
+    "name": "Silk Road Terminal",
+    "source": "Discogs",
+    "source_artist_id": "12939968",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7403487",
+    "name": "Claude Monet (3)",
+    "source": "Discogs",
+    "source_artist_id": "7403487",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2854261",
+    "name": "Amelio Cimini",
+    "source": "Discogs",
+    "source_artist_id": "2854261",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:27556998#artist:extra:16",
+    "name": "Elena Vizerskaya",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:428885",
+    "name": "Nic Humphries",
+    "source": "Discogs",
+    "source_artist_id": "428885",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:418882",
+    "name": "Berkley Van Byrd",
+    "source": "Discogs",
+    "source_artist_id": "418882",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:28287",
+    "name": "JP Cristal",
+    "source": "Discogs",
+    "source_artist_id": "28287",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2481157",
+    "name": "Knabenkapelle \"Chamer Kampln\"",
+    "source": "Discogs",
+    "source_artist_id": "2481157",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:12645692",
+    "name": "Loogie",
+    "source": "Discogs",
+    "source_artist_id": "12645692",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:187418",
+    "name": "Demoiselle Douce Innocence",
+    "source": "Discogs",
+    "source_artist_id": "187418",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4260518",
+    "name": "Sheafraidh",
+    "source": "Discogs",
+    "source_artist_id": "4260518",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2553632",
+    "name": "Keisuke (6)",
+    "source": "Discogs",
+    "source_artist_id": "2553632",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:8775475",
+    "name": "Buro Marcel van der Heyden",
+    "source": "Discogs",
+    "source_artist_id": "8775475",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7761329",
+    "name": "José Geraeds-Ramaekers",
+    "source": "Discogs",
+    "source_artist_id": "7761329",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:8135687#artist:extra:0",
+    "name": "John McGill (2)",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5812991",
+    "name": "Code 291",
+    "source": "Discogs",
+    "source_artist_id": "5812991",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:7c0209ff-c4e6-4434-9673-f3a15aea79c2",
+    "name": "Cloud Allowed",
+    "source": "MusicBrainz",
+    "source_artist_id": "7c0209ff-c4e6-4434-9673-f3a15aea79c2",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:484201",
+    "name": "Gilmore Digap",
+    "source": "Discogs",
+    "source_artist_id": "484201",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:472e3c3e-76de-41d3-aa13-04d89ad05a14",
+    "name": "Die Kettels",
+    "source": "MusicBrainz",
+    "source_artist_id": "472e3c3e-76de-41d3-aa13-04d89ad05a14",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:b9f84cf1-dec5-4871-b493-49b71cb1591e",
+    "name": "Parker McGee",
+    "source": "MusicBrainz",
+    "source_artist_id": "b9f84cf1-dec5-4871-b493-49b71cb1591e",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3507897",
+    "name": "Bobby Brookes",
+    "source": "Discogs",
+    "source_artist_id": "3507897",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:422201",
+    "name": "Pete Whitfield",
+    "source": "Discogs",
+    "source_artist_id": "422201",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:12890051",
+    "name": "R.C. Faust",
+    "source": "Discogs",
+    "source_artist_id": "12890051",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4286720",
+    "name": "Daniela (43)",
+    "source": "Discogs",
+    "source_artist_id": "4286720",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3333005",
+    "name": "Howard Isaac",
+    "source": "Discogs",
+    "source_artist_id": "3333005",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1678720",
+    "name": "Wonder (10)",
+    "source": "Discogs",
+    "source_artist_id": "1678720",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7139837",
+    "name": "Joe Barry (7)",
+    "source": "Discogs",
+    "source_artist_id": "7139837",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:17f16241-58b8-4543-9577-8ab5c2350963",
+    "name": "Space Invaders",
+    "source": "MusicBrainz",
+    "source_artist_id": "17f16241-58b8-4543-9577-8ab5c2350963",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:22854602#artist:extra:1",
+    "name": "Folcore Records",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5666076",
+    "name": "Peter King (28)",
+    "source": "Discogs",
+    "source_artist_id": "5666076",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4281414",
+    "name": "Bruno Oberdoerfer",
+    "source": "Discogs",
+    "source_artist_id": "4281414",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:10054300",
+    "name": "Nansen",
+    "source": "Discogs",
+    "source_artist_id": "10054300",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:873178",
+    "name": "Franz Ortner",
+    "source": "Discogs",
+    "source_artist_id": "873178",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3192378",
+    "name": "Perttu Korteniemi",
+    "source": "Discogs",
+    "source_artist_id": "3192378",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1356112",
+    "name": "Supershirt",
+    "source": "Discogs",
+    "source_artist_id": "1356112",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5182123",
+    "name": "José Iglesias Y Su Grupo",
+    "source": "Discogs",
+    "source_artist_id": "5182123",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6282293",
+    "name": "'T Hoesorkes Vaan Eus M.V.V",
+    "source": "Discogs",
+    "source_artist_id": "6282293",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:1246693#artist:extra:0",
+    "name": "WA R. Müller",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2367750",
+    "name": "Anna Maria Giglio Tos",
+    "source": "Discogs",
+    "source_artist_id": "2367750",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7582249",
+    "name": "Ингеборг Нейова",
+    "source": "Discogs",
+    "source_artist_id": "7582249",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2494",
+    "name": "Five",
+    "source": "Discogs",
+    "source_artist_id": "2494",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5039913",
+    "name": "Philippe Marolani",
+    "source": "Discogs",
+    "source_artist_id": "5039913",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:13529719",
+    "name": "Vina Records",
+    "source": "Discogs",
+    "source_artist_id": "13529719",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1596269",
+    "name": "Martin Steer (2)",
+    "source": "Discogs",
+    "source_artist_id": "1596269",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4817663",
+    "name": "Pia Wilmes",
+    "source": "Discogs",
+    "source_artist_id": "4817663",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7218179",
+    "name": "Steph Mertes",
+    "source": "Discogs",
+    "source_artist_id": "7218179",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2334108",
+    "name": "Alan (34)",
+    "source": "Discogs",
+    "source_artist_id": "2334108",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2596725",
+    "name": "DJ Destruxion",
+    "source": "Discogs",
+    "source_artist_id": "2596725",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:6449928#artist:extra:10",
+    "name": "Jean-Claude Bernath",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2919274",
+    "name": "Michi Müller",
+    "source": "Discogs",
+    "source_artist_id": "2919274",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:16476648",
+    "name": "Gerd Jan Bauer",
+    "source": "Discogs",
+    "source_artist_id": "16476648",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:933060",
+    "name": "Benjamin (13)",
+    "source": "Discogs",
+    "source_artist_id": "933060",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:696704",
+    "name": "Sin-Nanna",
+    "source": "Discogs",
+    "source_artist_id": "696704",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:c33f0290-3777-4292-b156-1074d93baa99",
+    "name": "Galerie Schallschutz",
+    "source": "MusicBrainz",
+    "source_artist_id": "c33f0290-3777-4292-b156-1074d93baa99",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3090368",
+    "name": "The Travellers (11)",
+    "source": "Discogs",
+    "source_artist_id": "3090368",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6061421",
+    "name": "J. Bo (5)",
+    "source": "Discogs",
+    "source_artist_id": "6061421",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5735488",
+    "name": "Emanuel Pichler",
+    "source": "Discogs",
+    "source_artist_id": "5735488",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:164428",
+    "name": "Antonis Remos",
+    "source": "Discogs",
+    "source_artist_id": "164428",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5221398",
+    "name": "Philippe Taverne",
+    "source": "Discogs",
+    "source_artist_id": "5221398",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:9763128#artist:extra:12",
+    "name": "Andi Ostrowe",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5132353",
+    "name": "Klaus Wallprecht",
+    "source": "Discogs",
+    "source_artist_id": "5132353",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3333503",
+    "name": "Danny Gonzalez (3)",
+    "source": "Discogs",
+    "source_artist_id": "3333503",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1601453",
+    "name": "Folke Wedar",
+    "source": "Discogs",
+    "source_artist_id": "1601453",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3563534",
+    "name": "Allu (2)",
+    "source": "Discogs",
+    "source_artist_id": "3563534",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:86e68d60-f779-46d5-af16-4648d6985779",
+    "name": "Naphta",
+    "source": "MusicBrainz",
+    "source_artist_id": "86e68d60-f779-46d5-af16-4648d6985779",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6389620",
+    "name": "Dermot Casey",
+    "source": "Discogs",
+    "source_artist_id": "6389620",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5975892",
+    "name": "Paul Zettersten",
+    "source": "Discogs",
+    "source_artist_id": "5975892",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5042424",
+    "name": "María Teresa (5)",
+    "source": "Discogs",
+    "source_artist_id": "5042424",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:96aa27eb-6708-434a-b7ce-d7229960bb0f",
+    "name": "Four Winds and Dito",
+    "source": "MusicBrainz",
+    "source_artist_id": "96aa27eb-6708-434a-b7ce-d7229960bb0f",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:15766488",
+    "name": "Arif Sept",
+    "source": "Discogs",
+    "source_artist_id": "15766488",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7959200",
+    "name": "Christine Moreau",
+    "source": "Discogs",
+    "source_artist_id": "7959200",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:2199573#artist:extra:4",
+    "name": "Ulrich Eichberger + MPS-Atelier",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:12547898",
+    "name": "Cyrille Fournier",
+    "source": "Discogs",
+    "source_artist_id": "12547898",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:752854",
+    "name": "MJ (5)",
+    "source": "Discogs",
+    "source_artist_id": "752854",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:48a00565-9240-43c3-be5c-e4eb33f517c2",
+    "name": "Gabberboys",
+    "source": "MusicBrainz",
+    "source_artist_id": "48a00565-9240-43c3-be5c-e4eb33f517c2",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1283672",
+    "name": "Jean-Claude Rodony",
+    "source": "Discogs",
+    "source_artist_id": "1283672",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2498395",
+    "name": "Timo Hannukainen",
+    "source": "Discogs",
+    "source_artist_id": "2498395",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1444403",
+    "name": "Juozas Gruodis",
+    "source": "Discogs",
+    "source_artist_id": "1444403",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1410571",
+    "name": "Francis Valentino",
+    "source": "Discogs",
+    "source_artist_id": "1410571",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7025606",
+    "name": "Steve Di Leo",
+    "source": "Discogs",
+    "source_artist_id": "7025606",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2393987",
+    "name": "Herman Sandy",
+    "source": "Discogs",
+    "source_artist_id": "2393987",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:773639",
+    "name": "Emma Smith (2)",
+    "source": "Discogs",
+    "source_artist_id": "773639",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:907906",
+    "name": "DJ Fuji",
+    "source": "Discogs",
+    "source_artist_id": "907906",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5832113",
+    "name": "Tex Brewster",
+    "source": "Discogs",
+    "source_artist_id": "5832113",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5808216",
+    "name": "Peter Rossel Lademann",
+    "source": "Discogs",
+    "source_artist_id": "5808216",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3715328",
+    "name": "Dirty Canvas",
+    "source": "Discogs",
+    "source_artist_id": "3715328",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:11178020",
+    "name": "Ramon Calvet",
+    "source": "Discogs",
+    "source_artist_id": "11178020",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5915289",
+    "name": "Eduardo Escobar",
+    "source": "Discogs",
+    "source_artist_id": "5915289",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1560482",
+    "name": "Mark Fullerton",
+    "source": "Discogs",
+    "source_artist_id": "1560482",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1786070",
+    "name": "Alvaro Ortega",
+    "source": "Discogs",
+    "source_artist_id": "1786070",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:ccef1d0b-53e4-488d-8d6f-266c609807fd",
+    "name": "Voodoo Nation",
+    "source": "MusicBrainz",
+    "source_artist_id": "ccef1d0b-53e4-488d-8d6f-266c609807fd",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2299698",
+    "name": "William Albert Allard",
+    "source": "Discogs",
+    "source_artist_id": "2299698",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2832816",
+    "name": "Matti Rannanmäki",
+    "source": "Discogs",
+    "source_artist_id": "2832816",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2304294",
+    "name": "Rick Veken",
+    "source": "Discogs",
+    "source_artist_id": "2304294",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:27320379#artist:extra:2",
+    "name": "Cid Hohner",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1338291",
+    "name": "Brian Machado",
+    "source": "Discogs",
+    "source_artist_id": "1338291",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6399595",
+    "name": "Crackhouse (6)",
+    "source": "Discogs",
+    "source_artist_id": "6399595",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6498853",
+    "name": "Jeugdkoor De Meiklokjes Zwevegem",
+    "source": "Discogs",
+    "source_artist_id": "6498853",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7190465",
+    "name": "Terry Jenkins (8)",
+    "source": "Discogs",
+    "source_artist_id": "7190465",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1950444",
+    "name": "The Hellbenders",
+    "source": "Discogs",
+    "source_artist_id": "1950444",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:9832369",
+    "name": "B.M. BRIGADE",
+    "source": "Discogs",
+    "source_artist_id": "9832369",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5947027",
+    "name": "Miracle Of Sound (2)",
+    "source": "Discogs",
+    "source_artist_id": "5947027",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:250787",
+    "name": "Madagascar (3)",
+    "source": "Discogs",
+    "source_artist_id": "250787",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2918150",
+    "name": "Juuso Kolho",
+    "source": "Discogs",
+    "source_artist_id": "2918150",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:220534",
+    "name": "Marina (2)",
+    "source": "Discogs",
+    "source_artist_id": "220534",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4610889",
+    "name": "Georges Beutter",
+    "source": "Discogs",
+    "source_artist_id": "4610889",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:14548237",
+    "name": "Hans Goldberg",
+    "source": "Discogs",
+    "source_artist_id": "14548237",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:9613543",
+    "name": "Francois Perrichon",
+    "source": "Discogs",
+    "source_artist_id": "9613543",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:366afe5e-b474-490b-b122-55c1c9d747cd",
+    "name": "Orkest o.l.v. Bob Willems",
+    "source": "MusicBrainz",
+    "source_artist_id": "366afe5e-b474-490b-b122-55c1c9d747cd",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:88c06e6f-283d-4efe-b587-5143396d0f63",
+    "name": "Jacques Thibaud",
+    "source": "MusicBrainz",
+    "source_artist_id": "88c06e6f-283d-4efe-b587-5143396d0f63",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:f472f95c-0304-4309-a51f-f758e9589694",
+    "name": "Hound Scales",
+    "source": "MusicBrainz",
+    "source_artist_id": "f472f95c-0304-4309-a51f-f758e9589694",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:2d9ec2c9-9406-4ff5-9194-0fe299aaeec5",
+    "name": "Frédéric Lo",
+    "source": "MusicBrainz",
+    "source_artist_id": "2d9ec2c9-9406-4ff5-9194-0fe299aaeec5",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:8128994",
+    "name": "Ευτύχης Μαρκαντωνάκης",
+    "source": "Discogs",
+    "source_artist_id": "8128994",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1806264",
+    "name": "Ultramaryna",
+    "source": "Discogs",
+    "source_artist_id": "1806264",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4139839",
+    "name": "Harry Winkler Guitar Big Band",
+    "source": "Discogs",
+    "source_artist_id": "4139839",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:3b713c3b-db2e-489b-bf05-aadfb1fcc589",
+    "name": "Painajainen",
+    "source": "MusicBrainz",
+    "source_artist_id": "3b713c3b-db2e-489b-bf05-aadfb1fcc589",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4207184",
+    "name": "Tato Filipazzi",
+    "source": "Discogs",
+    "source_artist_id": "4207184",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:406627",
+    "name": "Prof. Xuro",
+    "source": "Discogs",
+    "source_artist_id": "406627",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1066901",
+    "name": "Surface To Air",
+    "source": "Discogs",
+    "source_artist_id": "1066901",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:5050119",
+    "name": "Wild Experience",
+    "source": "Discogs",
+    "source_artist_id": "5050119",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6256153",
+    "name": "B.Str. Küspert",
+    "source": "Discogs",
+    "source_artist_id": "6256153",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:49c186e4-ef1f-4436-8fba-42717a8a3072",
+    "name": "M-ak",
+    "source": "MusicBrainz",
+    "source_artist_id": "49c186e4-ef1f-4436-8fba-42717a8a3072",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:b9f09805-9707-48a9-ac91-aeb46de5880f",
+    "name": "M:pati",
+    "source": "MusicBrainz",
+    "source_artist_id": "b9f09805-9707-48a9-ac91-aeb46de5880f",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1308534",
+    "name": "Benjamin Queroy",
+    "source": "Discogs",
+    "source_artist_id": "1308534",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:b2c0f966-2a84-41bb-98c6-639c4f79893f",
+    "name": "Disculpa",
+    "source": "MusicBrainz",
+    "source_artist_id": "b2c0f966-2a84-41bb-98c6-639c4f79893f",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2200394",
+    "name": "Papp Pál",
+    "source": "Discogs",
+    "source_artist_id": "2200394",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1948001",
+    "name": "Humandrone",
+    "source": "Discogs",
+    "source_artist_id": "1948001",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:37468032#artist:extra:1",
+    "name": "Horst Maack",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:6003556",
+    "name": "Frans van Gestel",
+    "source": "Discogs",
+    "source_artist_id": "6003556",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3292103",
+    "name": "Lior Blinderman",
+    "source": "Discogs",
+    "source_artist_id": "3292103",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:c6ec2775-cb85-45ff-827c-c3f154512da4",
+    "name": "Morty Palitz & His Orchestra",
+    "source": "MusicBrainz",
+    "source_artist_id": "c6ec2775-cb85-45ff-827c-c3f154512da4",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4851745",
+    "name": "Megan Fraser",
+    "source": "Discogs",
+    "source_artist_id": "4851745",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2882821",
+    "name": "Florian Kitt",
+    "source": "Discogs",
+    "source_artist_id": "2882821",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3539097",
+    "name": "Scotty Powell",
+    "source": "Discogs",
+    "source_artist_id": "3539097",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:10453474",
+    "name": "Ulli Krahnepuhl",
+    "source": "Discogs",
+    "source_artist_id": "10453474",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:7505335",
+    "name": "Peter Bos (4)",
+    "source": "Discogs",
+    "source_artist_id": "7505335",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3225365",
+    "name": "David Martial & Le Bambou Combo",
+    "source": "Discogs",
+    "source_artist_id": "3225365",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:17770995",
+    "name": "Catarina Ferreira",
+    "source": "Discogs",
+    "source_artist_id": "17770995",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:80586",
+    "name": "Projekto Hombre",
+    "source": "Discogs",
+    "source_artist_id": "80586",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:3073985",
+    "name": "Justin Cusack",
+    "source": "Discogs",
+    "source_artist_id": "3073985",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:10731262",
+    "name": "Max Van Den Oetelaar",
+    "source": "Discogs",
+    "source_artist_id": "10731262",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:0e700587-abf7-4edf-84b7-f0dc52ba13b2",
+    "name": "The Zamora’s",
+    "source": "MusicBrainz",
+    "source_artist_id": "0e700587-abf7-4edf-84b7-f0dc52ba13b2",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:dbf61f1e-77f3-4393-8be4-890eccdae102",
+    "name": "Renata Scotto",
+    "source": "MusicBrainz",
+    "source_artist_id": "dbf61f1e-77f3-4393-8be4-890eccdae102",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1967525",
+    "name": "Brian Skorey",
+    "source": "Discogs",
+    "source_artist_id": "1967525",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:938350",
+    "name": "Castro (8)",
+    "source": "Discogs",
+    "source_artist_id": "938350",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2324492",
+    "name": "Ed Wood Jr",
+    "source": "Discogs",
+    "source_artist_id": "2324492",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:release:37811463#artist:extra:0",
+    "name": "Warner Bros.",
+    "source": "Discogs",
+    "source_artist_id": null,
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1049646",
+    "name": "Aparna Chakravarti",
+    "source": "Discogs",
+    "source_artist_id": "1049646",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:12816314",
+    "name": "Angelika Schlegel",
+    "source": "Discogs",
+    "source_artist_id": "12816314",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:13473103",
+    "name": "Giulia Cozzi",
+    "source": "Discogs",
+    "source_artist_id": "13473103",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:425473",
+    "name": "Phil Vane",
+    "source": "Discogs",
+    "source_artist_id": "425473",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:72461",
+    "name": "Raphael Saadiq",
+    "source": "Discogs",
+    "source_artist_id": "72461",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:1049425",
+    "name": "Małgorzata Mazurkiewicz",
+    "source": "Discogs",
+    "source_artist_id": "1049425",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:4670483",
+    "name": "David Healey (3)",
+    "source": "Discogs",
+    "source_artist_id": "4670483",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:2544885",
+    "name": "Pawz One",
+    "source": "Discogs",
+    "source_artist_id": "2544885",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:cb3469a9-75c2-4f65-a3ee-18d9fd4791a2",
+    "name": "Camerata Trajectina",
+    "source": "MusicBrainz",
+    "source_artist_id": "cb3469a9-75c2-4f65-a3ee-18d9fd4791a2",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:17359411",
+    "name": "Liliane Maraite",
+    "source": "Discogs",
+    "source_artist_id": "17359411",
+    "source_details": {}
+  },
+  {
+    "_id": "musicbrainz:artist:4731b29a-cd3b-47e0-b1a0-0d337a0e7089",
+    "name": "Rayman",
+    "source": "MusicBrainz",
+    "source_artist_id": "4731b29a-cd3b-47e0-b1a0-0d337a0e7089",
+    "source_details": {}
+  },
+  {
+    "_id": "discogs:artist:208970",
+    "name": "Krite",
+    "source": "Discogs",
+    "source_artist_id": "208970",
+    "source_details": {}
+  }
+]

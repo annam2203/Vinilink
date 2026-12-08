@@ -1,0 +1,42 @@
+{
+  "db": "music_catalog_structured",
+  "collections": {
+    "$numberLong": "12"
+  },
+  "views": {
+    "$numberLong": "0"
+  },
+  "objects": {
+    "$numberLong": "48781749"
+  },
+  "avgObjSize": {
+    "$numberDouble": "254.34919174382205"
+  },
+  "dataSize": {
+    "$numberLong": "12407598430"
+  },
+  "storageSize": {
+    "$numberLong": "2870210560"
+  },
+  "indexes": {
+    "$numberLong": "25"
+  },
+  "indexSize": {
+    "$numberLong": "2900668416"
+  },
+  "totalSize": {
+    "$numberLong": "5770878976"
+  },
+  "scaleFactor": {
+    "$numberLong": "1"
+  },
+  "fsUsedSize": {
+    "$numberLong": "240650899456"
+  },
+  "fsTotalSize": {
+    "$numberLong": "254219907072"
+  },
+  "ok": {
+    "$numberInt": "1"
+  }
+}

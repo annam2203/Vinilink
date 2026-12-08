@@ -1,0 +1,88 @@
+{
+    "explainVersion": "1",
+    "queryPlanner": {
+      "namespace": "music_catalog_structured.release_labels",
+      "parsedQuery": {
+        "release_id": {
+          "$eq": "discogs:release:4830"
+        }
+      },
+      "indexFilterSet": false,
+      "queryHash": "25B3F326",
+      "planCacheShapeHash": "25B3F326",
+      "planCacheKey": "F451A087",
+      "optimizationTimeMillis": 0,
+      "maxIndexedOrSolutionsReached": false,
+      "maxIndexedAndSolutionsReached": false,
+      "maxScansToExplodeReached": false,
+      "prunedSimilarIndexes": false,
+      "winningPlan": {
+        "isCached": false,
+        "stage": "COLLSCAN",
+        "filter": {
+          "release_id": {
+            "$eq": "discogs:release:4830"
+          }
+        },
+        "direction": "forward"
+      },
+      "rejectedPlans": []
+    },
+    "executionStats": {
+      "executionSuccess": true,
+      "nReturned": 1,
+      "executionTimeMillis": 2413,
+      "totalKeysExamined": 0,
+      "totalDocsExamined": 3175654,
+      "executionStages": {
+        "isCached": false,
+        "stage": "COLLSCAN",
+        "filter": {
+          "release_id": {
+            "$eq": "discogs:release:4830"
+          }
+        },
+        "nReturned": 1,
+        "executionTimeMillisEstimate": 2337,
+        "works": 3175655,
+        "advanced": 1,
+        "needTime": 3175653,
+        "needYield": 0,
+        "saveState": 153,
+        "restoreState": 153,
+        "isEOF": 1,
+        "direction": "forward",
+        "docsExamined": 3175654
+      }
+    },
+    "queryShapeHash": "06A45244E3FCE2F7D7B77EAFFD0494F7522027275D03986283DE6FCEDDBD3FFA",
+    "command": {
+      "find": "release_labels",
+      "filter": {
+        "release_id": "discogs:release:4830"
+      },
+      "skip": 0,
+      "limit": 0,
+      "maxTimeMS": 300000,
+      "$db": "music_catalog_structured"
+    },
+    "serverInfo": {
+      "host": "LAPTOP-QGQ17FCA",
+      "port": 27019,
+      "version": "8.0.38",
+      "gitVersion": "b2f7afe3a6838999fd375c7a7ea678189f795568"
+    },
+    "serverParameters": {
+      "internalQueryFacetBufferSizeBytes": 104857600,
+      "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+      "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+      "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+      "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+      "internalQueryProhibitBlockingMergeOnMongoS": 0,
+      "internalQueryMaxAddToSetBytes": 104857600,
+      "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+      "internalQueryFrameworkControl": "trySbeRestricted",
+      "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+    },
+    "ok": 1
+  }

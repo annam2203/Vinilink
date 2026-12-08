@@ -1,0 +1,936 @@
+{
+  "releases": {
+    "$jsonSchema": {
+      "bsonType": "object",
+      "title": "Edizioni musicali",
+      "required": [
+        "_id",
+        "source",
+        "country_code"
+      ],
+      "properties": {
+        "_id": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Richiede un ID testuale valorizzato, coerente con gli ID usati nei collegamenti del catalogo."
+        },
+        "source": {
+          "bsonType": "string",
+          "enum": [
+            "Discogs",
+            "MusicBrainz"
+          ],
+          "description": "Limita la provenienza alle fonti previste per questa collezione."
+        },
+        "source_release_id": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "description": "Mantiene testuale l’identificativo nativo, anche quando contiene solo cifre."
+        },
+        "source_metadata": {
+          "bsonType": "object",
+          "properties": {
+            "name": {
+              "bsonType": "string",
+              "description": "Conserva il nome della fonte indicato nei metadati."
+            },
+            "snapshot": {
+              "bsonType": "string",
+              "description": "Identifica la versione del dump usata per l’importazione."
+            },
+            "license": {
+              "bsonType": "string",
+              "description": "Conserva la licenza quando è registrata nei metadati della fonte."
+            }
+          },
+          "description": "Conserva i metadati della fonte, come lo snapshot e la licenza, quando disponibili."
+        },
+        "filter_scope": {
+          "bsonType": [
+            "object",
+            "null"
+          ],
+          "properties": {
+            "country_policy": {
+              "bsonType": "string",
+              "description": "Descrive il criterio geografico usato per selezionare l’edizione."
+            },
+            "required_format": {
+              "bsonType": "string",
+              "description": "Descrive il criterio di selezione relativo al formato."
+            }
+          },
+          "description": "Documenta i filtri geografici e di formato usati per selezionare l’edizione."
+        },
+        "title": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "description": "Conserva il titolo originale quando disponibile."
+        },
+        "country": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "description": "Conserva la designazione originale del paese usata dalla fonte."
+        },
+        "country_code": {
+          "bsonType": "string",
+          "enum": [
+            "AT",
+            "BE",
+            "BG",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IT",
+            "LT",
+            "LU",
+            "LV",
+            "MT",
+            "NL",
+            "PL",
+            "PT",
+            "RO",
+            "SE",
+            "SI",
+            "SK"
+          ],
+          "description": "Richiede il codice normalizzato di uno dei 27 paesi UE per il filtro di OP1."
+        },
+        "date": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "description": "Conserva la data originale della fonte, comprese le date parziali e i valori nulli."
+        },
+        "date_parts": {
+          "bsonType": "object",
+          "required": [
+            "year"
+          ],
+          "dependencies": {
+            "day": [
+              "month"
+            ]
+          },
+          "properties": {
+            "year": {
+              "bsonType": "int",
+              "minimum": 1,
+              "maximum": 9999,
+              "description": "L’anno è obbligatorio quando esistono parti normalizzate e deve essere utilizzabile come anno di calendario."
+            },
+            "month": {
+              "bsonType": "int",
+              "minimum": 1,
+              "maximum": 12,
+              "description": "Il mese è ammesso da 1 a 12 quando noto."
+            },
+            "day": {
+              "bsonType": "int",
+              "minimum": 1,
+              "maximum": 31,
+              "description": "Il giorno è ammesso da 1 a 31 quando noto."
+            }
+          },
+          "description": "Mantiene le parti di una data a precisione nota. Il campo può mancare e il giorno richiede il mese."
+        },
+        "details": {
+          "bsonType": "object",
+          "properties": {
+            "master_id": {
+              "bsonType": [
+                "string",
+                "null"
+              ],
+              "description": "Conserva come testo l’identificativo della master release Discogs, se disponibile."
+            },
+            "data_quality": {
+              "bsonType": [
+                "string",
+                "null"
+              ],
+              "description": "Conserva l’indicazione di qualità assegnata da Discogs, se disponibile."
+            },
+            "status": {
+              "bsonType": [
+                "string",
+                "null"
+              ],
+              "description": "Conserva lo stato dell’edizione indicato da MusicBrainz, se disponibile."
+            },
+            "release_group": {
+              "bsonType": "object",
+              "properties": {
+                "musicbrainz_id": {
+                  "bsonType": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Conserva l’identificativo MusicBrainz del gruppo di edizioni, se disponibile."
+                },
+                "title": {
+                  "bsonType": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Conserva il titolo del gruppo di edizioni, se disponibile."
+                },
+                "primary_type": {
+                  "bsonType": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Conserva il tipo principale del gruppo, per esempio Album o Single, se disponibile."
+                }
+              },
+              "description": "Raggruppa i dati del gruppo di edizioni MusicBrainz."
+            }
+          },
+          "description": "Raggruppa i dettagli specifici della fonte incorporati nella scheda."
+        }
+      }
+    }
+  },
+  "artists": {
+    "$jsonSchema": {
+      "bsonType": "object",
+      "title": "Artisti",
+      "required": [
+        "_id",
+        "source"
+      ],
+      "properties": {
+        "_id": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Richiede un ID testuale valorizzato, coerente con gli ID usati nei collegamenti del catalogo."
+        },
+        "source": {
+          "bsonType": "string",
+          "enum": [
+            "Discogs",
+            "MusicBrainz"
+          ],
+          "description": "Limita la provenienza alle fonti previste per questa collezione."
+        },
+        "source_artist_id": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "description": "Lascia disponibile l’ID nativo come testo. Può mancare quando si usa un ID interno."
+        },
+        "name": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "description": "Consente di conservare un nome testuale quando la fonte lo fornisce."
+        },
+        "source_details": {
+          "bsonType": "object",
+          "description": "Mantiene attributi aggiuntivi della fonte in un oggetto."
+        }
+      }
+    }
+  },
+  "labels": {
+    "$jsonSchema": {
+      "bsonType": "object",
+      "title": "Etichette",
+      "required": [
+        "_id",
+        "source"
+      ],
+      "properties": {
+        "_id": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Richiede un ID testuale valorizzato, coerente con gli ID usati nei collegamenti del catalogo."
+        },
+        "source": {
+          "bsonType": "string",
+          "enum": [
+            "Discogs",
+            "MusicBrainz"
+          ],
+          "description": "Limita la provenienza alle fonti previste per questa collezione."
+        },
+        "source_label_id": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "description": "Lascia disponibile l’ID nativo come testo. Può mancare quando si usa un ID interno."
+        },
+        "name": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "description": "Consente di conservare un nome testuale quando la fonte lo fornisce."
+        },
+        "source_details": {
+          "bsonType": "object",
+          "description": "Mantiene attributi aggiuntivi della fonte in un oggetto."
+        }
+      }
+    }
+  },
+  "tracks": {
+    "$jsonSchema": {
+      "bsonType": "object",
+      "title": "Tracce",
+      "required": [
+        "_id",
+        "source",
+        "release_id",
+        "position",
+        "artist_ids"
+      ],
+      "properties": {
+        "_id": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Richiede un ID testuale valorizzato, coerente con gli ID usati nei collegamenti del catalogo."
+        },
+        "source": {
+          "bsonType": "string",
+          "enum": [
+            "Discogs",
+            "MusicBrainz"
+          ],
+          "description": "Limita la provenienza alle fonti previste per questa collezione."
+        },
+        "release_id": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Identifica l’edizione in releases. Richiederlo permette di consultare i documenti collegati."
+        },
+        "media_id": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "Indica il supporto con un riferimento testuale quando il supporto è modellato."
+        },
+        "position": {
+          "bsonType": [
+            "string",
+            "int",
+            "long"
+          ],
+          "description": "Conserva sia posizioni testuali come A1 sia posizioni intere."
+        },
+        "title": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "description": "Conserva il titolo della traccia quando disponibile."
+        },
+        "duration": {
+          "bsonType": [
+            "string",
+            "int",
+            "long",
+            "null"
+          ],
+          "description": "Conserva le durate testuali di Discogs, le durate intere in millisecondi di MusicBrainz e i valori mancanti."
+        },
+        "type": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "description": "Conserva il tipo di voce indicato dalla fonte, quando disponibile."
+        },
+        "artist_ids": {
+          "bsonType": "array",
+          "items": {
+            "bsonType": "string",
+            "minLength": 1,
+            "description": "Ogni riferimento contiene un ID testuale valorizzato."
+          },
+          "uniqueItems": true,
+          "description": "Raccoglie riferimenti distinti agli artisti per consultare la scaletta. L’array può essere vuoto."
+        },
+        "source_details": {
+          "bsonType": "object",
+          "description": "Mantiene attributi aggiuntivi della fonte in un oggetto."
+        }
+      }
+    }
+  },
+  "media": {
+    "$jsonSchema": {
+      "bsonType": "object",
+      "title": "Supporti MusicBrainz",
+      "required": [
+        "_id",
+        "source",
+        "release_id",
+        "position"
+      ],
+      "properties": {
+        "_id": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Richiede un ID testuale valorizzato, coerente con gli ID usati nei collegamenti del catalogo."
+        },
+        "source": {
+          "bsonType": "string",
+          "enum": [
+            "MusicBrainz"
+          ],
+          "description": "Limita la provenienza alle fonti previste per questa collezione."
+        },
+        "release_id": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Identifica l’edizione in releases. Richiederlo permette di consultare i documenti collegati."
+        },
+        "position": {
+          "bsonType": [
+            "int",
+            "long"
+          ],
+          "minimum": 1,
+          "description": "Richiede una posizione numerica positiva per l’ordine dei supporti."
+        },
+        "format": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "description": "Conserva il formato del supporto quando disponibile."
+        },
+        "title": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "description": "Conserva il titolo del supporto quando disponibile."
+        },
+        "track_count": {
+          "bsonType": [
+            "int",
+            "long",
+            "null"
+          ],
+          "minimum": 0,
+          "description": "Un conteggio noto deve essere un intero non negativo."
+        },
+        "source_details": {
+          "bsonType": "object",
+          "description": "Mantiene attributi aggiuntivi della fonte in un oggetto."
+        }
+      }
+    }
+  },
+  "release_artists": {
+    "$jsonSchema": {
+      "bsonType": "object",
+      "title": "Crediti dell’edizione",
+      "required": [
+        "_id",
+        "source",
+        "release_id",
+        "artist_id",
+        "credit_type"
+      ],
+      "properties": {
+        "_id": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Richiede un ID testuale valorizzato, coerente con gli ID usati nei collegamenti del catalogo."
+        },
+        "source": {
+          "bsonType": "string",
+          "enum": [
+            "Discogs",
+            "MusicBrainz"
+          ],
+          "description": "Limita la provenienza alle fonti previste per questa collezione."
+        },
+        "release_id": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Identifica l’edizione in releases. Richiederlo permette di consultare i documenti collegati."
+        },
+        "artist_id": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Identifica l’artista in artists. Richiederlo permette di consultare i documenti collegati."
+        },
+        "credit_type": {
+          "bsonType": "string",
+          "enum": [
+            "main",
+            "extra"
+          ],
+          "description": "Identifica la categoria del credito e previene valori diversi da principale e aggiuntivo."
+        },
+        "name_at_credit": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "description": "Conserva la forma testuale del nome usata nel singolo credito, quando disponibile."
+        },
+        "role": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "description": "Conserva il ruolo dichiarato dalla fonte, quando disponibile."
+        },
+        "tracks": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "description": "Conserva le indicazioni testuali sulle tracce specificate nel credito."
+        },
+        "join_phrase": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "description": "Conserva la stringa con cui la fonte unisce i nomi nel credito."
+        },
+        "name_variation": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "description": "Conserva una variante testuale del nome quando indicata dalla fonte."
+        }
+      }
+    }
+  },
+  "track_artists": {
+    "$jsonSchema": {
+      "bsonType": "object",
+      "title": "Crediti della traccia",
+      "required": [
+        "_id",
+        "source",
+        "track_id",
+        "artist_id"
+      ],
+      "properties": {
+        "_id": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Richiede un ID testuale valorizzato, coerente con gli ID usati nei collegamenti del catalogo."
+        },
+        "source": {
+          "bsonType": "string",
+          "enum": [
+            "Discogs",
+            "MusicBrainz"
+          ],
+          "description": "Limita la provenienza alle fonti previste per questa collezione."
+        },
+        "track_id": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Identifica la traccia in tracks. Richiederlo permette di consultare i documenti collegati."
+        },
+        "artist_id": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Identifica l’artista in artists. Richiederlo permette di consultare i documenti collegati."
+        },
+        "name_at_credit": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "description": "Conserva la forma testuale del nome usata nel singolo credito, quando disponibile."
+        },
+        "role": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "description": "Conserva il ruolo dichiarato dalla fonte, quando disponibile."
+        },
+        "tracks": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "description": "Conserva le indicazioni testuali sulle tracce specificate nel credito."
+        },
+        "join_phrase": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "description": "Conserva la stringa con cui la fonte unisce i nomi nel credito."
+        }
+      }
+    }
+  },
+  "release_labels": {
+    "$jsonSchema": {
+      "bsonType": "object",
+      "title": "Associazioni a etichette",
+      "required": [
+        "_id",
+        "source",
+        "release_id",
+        "label_id"
+      ],
+      "properties": {
+        "_id": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Richiede un ID testuale valorizzato, coerente con gli ID usati nei collegamenti del catalogo."
+        },
+        "source": {
+          "bsonType": "string",
+          "enum": [
+            "Discogs",
+            "MusicBrainz"
+          ],
+          "description": "Limita la provenienza alle fonti previste per questa collezione."
+        },
+        "release_id": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Identifica l’edizione in releases. Richiederlo permette di consultare i documenti collegati."
+        },
+        "label_id": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Identifica l’etichetta in labels. Richiederlo permette di consultare i documenti collegati."
+        },
+        "label_name_at_release": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "description": "Conserva la denominazione dell’etichetta riportata su questa edizione."
+        },
+        "catalog_number": {
+          "bsonType": [
+            "string",
+            "null"
+          ],
+          "description": "Preserva zeri iniziali, lettere e separatori del numero di catalogo."
+        }
+      }
+    }
+  },
+  "release_details": {
+    "$jsonSchema": {
+      "bsonType": "object",
+      "title": "Dettagli delle edizioni",
+      "required": [
+        "_id",
+        "source"
+      ],
+      "properties": {
+        "_id": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Corrisponde all’identificativo dell’edizione nella collezione releases."
+        },
+        "source": {
+          "bsonType": "string",
+          "enum": [
+            "Discogs",
+            "MusicBrainz"
+          ],
+          "description": "Limita la provenienza alle fonti previste per questa collezione."
+        },
+        "formats": {
+          "bsonType": "array",
+          "items": {
+            "bsonType": "object",
+            "required": [
+              "_id",
+              "format"
+            ],
+            "properties": {
+              "_id": {
+                "bsonType": "string",
+                "minLength": 1,
+                "description": "Conserva l’identificativo originale della singola voce."
+              },
+              "format": {
+                "bsonType": "object",
+                "properties": {
+                  "quantity": {
+                    "bsonType": [
+                      "string",
+                      "null"
+                    ],
+                    "description": "Conserva la quantità come rappresentazione testuale della fonte."
+                  },
+                  "name": {
+                    "bsonType": [
+                      "string",
+                      "null"
+                    ],
+                    "description": "Conserva il nome testuale del formato quando disponibile."
+                  },
+                  "descriptions": {
+                    "bsonType": "array",
+                    "items": {
+                      "bsonType": "string",
+                      "description": "Ogni descrizione del formato è testuale."
+                    },
+                    "description": "Contiene le descrizioni separate del formato, anche in assenza di voci."
+                  }
+                },
+                "description": "Raggruppa in un documento il formato e le sue caratteristiche."
+              }
+            }
+          },
+          "description": "Contiene i sottodocumenti dei formati dell’edizione."
+        },
+        "genres": {
+          "bsonType": "array",
+          "items": {
+            "bsonType": "string"
+          },
+          "description": "Conserva direttamente i generi testuali."
+        },
+        "styles": {
+          "bsonType": "array",
+          "items": {
+            "bsonType": "string"
+          },
+          "description": "Conserva direttamente gli stili testuali."
+        },
+        "events": {
+          "bsonType": "array",
+          "items": {
+            "bsonType": "object",
+            "required": [
+              "_id"
+            ],
+            "properties": {
+              "_id": {
+                "bsonType": "string",
+                "minLength": 1,
+                "description": "Conserva l’identificativo originale della singola voce."
+              },
+              "date": {
+                "bsonType": [
+                  "string",
+                  "null"
+                ],
+                "description": "Conserva la data originale della fonte, comprese le date parziali e i valori nulli."
+              },
+              "date_parts": {
+                "bsonType": "object",
+                "required": [
+                  "year"
+                ],
+                "dependencies": {
+                  "day": [
+                    "month"
+                  ]
+                },
+                "properties": {
+                  "year": {
+                    "bsonType": "int",
+                    "minimum": 1,
+                    "maximum": 9999,
+                    "description": "L’anno è obbligatorio quando esistono parti normalizzate e deve essere utilizzabile come anno di calendario."
+                  },
+                  "month": {
+                    "bsonType": "int",
+                    "minimum": 1,
+                    "maximum": 12,
+                    "description": "Il mese è ammesso da 1 a 12 quando noto."
+                  },
+                  "day": {
+                    "bsonType": "int",
+                    "minimum": 1,
+                    "maximum": 31,
+                    "description": "Il giorno è ammesso da 1 a 31 quando noto."
+                  }
+                },
+                "description": "Mantiene le parti di una data a precisione nota. Il campo può mancare e il giorno richiede il mese."
+              },
+              "area_id": {
+                "bsonType": [
+                  "string",
+                  "null"
+                ],
+                "description": "Conserva l’identificativo testuale del luogo quando disponibile."
+              },
+              "area_name": {
+                "bsonType": [
+                  "string",
+                  "null"
+                ],
+                "description": "Conserva il nome del luogo quando disponibile."
+              },
+              "country_codes": {
+                "bsonType": "array",
+                "items": {
+                  "bsonType": "string",
+                  "description": "Ogni codice del luogo resta un valore testuale."
+                },
+                "description": "Contiene i codici del luogo dell’evento, che possono includere paesi fuori UE."
+              }
+            }
+          },
+          "description": "Contiene gli eventi di pubblicazione dell’edizione."
+        }
+      }
+    }
+  },
+  "release_identifiers": {
+    "$jsonSchema": {
+      "bsonType": "object",
+      "title": "Identificativi Discogs",
+      "required": [
+        "_id",
+        "source",
+        "release_id",
+        "type"
+      ],
+      "properties": {
+        "_id": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Richiede un ID testuale valorizzato, coerente con gli ID usati nei collegamenti del catalogo."
+        },
+        "source": {
+          "bsonType": "string",
+          "enum": [
+            "Discogs"
+          ],
+          "description": "Limita la provenienza alle fonti previste per questa collezione."
+        },
+        "release_id": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Identifica l’edizione in releases. Richiederlo permette di consultare i documenti collegati."
+        },
+        "type": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Richiede il tipo di identificativo per distinguere codici con significati diversi."
+        },
+        "value": {
+          "bsonType": "string",
+          "description": "Mantiene il codice testuale per preservare zeri iniziali, spazi e punteggiatura."
+        },
+        "description": {
+          "bsonType": "string",
+          "description": "Conserva il contesto testuale quando disponibile."
+        }
+      }
+    }
+  },
+  "release_links": {
+    "$jsonSchema": {
+      "bsonType": "object",
+      "title": "Collegamenti tra edizioni",
+      "required": [
+        "_id",
+        "source",
+        "musicbrainz_release_id",
+        "discogs_release_id",
+        "link_source"
+      ],
+      "properties": {
+        "_id": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Richiede un ID testuale valorizzato, coerente con gli ID usati nei collegamenti del catalogo."
+        },
+        "source": {
+          "bsonType": "string",
+          "enum": [
+            "MusicBrainz"
+          ],
+          "description": "Limita la provenienza alle fonti previste per questa collezione."
+        },
+        "musicbrainz_release_id": {
+          "bsonType": "string",
+          "pattern": "^musicbrainz:release:.+$",
+          "description": "Richiede un ID della fonte e dell’entità attese sul lato musicbrainz, così da evitare inversioni."
+        },
+        "discogs_release_id": {
+          "bsonType": "string",
+          "pattern": "^discogs:release:.+$",
+          "description": "Richiede un ID della fonte e dell’entità attese sul lato discogs, così da evitare inversioni."
+        },
+        "link_source": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Richiede un’indicazione testuale della provenienza o della verifica del collegamento."
+        }
+      }
+    }
+  },
+  "artist_links": {
+    "$jsonSchema": {
+      "bsonType": "object",
+      "title": "Collegamenti tra artisti",
+      "required": [
+        "_id",
+        "source",
+        "musicbrainz_artist_id",
+        "discogs_artist_id",
+        "link_source"
+      ],
+      "properties": {
+        "_id": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Richiede un ID testuale valorizzato, coerente con gli ID usati nei collegamenti del catalogo."
+        },
+        "source": {
+          "bsonType": "string",
+          "enum": [
+            "MusicBrainz"
+          ],
+          "description": "Limita la provenienza alle fonti previste per questa collezione."
+        },
+        "musicbrainz_artist_id": {
+          "bsonType": "string",
+          "pattern": "^musicbrainz:artist:.+$",
+          "description": "Richiede un ID della fonte e dell’entità attese sul lato musicbrainz, così da evitare inversioni."
+        },
+        "discogs_artist_id": {
+          "bsonType": "string",
+          "pattern": "^discogs:artist:.+$",
+          "description": "Richiede un ID della fonte e dell’entità attese sul lato discogs, così da evitare inversioni."
+        },
+        "link_source": {
+          "bsonType": "string",
+          "minLength": 1,
+          "description": "Richiede un’indicazione testuale della provenienza o della verifica del collegamento."
+        }
+      }
+    }
+  }
+}

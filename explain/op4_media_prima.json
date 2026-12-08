@@ -1,0 +1,88 @@
+{
+    "explainVersion": "1",
+    "queryPlanner": {
+      "namespace": "music_catalog_structured.media",
+      "parsedQuery": {
+        "release_id": {
+          "$eq": "musicbrainz:release:4dab480c-cc93-4d35-9186-ddc34813af2f"
+        }
+      },
+      "indexFilterSet": false,
+      "queryHash": "25B3F326",
+      "planCacheShapeHash": "25B3F326",
+      "planCacheKey": "779944E8",
+      "optimizationTimeMillis": 0,
+      "maxIndexedOrSolutionsReached": false,
+      "maxIndexedAndSolutionsReached": false,
+      "maxScansToExplodeReached": false,
+      "prunedSimilarIndexes": false,
+      "winningPlan": {
+        "isCached": false,
+        "stage": "COLLSCAN",
+        "filter": {
+          "release_id": {
+            "$eq": "musicbrainz:release:4dab480c-cc93-4d35-9186-ddc34813af2f"
+          }
+        },
+        "direction": "forward"
+      },
+      "rejectedPlans": []
+    },
+    "executionStats": {
+      "executionSuccess": true,
+      "nReturned": 1,
+      "executionTimeMillis": 588,
+      "totalKeysExamined": 0,
+      "totalDocsExamined": 212175,
+      "executionStages": {
+        "isCached": false,
+        "stage": "COLLSCAN",
+        "filter": {
+          "release_id": {
+            "$eq": "musicbrainz:release:4dab480c-cc93-4d35-9186-ddc34813af2f"
+          }
+        },
+        "nReturned": 1,
+        "executionTimeMillisEstimate": 537,
+        "works": 212176,
+        "advanced": 1,
+        "needTime": 212174,
+        "needYield": 0,
+        "saveState": 37,
+        "restoreState": 37,
+        "isEOF": 1,
+        "direction": "forward",
+        "docsExamined": 212175
+      }
+    },
+    "queryShapeHash": "2A8957B51EF01BDCD80905E3BFF494216E963BA5C3D2C44A9D5777C65F2BEB12",
+    "command": {
+      "find": "media",
+      "filter": {
+        "release_id": "musicbrainz:release:4dab480c-cc93-4d35-9186-ddc34813af2f"
+      },
+      "skip": 0,
+      "limit": 0,
+      "maxTimeMS": 60000,
+      "$db": "music_catalog_structured"
+    },
+    "serverInfo": {
+      "host": "LAPTOP-QGQ17FCA",
+      "port": 27019,
+      "version": "8.0.38",
+      "gitVersion": "b2f7afe3a6838999fd375c7a7ea678189f795568"
+    },
+    "serverParameters": {
+      "internalQueryFacetBufferSizeBytes": 104857600,
+      "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+      "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+      "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+      "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+      "internalQueryProhibitBlockingMergeOnMongoS": 0,
+      "internalQueryMaxAddToSetBytes": 104857600,
+      "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+      "internalQueryFrameworkControl": "trySbeRestricted",
+      "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+    },
+    "ok": 1
+  }

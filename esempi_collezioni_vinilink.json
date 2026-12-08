@@ -1,0 +1,203 @@
+{
+  "releases": [
+    {
+      "_id": "discogs:release:4829",
+      "source": "Discogs",
+      "source_metadata": {
+        "name": "Discogs",
+        "snapshot": "20261101"
+      },
+      "filter_scope": {
+        "country_policy": "EU-27 exact release-country values",
+        "required_format": "Vinyl or Flexi-disc"
+      },
+      "source_release_id": "4829",
+      "title": "Star",
+      "country": "Austria",
+      "date": "1995",
+      "details": {
+        "master_id": "756644",
+        "data_quality": "Needs Vote"
+      },
+      "date_parts": {
+        "year": 1995
+      },
+      "country_code": "AT"
+    },
+    {
+      "_id": "musicbrainz:release:4dab480c-cc93-4d35-9186-ddc34813af2f",
+      "source": "MusicBrainz",
+      "source_metadata": {
+        "name": "MusicBrainz",
+        "snapshot": "20261031-001001",
+        "license": "CC0"
+      },
+      "filter_scope": {
+        "country_policy": "EU-27 exact release-country codes",
+        "required_format": "format description contains 'vinyl' or 'flexi-disc'; Shellac excluded"
+      },
+      "source_release_id": "4dab480c-cc93-4d35-9186-ddc34813af2f",
+      "title": "FenneszPLAYS",
+      "country": "AT",
+      "date": "1998-11",
+      "details": {
+        "status": "Official",
+        "release_group": {
+          "musicbrainz_id": "030b187d-4960-3e51-8e15-9deee9e69e77",
+          "title": "Plays",
+          "primary_type": "Single"
+        }
+      },
+      "date_parts": {
+        "year": 1998,
+        "month": 11
+      },
+      "country_code": "AT"
+    }
+  ],
+
+  "release_details": [
+    {
+      "_id": "discogs:release:4829",
+      "source": "Discogs",
+      "formats": [
+        {
+          "_id": "discogs:release:4829#format:0",
+          "format": {
+            "quantity": "1",
+            "name": "Vinyl",
+            "descriptions": [
+              "12\"",
+              "33 ⅓ RPM",
+              "45 RPM"
+            ]
+          }
+        }
+      ],
+      "genres": [
+        "Electronic"
+      ],
+      "styles": [
+        "Tech House",
+        "Techno"
+      ]
+    },
+    {
+      "_id": "musicbrainz:release:4dab480c-cc93-4d35-9186-ddc34813af2f",
+      "source": "MusicBrainz",
+      "events": [
+        {
+          "_id": "musicbrainz:release:4dab480c-cc93-4d35-9186-ddc34813af2f#event:0",
+          "date": "1998-11",
+          "area_id": "caac77d1-a5c8-3e6e-8e27-90b44dcc1446",
+          "area_name": "Austria",
+          "country_codes": [
+            "AT"
+          ],
+          "date_parts": {
+            "year": 1998,
+            "month": 11
+          }
+        }
+      ]
+    }
+  ],
+
+  "artists": {
+    "_id": "discogs:artist:5999",
+    "name": "Glory B",
+    "source": "Discogs",
+    "source_artist_id": "5999",
+    "source_details": {}
+  },
+
+  "labels": {
+    "_id": "discogs:label:791",
+    "name": "Grow!",
+    "source": "Discogs",
+    "source_details": {},
+    "source_label_id": "791"
+  },
+
+  "tracks": {
+    "_id": "discogs:release:4829#track:0:0",
+    "source": "Discogs",
+    "release_id": "discogs:release:4829",
+    "media_id": null,
+    "position": "A",
+    "title": "Star",
+    "duration": null,
+    "type": null,
+    "artist_ids": [],
+    "source_details": {}
+  },
+
+  "media": {
+    "_id": "musicbrainz:release:4dab480c-cc93-4d35-9186-ddc34813af2f#media:1",
+    "release_id": "musicbrainz:release:4dab480c-cc93-4d35-9186-ddc34813af2f",
+    "source": "MusicBrainz",
+    "position": 1,
+    "format": "7\" Vinyl",
+    "title": "",
+    "track_count": 2,
+    "source_details": {}
+  },
+
+  "release_artists": {
+    "_id": "discogs:release:4829#main-artist:0",
+    "release_id": "discogs:release:4829",
+    "artist_id": "discogs:artist:5999",
+    "source": "Discogs",
+    "credit_type": "main",
+    "name_at_credit": "Glory B",
+    "role": null,
+    "tracks": null,
+    "name_variation": "Glory B.",
+    "join_phrase": null
+  },
+
+  "track_artists": {
+    "_id": "discogs:release:7212#track:0:0#artist:0",
+    "track_id": "discogs:release:7212#track:0:0",
+    "artist_id": "discogs:artist:8197",
+    "source": "Discogs",
+    "name_at_credit": "Alexx Aiyax",
+    "role": null,
+    "tracks": null,
+    "join_phrase": "/"
+  },
+
+  "release_labels": {
+    "_id": "discogs:release:4829#label:0",
+    "release_id": "discogs:release:4829",
+    "label_id": "discogs:label:791",
+    "source": "Discogs",
+    "label_name_at_release": "Grow!",
+    "catalog_number": "grow! 001"
+  },
+
+  "release_identifiers": {
+    "_id": "discogs:release:4830#identifier:0",
+    "release_id": "discogs:release:4830",
+    "source": "Discogs",
+    "type": "Matrix / Runout",
+    "value": "\"GROW 002/95\" A SST 33 UPM ",
+    "description": "Side A - etched"
+  },
+
+  "release_links": {
+    "_id": "musicbrainz:release:4dab480c-cc93-4d35-9186-ddc34813af2f->discogs:release:11320",
+    "musicbrainz_release_id": "musicbrainz:release:4dab480c-cc93-4d35-9186-ddc34813af2f",
+    "discogs_release_id": "discogs:release:11320",
+    "source": "MusicBrainz",
+    "link_source": "MusicBrainz release dump URL relation"
+  },
+
+  "artist_links": {
+    "_id": "musicbrainz:artist:a6f8d42d-d3ff-4268-8d39-ee01341733bb->discogs:artist:3837",
+    "musicbrainz_artist_id": "musicbrainz:artist:a6f8d42d-d3ff-4268-8d39-ee01341733bb",
+    "discogs_artist_id": "discogs:artist:3837",
+    "source": "MusicBrainz",
+    "link_source": "MusicBrainz artist dump URL relation"
+  }
+}

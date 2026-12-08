@@ -1,0 +1,120 @@
+{
+    "explainVersion": "1",
+    "queryPlanner": {
+      "namespace": "music_catalog_structured.releases",
+      "parsedQuery": {
+        "$and": [
+          { "country_code": { "$eq": "IT" } },
+          { "date_parts.year": { "$eq": 1995 } }
+        ]
+      },
+      "indexFilterSet": false,
+      "queryHash": "8C5B9AE0",
+      "planCacheShapeHash": "8C5B9AE0",
+      "planCacheKey": "9F1B5DC0",
+      "optimizationTimeMillis": 0,
+      "maxIndexedOrSolutionsReached": false,
+      "maxIndexedAndSolutionsReached": false,
+      "maxScansToExplodeReached": false,
+      "prunedSimilarIndexes": false,
+      "winningPlan": {
+        "isCached": false,
+        "stage": "SORT",
+        "sortPattern": { "title": 1, "_id": 1 },
+        "memLimit": 104857600,
+        "limitAmount": 10,
+        "type": "simple",
+        "inputStage": {
+          "stage": "COLLSCAN",
+          "filter": {
+            "$and": [
+              { "country_code": { "$eq": "IT" } },
+              { "date_parts.year": { "$eq": 1995 } }
+            ]
+          },
+          "direction": "forward"
+        }
+      },
+      "rejectedPlans": []
+    },
+    "executionStats": {
+      "executionSuccess": true,
+      "nReturned": 10,
+      "executionTimeMillis": 4974,
+      "totalKeysExamined": 0,
+      "totalDocsExamined": 2680724,
+      "executionStages": {
+        "isCached": false,
+        "stage": "SORT",
+        "nReturned": 10,
+        "executionTimeMillisEstimate": 4807,
+        "works": 2680736,
+        "advanced": 10,
+        "needTime": 2680725,
+        "needYield": 0,
+        "saveState": 317,
+        "restoreState": 317,
+        "isEOF": 1,
+        "sortPattern": { "title": 1, "_id": 1 },
+        "memLimit": 104857600,
+        "limitAmount": 10,
+        "type": "simple",
+        "totalDataSizeSorted": 6744,
+        "usedDisk": false,
+        "spills": 0,
+        "spilledDataStorageSize": 0,
+        "inputStage": {
+          "stage": "COLLSCAN",
+          "filter": {
+            "$and": [
+              { "country_code": { "$eq": "IT" } },
+              { "date_parts.year": { "$eq": 1995 } }
+            ]
+          },
+          "nReturned": 5179,
+          "executionTimeMillisEstimate": 4746,
+          "works": 2680725,
+          "advanced": 5179,
+          "needTime": 2675545,
+          "needYield": 0,
+          "saveState": 317,
+          "restoreState": 317,
+          "isEOF": 1,
+          "direction": "forward",
+          "docsExamined": 2680724
+        }
+      }
+    },
+    "queryShapeHash": "535A13483A331FAE62B2C23423C7B944C934635C19011DC96075C1BF76DB1D17",
+    "command": {
+      "find": "releases",
+      "filter": {
+        "country_code": "IT",
+        "date_parts.year": 1995
+      },
+      "sort": { "title": 1, "_id": 1 },
+      "skip": 0,
+      "limit": 10,
+      "maxTimeMS": 300000,
+      "$db": "music_catalog_structured"
+    },
+    "serverInfo": {
+      "host": "LAPTOP-QGQ17FCA",
+      "port": 27019,
+      "version": "8.0.38",
+      "gitVersion": "b2f7afe3a6838999fd375c7a7ea678189f795568"
+    },
+    "serverParameters": {
+      "internalQueryFacetBufferSizeBytes": 104857600,
+      "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+      "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+      "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+      "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+      "internalQueryProhibitBlockingMergeOnMongoS": 0,
+      "internalQueryMaxAddToSetBytes": 104857600,
+      "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+      "internalQueryFrameworkControl": "trySbeRestricted",
+      "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+    },
+    "ok": 1
+  }

@@ -1,0 +1,237 @@
+{
+    "explainVersion": "1",
+    "stages": [
+      {
+        "$cursor": {
+          "queryPlanner": {
+            "namespace": "music_catalog_structured.tracks",
+            "parsedQuery": {
+              "release_id": {
+                "$eq": "discogs:release:4829"
+              }
+            },
+            "indexFilterSet": false,
+            "queryHash": "25B3F326",
+            "planCacheShapeHash": "25B3F326",
+            "planCacheKey": "779944E8",
+            "optimizationTimeMillis": 28,
+            "maxIndexedOrSolutionsReached": false,
+            "maxIndexedAndSolutionsReached": false,
+            "maxScansToExplodeReached": false,
+            "prunedSimilarIndexes": false,
+            "winningPlan": {
+              "isCached": false,
+              "stage": "COLLSCAN",
+              "filter": {
+                "release_id": {
+                  "$eq": "discogs:release:4829"
+                }
+              },
+              "direction": "forward"
+            },
+            "rejectedPlans": []
+          },
+          "executionStats": {
+            "executionSuccess": true,
+            "nReturned": 3,
+            "executionTimeMillis": 50003,
+            "totalKeysExamined": 0,
+            "totalDocsExamined": 18012319,
+            "executionStages": {
+              "isCached": false,
+              "stage": "COLLSCAN",
+              "filter": {
+                "release_id": {
+                  "$eq": "discogs:release:4829"
+                }
+              },
+              "nReturned": 3,
+              "executionTimeMillisEstimate": 45903,
+              "works": 18012320,
+              "advanced": 3,
+              "needTime": 18012316,
+              "needYield": 0,
+              "saveState": 2798,
+              "restoreState": 2798,
+              "isEOF": 1,
+              "direction": "forward",
+              "docsExamined": 18012319
+            }
+          }
+        },
+        "nReturned": 3,
+        "executionTimeMillisEstimate": 49939
+      },
+      {
+        "$set": {
+          "__crud_track_id_parts": {
+            "$split": [
+              {
+                "$arrayElemAt": [
+                  {
+                    "$split": [
+                      "$_id",
+                      { "$const": "#track:" }
+                    ]
+                  },
+                  { "$const": 1 }
+                ]
+              },
+              { "$const": ":" }
+            ]
+          }
+        },
+        "nReturned": 3,
+        "executionTimeMillisEstimate": 49939
+      },
+      {
+        "$set": {
+          "__crud_media_order": {
+            "$convert": {
+              "input": {
+                "$arrayElemAt": [
+                  "$__crud_track_id_parts",
+                  { "$const": 0 }
+                ]
+              },
+              "to": { "$const": "int" },
+              "onError": { "$const": 0 },
+              "onNull": { "$const": 0 }
+            }
+          },
+          "__crud_track_order": {
+            "$convert": {
+              "input": {
+                "$arrayElemAt": [
+                  "$__crud_track_id_parts",
+                  { "$const": 1 }
+                ]
+              },
+              "to": { "$const": "int" },
+              "onError": { "$const": 0 },
+              "onNull": { "$const": 0 }
+            }
+          }
+        },
+        "nReturned": 3,
+        "executionTimeMillisEstimate": 49939
+      },
+      {
+        "$sort": {
+          "sortKey": {
+            "__crud_media_order": 1,
+            "__crud_track_order": 1
+          }
+        },
+        "totalDataSizeSortedBytesEstimate": 2216,
+        "usedDisk": false,
+        "spills": 0,
+        "spilledDataStorageSize": 0,
+        "nReturned": 3,
+        "executionTimeMillisEstimate": 49939
+      },
+      {
+        "$project": {
+          "__crud_track_id_parts": false,
+          "__crud_media_order": false,
+          "__crud_track_order": false,
+          "_id": true
+        },
+        "nReturned": 3,
+        "executionTimeMillisEstimate": 49939
+      }
+    ],
+    "queryShapeHash": "8CBA2E1399FBF02357859D59042F885394EBEE747EDB9226D16629A6C2107D8A",
+    "serverInfo": {
+      "host": "LAPTOP-QGQ17FCA",
+      "port": 27019,
+      "version": "8.0.38",
+      "gitVersion": "b2f7afe3a6838999fd375c7a7ea678189f795568"
+    },
+    "serverParameters": {
+      "internalQueryFacetBufferSizeBytes": 104857600,
+      "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+      "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+      "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+      "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+      "internalQueryProhibitBlockingMergeOnMongoS": 0,
+      "internalQueryMaxAddToSetBytes": 104857600,
+      "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+      "internalQueryFrameworkControl": "trySbeRestricted",
+      "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+    },
+    "command": {
+      "aggregate": "tracks",
+      "pipeline": [
+        {
+          "$match": {
+            "release_id": "discogs:release:4829"
+          }
+        },
+        {
+          "$set": {
+            "__crud_track_id_parts": {
+              "$split": [
+                {
+                  "$arrayElemAt": [
+                    {
+                      "$split": ["$_id", "#track:"]
+                    },
+                    1
+                  ]
+                },
+                ":"
+              ]
+            }
+          }
+        },
+        {
+          "$set": {
+            "__crud_media_order": {
+              "$convert": {
+                "input": {
+                  "$arrayElemAt": [
+                    "$__crud_track_id_parts",
+                    0
+                  ]
+                },
+                "to": "int",
+                "onError": 0,
+                "onNull": 0
+              }
+            },
+            "__crud_track_order": {
+              "$convert": {
+                "input": {
+                  "$arrayElemAt": [
+                    "$__crud_track_id_parts",
+                    1
+                  ]
+                },
+                "to": "int",
+                "onError": 0,
+                "onNull": 0
+              }
+            }
+          }
+        },
+        {
+          "$sort": {
+            "__crud_media_order": 1,
+            "__crud_track_order": 1
+          }
+        },
+        {
+          "$unset": [
+            "__crud_track_id_parts",
+            "__crud_media_order",
+            "__crud_track_order"
+          ]
+        }
+      ],
+      "cursor": {},
+      "maxTimeMS": 300000,
+      "$db": "music_catalog_structured"
+    },
+    "ok": 1
+  }

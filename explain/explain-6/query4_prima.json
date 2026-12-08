@@ -1,0 +1,223 @@
+{
+    "explainVersion": "1",
+    "queryPlanner": {
+      "namespace": "music_catalog_structured.release_details",
+      "parsedQuery": {
+        "$and": [
+          {
+            "events": {
+              "$elemMatch": {
+                "$and": [
+                  {
+                    "date_parts.year": {
+                      "$eq": 1998
+                    }
+                  },
+                  {
+                    "date_parts.month": {
+                      "$lte": 12
+                    }
+                  },
+                  {
+                    "date_parts.month": {
+                      "$gte": 10
+                    }
+                  },
+                  {
+                    "country_codes": {
+                      "$in": ["AT", "DE"]
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          { "source": { "$eq": "MusicBrainz" } }
+        ]
+      },
+      "indexFilterSet": false,
+      "queryHash": "850A0E7D",
+      "planCacheShapeHash": "850A0E7D",
+      "planCacheKey": "7A981CA3",
+      "optimizationTimeMillis": 0,
+      "maxIndexedOrSolutionsReached": false,
+      "maxIndexedAndSolutionsReached": false,
+      "maxScansToExplodeReached": false,
+      "prunedSimilarIndexes": false,
+      "winningPlan": {
+        "isCached": false,
+        "stage": "LIMIT",
+        "limitAmount": 10,
+        "inputStage": {
+          "stage": "PROJECTION_DEFAULT",
+          "transformBy": { "events.$": 1 },
+          "inputStage": {
+            "stage": "COLLSCAN",
+            "filter": {
+              "$and": [
+                {
+                  "events": {
+                    "$elemMatch": {
+                      "$and": [
+                        {
+                          "date_parts.year": {
+                            "$eq": 1998
+                          }
+                        },
+                        {
+                          "date_parts.month": {
+                            "$lte": 12
+                          }
+                        },
+                        {
+                          "date_parts.month": {
+                            "$gte": 10
+                          }
+                        },
+                        {
+                          "country_codes": {
+                            "$in": ["AT", "DE"]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "source": { "$eq": "MusicBrainz" }
+                }
+              ]
+            },
+            "direction": "forward"
+          }
+        }
+      },
+      "rejectedPlans": []
+    },
+    "executionStats": {
+      "executionSuccess": true,
+      "nReturned": 10,
+      "executionTimeMillis": 16587,
+      "totalKeysExamined": 0,
+      "totalDocsExamined": 2515480,
+      "executionStages": {
+        "isCached": false,
+        "stage": "LIMIT",
+        "nReturned": 10,
+        "executionTimeMillisEstimate": 15068,
+        "works": 2515481,
+        "advanced": 10,
+        "needTime": 2515470,
+        "needYield": 0,
+        "saveState": 929,
+        "restoreState": 929,
+        "isEOF": 1,
+        "limitAmount": 10,
+        "inputStage": {
+          "stage": "PROJECTION_DEFAULT",
+          "nReturned": 10,
+          "executionTimeMillisEstimate": 14989,
+          "works": 2515480,
+          "advanced": 10,
+          "needTime": 2515470,
+          "needYield": 0,
+          "saveState": 929,
+          "restoreState": 929,
+          "isEOF": 0,
+          "transformBy": { "events.$": 1 },
+          "inputStage": {
+            "stage": "COLLSCAN",
+            "filter": {
+              "$and": [
+                {
+                  "events": {
+                    "$elemMatch": {
+                      "$and": [
+                        {
+                          "date_parts.year": {
+                            "$eq": 1998
+                          }
+                        },
+                        {
+                          "date_parts.month": {
+                            "$lte": 12
+                          }
+                        },
+                        {
+                          "date_parts.month": {
+                            "$gte": 10
+                          }
+                        },
+                        {
+                          "country_codes": {
+                            "$in": ["AT", "DE"]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "source": { "$eq": "MusicBrainz" }
+                }
+              ]
+            },
+            "nReturned": 10,
+            "executionTimeMillisEstimate": 14842,
+            "works": 2515480,
+            "advanced": 10,
+            "needTime": 2515470,
+            "needYield": 0,
+            "saveState": 929,
+            "restoreState": 929,
+            "isEOF": 0,
+            "direction": "forward",
+            "docsExamined": 2515480
+          }
+        }
+      }
+    },
+    "queryShapeHash": "B7257882ED39800E00E044DF7B4FC9D66C3337BC05AD1A737996C15F37FB1972",
+    "command": {
+      "find": "release_details",
+      "filter": {
+        "source": "MusicBrainz",
+        "events": {
+          "$elemMatch": {
+            "country_codes": {
+              "$in": ["AT", "DE"]
+            },
+            "date_parts.year": 1998,
+            "date_parts.month": {
+              "$gte": 10,
+              "$lte": 12
+            }
+          }
+        }
+      },
+      "projection": { "events.$": 1 },
+      "skip": 0,
+      "limit": 10,
+      "maxTimeMS": 60000,
+      "$db": "music_catalog_structured"
+    },
+    "serverInfo": {
+      "host": "LAPTOP-QGQ17FCA",
+      "port": 27019,
+      "version": "8.0.38",
+      "gitVersion": "b2f7afe3a6838999fd375c7a7ea678189f795568"
+    },
+    "serverParameters": {
+      "internalQueryFacetBufferSizeBytes": 104857600,
+      "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+      "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+      "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+      "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+      "internalQueryProhibitBlockingMergeOnMongoS": 0,
+      "internalQueryMaxAddToSetBytes": 104857600,
+      "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+      "internalQueryFrameworkControl": "trySbeRestricted",
+      "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+    },
+    "ok": 1
+  }

@@ -1,0 +1,316 @@
+{
+    "explainVersion": "2",
+    "stages": [
+      {
+        "$cursor": {
+          "queryPlanner": {
+            "namespace": "music_catalog_structured.release_labels",
+            "parsedQuery": {
+              "label_id": {
+                "$eq": "discogs:label:791"
+              }
+            },
+            "indexFilterSet": false,
+            "queryHash": "B2C33248",
+            "planCacheShapeHash": "B2C33248",
+            "planCacheKey": "9ADABF13",
+            "optimizationTimeMillis": 15,
+            "maxIndexedOrSolutionsReached": false,
+            "maxIndexedAndSolutionsReached": false,
+            "maxScansToExplodeReached": false,
+            "prunedSimilarIndexes": false,
+            "winningPlan": {
+              "isCached": false,
+              "queryPlan": {
+                "stage": "GROUP",
+                "planNodeId": 4,
+                "inputStage": {
+                  "stage": "FETCH",
+                  "planNodeId": 2,
+                  "inputStage": {
+                    "stage": "IXSCAN",
+                    "planNodeId": 1,
+                    "keyPattern": {
+                      "label_id": 1,
+                      "release_id": 1
+                    },
+                    "indexName": "label_id_1_release_id_1",
+                    "isMultiKey": false,
+                    "multiKeyPaths": {
+                      "label_id": [],
+                      "release_id": []
+                    },
+                    "isUnique": false,
+                    "isSparse": false,
+                    "isPartial": false,
+                    "indexVersion": 2,
+                    "direction": "forward",
+                    "indexBounds": {
+                      "label_id": [
+                        "[\"discogs:label:791\", \"discogs:label:791\"]"
+                      ],
+                      "release_id": [
+                        "[MinKey, MaxKey]"
+                      ]
+                    }
+                  }
+                }
+              },
+              "slotBasedPlan": {
+                "slots": "$$RESULT=s14 env: { s5 = {\"label_id\" : 1, \"release_id\" : 1} }",
+                "stages": "[4] project [s14 = newObj(\"_id\", s11, \"numeri_catalogo\", s13)] \n[4] project [s13 = getElement(s12, 0)] \n[4] group [s11] [s12 = addToSetCapped(s8, 104857600)] spillSlots[s10] mergingExprs[aggSetUnionCapped(s10, 104857600)] \n[4] project [s11 = (s9 ?: null)] \n[2] nlj inner [] [s1, s2, s3, s4, s5] \n    left \n        [1] ixseek KS(3C646973636F67733A6C6162656C3A373931000A0104) KS(3C646973636F67733A6C6162656C3A37393100F0FE04) s4 s1 s2 s3 [] @\"fb5b8c6d-02cd-4e17-aaa1-007b2d6867f0\" @\"label_id_1_release_id_1\" true \n    right \n        [2] limit 1ll \n        [2] seek s1 s6 s7 s2 s3 s4 s5 none none [s8 = catalog_number, s9 = release_id] @\"fb5b8c6d-02cd-4e17-aaa1-007b2d6867f0\" true false \n"
+              }
+            },
+            "rejectedPlans": []
+          },
+          "executionStats": {
+            "executionSuccess": true,
+            "nReturned": 58,
+            "executionTimeMillis": 86,
+            "totalKeysExamined": 59,
+            "totalDocsExamined": 59,
+            "executionStages": {
+              "stage": "project",
+              "planNodeId": 4,
+              "nReturned": 58,
+              "executionTimeMillisEstimate": 5,
+              "opens": 1,
+              "closes": 1,
+              "saveState": 4,
+              "restoreState": 4,
+              "isEOF": 1,
+              "projections": {
+                "14": "newObj(\"_id\", s11, \"numeri_catalogo\", s13) "
+              },
+              "inputStage": {
+                "stage": "project",
+                "planNodeId": 4,
+                "nReturned": 58,
+                "executionTimeMillisEstimate": 5,
+                "opens": 1,
+                "closes": 1,
+                "saveState": 4,
+                "restoreState": 4,
+                "isEOF": 1,
+                "projections": {
+                  "13": "getElement(s12, 0) "
+                },
+                "inputStage": {
+                  "stage": "group",
+                  "planNodeId": 4,
+                  "nReturned": 58,
+                  "executionTimeMillisEstimate": 5,
+                  "opens": 1,
+                  "closes": 1,
+                  "saveState": 4,
+                  "restoreState": 4,
+                  "isEOF": 1,
+                  "groupBySlots": [11],
+                  "expressions": {
+                    "12": "addToSetCapped(s8, 104857600) ",
+                    "initExprs": { "12": null }
+                  },
+                  "mergingExprs": {
+                    "10": "aggSetUnionCapped(s10, 104857600) "
+                  },
+                  "usedDisk": false,
+                  "spills": 0,
+                  "spilledBytes": 0,
+                  "spilledRecords": 0,
+                  "spilledDataStorageSize": 0,
+                  "inputStage": {
+                    "stage": "project",
+                    "planNodeId": 4,
+                    "nReturned": 59,
+                    "executionTimeMillisEstimate": 5,
+                    "opens": 1,
+                    "closes": 1,
+                    "saveState": 4,
+                    "restoreState": 4,
+                    "isEOF": 1,
+                    "projections": {
+                      "11": "(s9 ?: null) "
+                    },
+                    "inputStage": {
+                      "stage": "nlj",
+                      "planNodeId": 2,
+                      "nReturned": 59,
+                      "executionTimeMillisEstimate": 5,
+                      "opens": 1,
+                      "closes": 1,
+                      "saveState": 4,
+                      "restoreState": 4,
+                      "isEOF": 1,
+                      "totalDocsExamined": 59,
+                      "totalKeysExamined": 59,
+                      "collectionScans": 0,
+                      "collectionSeeks": 59,
+                      "indexScans": 0,
+                      "indexSeeks": 1,
+                      "indexesUsed": [
+                        "label_id_1_release_id_1"
+                      ],
+                      "innerOpens": 59,
+                      "innerCloses": 1,
+                      "outerProjects": [],
+                      "outerCorrelated": [
+                        1, 2, 3, 4, 5
+                      ],
+                      "outerStage": {
+                        "stage": "ixseek",
+                        "planNodeId": 1,
+                        "nReturned": 59,
+                        "executionTimeMillisEstimate": 5,
+                        "opens": 1,
+                        "closes": 1,
+                        "saveState": 4,
+                        "restoreState": 4,
+                        "isEOF": 1,
+                        "indexName": "label_id_1_release_id_1",
+                        "keysExamined": 59,
+                        "seeks": 1,
+                        "numReads": 60,
+                        "indexKeySlot": 4,
+                        "recordIdSlot": 1,
+                        "snapshotIdSlot": 2,
+                        "indexIdentSlot": 3,
+                        "outputSlots": [],
+                        "indexKeysToInclude": "00000000000000000000000000000000",
+                        "seekKeyLow": "KS(3C646973636F67733A6C6162656C3A373931000A0104) ",
+                        "seekKeyHigh": "KS(3C646973636F67733A6C6162656C3A37393100F0FE04) "
+                      },
+                      "innerStage": {
+                        "stage": "limit",
+                        "planNodeId": 2,
+                        "nReturned": 59,
+                        "executionTimeMillisEstimate": 0,
+                        "opens": 59,
+                        "closes": 1,
+                        "saveState": 4,
+                        "restoreState": 4,
+                        "isEOF": 1,
+                        "limit": 1,
+                        "inputStage": {
+                          "stage": "seek",
+                          "planNodeId": 2,
+                          "nReturned": 59,
+                          "executionTimeMillisEstimate": 0,
+                          "opens": 59,
+                          "closes": 1,
+                          "saveState": 4,
+                          "restoreState": 4,
+                          "isEOF": 0,
+                          "numReads": 59,
+                          "recordSlot": 6,
+                          "recordIdSlot": 7,
+                          "seekRecordIdSlot": 1,
+                          "snapshotIdSlot": 2,
+                          "indexIdentSlot": 3,
+                          "indexKeySlot": 4,
+                          "indexKeyPatternSlot": 5,
+                          "scanFieldNames": [
+                            "catalog_number",
+                            "release_id"
+                          ],
+                          "scanFieldSlots": [8, 9]
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "nReturned": 58,
+        "executionTimeMillisEstimate": 17
+      },
+      {
+        "$lookup": {
+          "from": "releases",
+          "as": "edizione",
+          "localField": "_id",
+          "foreignField": "_id",
+          "unwinding": {
+            "preserveNullAndEmptyArrays": false
+          }
+        },
+        "totalDocsExamined": 58,
+        "totalKeysExamined": 58,
+        "collectionScans": 0,
+        "indexesUsed": ["_id_"],
+        "nReturned": 58,
+        "executionTimeMillisEstimate": 78
+      },
+      {
+        "$project": {
+          "numeri_catalogo": true,
+          "release_id": "$_id",
+          "titolo": "$edizione.title",
+          "paese": "$edizione.country_code",
+          "_id": false
+        },
+        "nReturned": 58,
+        "executionTimeMillisEstimate": 78
+      }
+    ],
+    "queryShapeHash": "7D0021EEAFC20D84493DF5A2A5DF5B7C58074FC545AE32750EDA4E489E01DF5C",
+    "serverInfo": {
+      "host": "LAPTOP-QGQ17FCA",
+      "port": 27019,
+      "version": "8.0.38",
+      "gitVersion": "b2f7afe3a6838999fd375c7a7ea678189f795568"
+    },
+    "serverParameters": {
+      "internalQueryFacetBufferSizeBytes": 104857600,
+      "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+      "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+      "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+      "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+      "internalQueryProhibitBlockingMergeOnMongoS": 0,
+      "internalQueryMaxAddToSetBytes": 104857600,
+      "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+      "internalQueryFrameworkControl": "trySbeRestricted",
+      "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+    },
+    "command": {
+      "aggregate": "release_labels",
+      "pipeline": [
+        {
+          "$match": {
+            "label_id": "discogs:label:791"
+          }
+        },
+        {
+          "$group": {
+            "_id": "$release_id",
+            "numeri_catalogo": {
+              "$addToSet": "$catalog_number"
+            }
+          }
+        },
+        {
+          "$lookup": {
+            "from": "releases",
+            "localField": "_id",
+            "foreignField": "_id",
+            "as": "edizione"
+          }
+        },
+        { "$unwind": "$edizione" },
+        {
+          "$project": {
+            "_id": 0,
+            "release_id": "$_id",
+            "titolo": "$edizione.title",
+            "paese": "$edizione.country_code",
+            "numeri_catalogo": 1
+          }
+        }
+      ],
+      "cursor": {},
+      "maxTimeMS": 60000,
+      "$db": "music_catalog_structured"
+    },
+    "ok": 1
+  }

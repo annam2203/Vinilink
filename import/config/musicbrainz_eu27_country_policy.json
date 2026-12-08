@@ -1,0 +1,10 @@
+{
+  "status": "group-selected EU-27 scope; full streaming profile completed",
+  "snapshot": "20261031-001001",
+  "field": "release.country",
+  "rule": "Include only release country codes for the 27 current European Union member states. Exclude Europe-wide, historical, regional, transcontinental, and non-EU values from the EU-27 analytical subset; count them separately.",
+  "included_country_codes": [
+    "AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU", "MT", "NL", "PL", "PT", "RO", "SK", "SI", "ES", "SE"
+  ],
+  "handling": "Strict current EU-27 country-code filter. Historical and special country codes are excluded from this subset but remain documented in the source profile. Missing country values are excluded and counted separately."
+}

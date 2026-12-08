@@ -1,0 +1,202 @@
+{
+    "explainVersion": "1",
+    "queryPlanner": {
+      "namespace": "music_catalog_structured.release_artists",
+      "parsedQuery": {
+        "$and": [
+          {
+            "$or": [
+              {
+                "$and": [
+                  {
+                    "credit_type": {
+                      "$eq": "extra"
+                    }
+                  },
+                  {
+                    "role": {
+                      "$not": { "$eq": null }
+                    }
+                  }
+                ]
+              },
+              { "credit_type": { "$eq": "main" } }
+            ]
+          },
+          {
+            "artist_id": {
+              "$eq": "discogs:artist:81013"
+            }
+          }
+        ]
+      },
+      "indexFilterSet": false,
+      "queryHash": "A2F080B4",
+      "planCacheShapeHash": "A2F080B4",
+      "planCacheKey": "710F5272",
+      "optimizationTimeMillis": 45,
+      "maxIndexedOrSolutionsReached": false,
+      "maxIndexedAndSolutionsReached": false,
+      "maxScansToExplodeReached": false,
+      "prunedSimilarIndexes": false,
+      "winningPlan": {
+        "isCached": false,
+        "stage": "FETCH",
+        "filter": {
+          "$or": [
+            {
+              "$and": [
+                {
+                  "role": {
+                    "$not": { "$eq": null }
+                  }
+                },
+                {
+                  "credit_type": { "$eq": "extra" }
+                }
+              ]
+            },
+            { "credit_type": { "$eq": "main" } }
+          ]
+        },
+        "inputStage": {
+          "stage": "IXSCAN",
+          "keyPattern": {
+            "artist_id": 1,
+            "release_id": 1
+          },
+          "indexName": "artist_id_1_release_id_1",
+          "isMultiKey": false,
+          "multiKeyPaths": {
+            "artist_id": [],
+            "release_id": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "artist_id": [
+              "[\"discogs:artist:81013\", \"discogs:artist:81013\"]"
+            ],
+            "release_id": ["[MinKey, MaxKey]"]
+          }
+        }
+      },
+      "rejectedPlans": []
+    },
+    "executionStats": {
+      "executionSuccess": true,
+      "nReturned": 2362,
+      "executionTimeMillis": 698,
+      "totalKeysExamined": 2362,
+      "totalDocsExamined": 2362,
+      "executionStages": {
+        "isCached": false,
+        "stage": "FETCH",
+        "filter": {
+          "$or": [
+            {
+              "$and": [
+                {
+                  "role": {
+                    "$not": { "$eq": null }
+                  }
+                },
+                {
+                  "credit_type": { "$eq": "extra" }
+                }
+              ]
+            },
+            { "credit_type": { "$eq": "main" } }
+          ]
+        },
+        "nReturned": 2362,
+        "executionTimeMillisEstimate": 591,
+        "works": 2363,
+        "advanced": 2362,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 38,
+        "restoreState": 38,
+        "isEOF": 1,
+        "docsExamined": 2362,
+        "alreadyHasObj": 0,
+        "inputStage": {
+          "stage": "IXSCAN",
+          "nReturned": 2362,
+          "executionTimeMillisEstimate": 26,
+          "works": 2363,
+          "advanced": 2362,
+          "needTime": 0,
+          "needYield": 0,
+          "saveState": 38,
+          "restoreState": 38,
+          "isEOF": 1,
+          "keyPattern": {
+            "artist_id": 1,
+            "release_id": 1
+          },
+          "indexName": "artist_id_1_release_id_1",
+          "isMultiKey": false,
+          "multiKeyPaths": {
+            "artist_id": [],
+            "release_id": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "artist_id": [
+              "[\"discogs:artist:81013\", \"discogs:artist:81013\"]"
+            ],
+            "release_id": ["[MinKey, MaxKey]"]
+          },
+          "keysExamined": 2362,
+          "seeks": 1,
+          "dupsTested": 0,
+          "dupsDropped": 0
+        }
+      }
+    },
+    "queryShapeHash": "0A2DF0C84AFC09332BC34CED7A4B8531E8DE2581AE7C65C9689D62B2D33CF597",
+    "command": {
+      "find": "release_artists",
+      "filter": {
+        "artist_id": "discogs:artist:81013",
+        "$or": [
+          { "credit_type": "main" },
+          {
+            "credit_type": "extra",
+            "role": { "$ne": null }
+          }
+        ]
+      },
+      "skip": 0,
+      "limit": 0,
+      "maxTimeMS": 60000,
+      "$db": "music_catalog_structured"
+    },
+    "serverInfo": {
+      "host": "LAPTOP-QGQ17FCA",
+      "port": 27019,
+      "version": "8.0.38",
+      "gitVersion": "b2f7afe3a6838999fd375c7a7ea678189f795568"
+    },
+    "serverParameters": {
+      "internalQueryFacetBufferSizeBytes": 104857600,
+      "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+      "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+      "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+      "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+      "internalQueryProhibitBlockingMergeOnMongoS": 0,
+      "internalQueryMaxAddToSetBytes": 104857600,
+      "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+      "internalQueryFrameworkControl": "trySbeRestricted",
+      "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+    },
+    "ok": 1
+  }

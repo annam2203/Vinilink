@@ -1,0 +1,88 @@
+{
+    "explainVersion": "1",
+    "queryPlanner": {
+      "namespace": "music_catalog_structured.release_links",
+      "parsedQuery": {
+        "musicbrainz_release_id": {
+          "$eq": "musicbrainz:release:4dab480c-cc93-4d35-9186-ddc34813af2f"
+        }
+      },
+      "indexFilterSet": false,
+      "queryHash": "26BD2265",
+      "planCacheShapeHash": "26BD2265",
+      "planCacheKey": "6018FB00",
+      "optimizationTimeMillis": 0,
+      "maxIndexedOrSolutionsReached": false,
+      "maxIndexedAndSolutionsReached": false,
+      "maxScansToExplodeReached": false,
+      "prunedSimilarIndexes": false,
+      "winningPlan": {
+        "isCached": false,
+        "stage": "COLLSCAN",
+        "filter": {
+          "musicbrainz_release_id": {
+            "$eq": "musicbrainz:release:4dab480c-cc93-4d35-9186-ddc34813af2f"
+          }
+        },
+        "direction": "forward"
+      },
+      "rejectedPlans": []
+    },
+    "executionStats": {
+      "executionSuccess": true,
+      "nReturned": 1,
+      "executionTimeMillis": 452,
+      "totalKeysExamined": 0,
+      "totalDocsExamined": 174900,
+      "executionStages": {
+        "isCached": false,
+        "stage": "COLLSCAN",
+        "filter": {
+          "musicbrainz_release_id": {
+            "$eq": "musicbrainz:release:4dab480c-cc93-4d35-9186-ddc34813af2f"
+          }
+        },
+        "nReturned": 1,
+        "executionTimeMillisEstimate": 423,
+        "works": 174901,
+        "advanced": 1,
+        "needTime": 174899,
+        "needYield": 0,
+        "saveState": 29,
+        "restoreState": 29,
+        "isEOF": 1,
+        "direction": "forward",
+        "docsExamined": 174900
+      }
+    },
+    "queryShapeHash": "E4676FF6C863106FFEC6A53B2F113C53CBBF88C1FA951B7DF507CA637CCDBA25",
+    "command": {
+      "find": "release_links",
+      "filter": {
+        "musicbrainz_release_id": "musicbrainz:release:4dab480c-cc93-4d35-9186-ddc34813af2f"
+      },
+      "skip": 0,
+      "limit": 0,
+      "maxTimeMS": 60000,
+      "$db": "music_catalog_structured"
+    },
+    "serverInfo": {
+      "host": "LAPTOP-QGQ17FCA",
+      "port": 27019,
+      "version": "8.0.38",
+      "gitVersion": "b2f7afe3a6838999fd375c7a7ea678189f795568"
+    },
+    "serverParameters": {
+      "internalQueryFacetBufferSizeBytes": 104857600,
+      "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+      "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+      "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+      "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+      "internalQueryProhibitBlockingMergeOnMongoS": 0,
+      "internalQueryMaxAddToSetBytes": 104857600,
+      "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+      "internalQueryFrameworkControl": "trySbeRestricted",
+      "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+    },
+    "ok": 1
+  }

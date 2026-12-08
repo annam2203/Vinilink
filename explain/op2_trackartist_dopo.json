@@ -1,0 +1,139 @@
+{
+    "explainVersion": "1",
+    "queryPlanner": {
+      "namespace": "music_catalog_structured.track_artists",
+      "parsedQuery": {
+        "track_id": {
+          "$eq": "discogs:release:7212#track:0:0"
+        }
+      },
+      "indexFilterSet": false,
+      "queryHash": "301EDC62",
+      "planCacheShapeHash": "301EDC62",
+      "planCacheKey": "59956D01",
+      "optimizationTimeMillis": 12,
+      "maxIndexedOrSolutionsReached": false,
+      "maxIndexedAndSolutionsReached": false,
+      "maxScansToExplodeReached": false,
+      "prunedSimilarIndexes": false,
+      "winningPlan": {
+        "isCached": false,
+        "stage": "PROJECTION_COVERED",
+        "transformBy": { "_id": 0, "artist_id": 1 },
+        "inputStage": {
+          "stage": "IXSCAN",
+          "keyPattern": {
+            "track_id": 1,
+            "artist_id": 1
+          },
+          "indexName": "track_id_1_artist_id_1",
+          "isMultiKey": false,
+          "multiKeyPaths": {
+            "track_id": [],
+            "artist_id": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "track_id": [
+              "[\"discogs:release:7212#track:0:0\", \"discogs:release:7212#track:0:0\"]"
+            ],
+            "artist_id": ["[MinKey, MaxKey]"]
+          }
+        }
+      },
+      "rejectedPlans": []
+    },
+    "executionStats": {
+      "executionSuccess": true,
+      "nReturned": 2,
+      "executionTimeMillis": 22,
+      "totalKeysExamined": 2,
+      "totalDocsExamined": 0,
+      "executionStages": {
+        "isCached": false,
+        "stage": "PROJECTION_COVERED",
+        "nReturned": 2,
+        "executionTimeMillisEstimate": 15,
+        "works": 3,
+        "advanced": 2,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 1,
+        "restoreState": 1,
+        "isEOF": 1,
+        "transformBy": { "_id": 0, "artist_id": 1 },
+        "inputStage": {
+          "stage": "IXSCAN",
+          "nReturned": 2,
+          "executionTimeMillisEstimate": 15,
+          "works": 3,
+          "advanced": 2,
+          "needTime": 0,
+          "needYield": 0,
+          "saveState": 1,
+          "restoreState": 1,
+          "isEOF": 1,
+          "keyPattern": {
+            "track_id": 1,
+            "artist_id": 1
+          },
+          "indexName": "track_id_1_artist_id_1",
+          "isMultiKey": false,
+          "multiKeyPaths": {
+            "track_id": [],
+            "artist_id": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "track_id": [
+              "[\"discogs:release:7212#track:0:0\", \"discogs:release:7212#track:0:0\"]"
+            ],
+            "artist_id": ["[MinKey, MaxKey]"]
+          },
+          "keysExamined": 2,
+          "seeks": 1,
+          "dupsTested": 0,
+          "dupsDropped": 0
+        }
+      }
+    },
+    "queryShapeHash": "B9A81F94BA5CB107CFC677B99213583824956C22957D9FB19FBBBBFBAC25B7CD",
+    "command": {
+      "find": "track_artists",
+      "filter": {
+        "track_id": "discogs:release:7212#track:0:0"
+      },
+      "projection": { "_id": 0, "artist_id": 1 },
+      "skip": 0,
+      "limit": 0,
+      "maxTimeMS": 60000,
+      "$db": "music_catalog_structured"
+    },
+    "serverInfo": {
+      "host": "LAPTOP-QGQ17FCA",
+      "port": 27019,
+      "version": "8.0.38",
+      "gitVersion": "b2f7afe3a6838999fd375c7a7ea678189f795568"
+    },
+    "serverParameters": {
+      "internalQueryFacetBufferSizeBytes": 104857600,
+      "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+      "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+      "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+      "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+      "internalQueryProhibitBlockingMergeOnMongoS": 0,
+      "internalQueryMaxAddToSetBytes": 104857600,
+      "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+      "internalQueryFrameworkControl": "trySbeRestricted",
+      "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+    },
+    "ok": 1
+  }

@@ -1,0 +1,1062 @@
+{
+  "ok": {
+    "$numberInt": "1"
+  },
+  "capped": false,
+  "wiredTiger": {
+    "metadata": {
+      "formatVersion": {
+        "$numberInt": "1"
+      }
+    },
+    "creationString": "access_pattern_hint=none,allocation_size=4KB,app_metadata=(formatVersion=1),assert=(commit_timestamp=none,durable_timestamp=none,read_timestamp=none,write_timestamp=off),block_allocation=best,block_compressor=snappy,cache_resident=false,checksum=on,colgroups=,collator=,columns=,dictionary=0,encryption=(keyid=,name=),exclusive=false,extractor=,format=btree,huffman_key=,huffman_value=,ignore_in_memory_cache_size=false,immutable=false,import=(compare_timestamp=oldest_timestamp,enabled=false,file_metadata=,metadata_file=,panic_corrupt=true,repair=false),internal_item_max=0,internal_key_max=0,internal_key_truncate=true,internal_page_max=4KB,key_format=q,key_gap=10,leaf_item_max=0,leaf_key_max=0,leaf_page_max=32KB,leaf_value_max=64MB,log=(enabled=true),lsm=(auto_throttle=true,bloom=true,bloom_bit_count=16,bloom_config=,bloom_hash_count=8,bloom_oldest=false,chunk_count_limit=0,chunk_max=5GB,chunk_size=10MB,merge_custom=(prefix=,start_generation=0,suffix=),merge_max=15,merge_min=0),memory_page_image_max=0,memory_page_max=10m,os_cache_dirty_max=0,os_cache_max=0,prefix_compression=false,prefix_compression_min=4,source=,split_deepen_min_child=0,split_deepen_per_child=0,split_pct=90,tiered_storage=(auth_token=,bucket=,bucket_prefix=,cache_directory=,local_retention=300,name=,object_target_size=0),type=file,value_format=u,verbose=[],write_timestamp_usage=none",
+    "type": "file",
+    "uri": "statistics:table:collection-25-15708597581285719626",
+    "LSM": {
+      "bloom filter false positives": {
+        "$numberInt": "0"
+      },
+      "bloom filter hits": {
+        "$numberInt": "0"
+      },
+      "bloom filter misses": {
+        "$numberInt": "0"
+      },
+      "bloom filter pages evicted from cache": {
+        "$numberInt": "0"
+      },
+      "bloom filter pages read into cache": {
+        "$numberInt": "0"
+      },
+      "bloom filters in the LSM tree": {
+        "$numberInt": "0"
+      },
+      "chunks in the LSM tree": {
+        "$numberInt": "0"
+      },
+      "highest merge generation in the LSM tree": {
+        "$numberInt": "0"
+      },
+      "queries that could have benefited from a Bloom filter that did not exist": {
+        "$numberInt": "0"
+      },
+      "sleep for LSM checkpoint throttle": {
+        "$numberInt": "0"
+      },
+      "sleep for LSM merge throttle": {
+        "$numberInt": "0"
+      },
+      "total size of bloom filters": {
+        "$numberInt": "0"
+      }
+    },
+    "autocommit": {
+      "retries for readonly operations": {
+        "$numberInt": "0"
+      },
+      "retries for update operations": {
+        "$numberInt": "0"
+      }
+    },
+    "backup": {
+      "total modified incremental blocks with compressed data": {
+        "$numberInt": "0"
+      },
+      "total modified incremental blocks without compressed data": {
+        "$numberInt": "0"
+      }
+    },
+    "block-manager": {
+      "allocations requiring file extension": {
+        "$numberInt": "0"
+      },
+      "blocks allocated": {
+        "$numberInt": "0"
+      },
+      "blocks freed": {
+        "$numberInt": "0"
+      },
+      "checkpoint size": {
+        "$numberInt": "164020224"
+      },
+      "file allocation unit size": {
+        "$numberInt": "4096"
+      },
+      "file bytes available for reuse": {
+        "$numberInt": "1208320"
+      },
+      "file magic number": {
+        "$numberInt": "120897"
+      },
+      "file major version number": {
+        "$numberInt": "1"
+      },
+      "file size in bytes": {
+        "$numberInt": "165244928"
+      },
+      "minor version number": {
+        "$numberInt": "0"
+      }
+    },
+    "btree": {
+      "btree checkpoint generation": {
+        "$numberInt": "0"
+      },
+      "btree clean tree checkpoint expiration time": {
+        "$numberInt": "0"
+      },
+      "btree compact pages reviewed": {
+        "$numberInt": "0"
+      },
+      "btree compact pages rewritten": {
+        "$numberInt": "0"
+      },
+      "btree compact pages skipped": {
+        "$numberInt": "0"
+      },
+      "btree expected number of compact bytes rewritten": {
+        "$numberInt": "0"
+      },
+      "btree expected number of compact pages rewritten": {
+        "$numberInt": "0"
+      },
+      "btree number of pages reconciled during checkpoint": {
+        "$numberInt": "0"
+      },
+      "btree skipped by compaction as process would not reduce size": {
+        "$numberInt": "0"
+      },
+      "column-store fixed-size leaf pages": {
+        "$numberInt": "0"
+      },
+      "column-store fixed-size time windows": {
+        "$numberInt": "0"
+      },
+      "column-store internal pages": {
+        "$numberInt": "0"
+      },
+      "column-store variable-size RLE encoded values": {
+        "$numberInt": "0"
+      },
+      "column-store variable-size deleted values": {
+        "$numberInt": "0"
+      },
+      "column-store variable-size leaf pages": {
+        "$numberInt": "0"
+      },
+      "fixed-record size": {
+        "$numberInt": "0"
+      },
+      "maximum internal page size": {
+        "$numberInt": "4096"
+      },
+      "maximum leaf page key size": {
+        "$numberInt": "2867"
+      },
+      "maximum leaf page size": {
+        "$numberInt": "32768"
+      },
+      "maximum leaf page value size": {
+        "$numberInt": "67108864"
+      },
+      "maximum tree depth": {
+        "$numberInt": "0"
+      },
+      "number of key/value pairs": {
+        "$numberInt": "0"
+      },
+      "overflow pages": {
+        "$numberInt": "0"
+      },
+      "row-store empty values": {
+        "$numberInt": "0"
+      },
+      "row-store internal pages": {
+        "$numberInt": "0"
+      },
+      "row-store leaf pages": {
+        "$numberInt": "0"
+      }
+    },
+    "cache": {
+      "application threads eviction requested with cache fill ratio < 25%": {
+        "$numberInt": "0"
+      },
+      "application threads eviction requested with cache fill ratio >= 25% and < 50%": {
+        "$numberInt": "0"
+      },
+      "application threads eviction requested with cache fill ratio >= 50% and < 75%": {
+        "$numberInt": "0"
+      },
+      "application threads eviction requested with cache fill ratio >= 75%": {
+        "$numberInt": "0"
+      },
+      "bytes currently in the cache": {
+        "$numberInt": "2517"
+      },
+      "bytes dirty in the cache cumulative": {
+        "$numberInt": "0"
+      },
+      "bytes read into cache": {
+        "$numberInt": "110516"
+      },
+      "bytes written from cache": {
+        "$numberInt": "0"
+      },
+      "checkpoint blocked page eviction": {
+        "$numberInt": "0"
+      },
+      "checkpoint of history store file blocked non-history store page eviction": {
+        "$numberInt": "0"
+      },
+      "data source pages selected for eviction unable to be evicted": {
+        "$numberInt": "0"
+      },
+      "eviction gave up due to detecting a disk value without a timestamp behind the last update on the chain": {
+        "$numberInt": "0"
+      },
+      "eviction gave up due to detecting a tombstone without a timestamp ahead of the selected on disk update": {
+        "$numberInt": "0"
+      },
+      "eviction gave up due to detecting a tombstone without a timestamp ahead of the selected on disk update after validating the update chain": {
+        "$numberInt": "0"
+      },
+      "eviction gave up due to detecting update chain entries without timestamps after the selected on disk update": {
+        "$numberInt": "0"
+      },
+      "eviction gave up due to needing to remove a record from the history store but checkpoint is running": {
+        "$numberInt": "0"
+      },
+      "eviction gave up due to no progress being made": {
+        "$numberInt": "0"
+      },
+      "eviction walk pages queued that had updates": {
+        "$numberInt": "0"
+      },
+      "eviction walk pages queued that were clean": {
+        "$numberInt": "0"
+      },
+      "eviction walk pages queued that were dirty": {
+        "$numberInt": "0"
+      },
+      "eviction walk pages seen that had updates": {
+        "$numberInt": "0"
+      },
+      "eviction walk pages seen that were clean": {
+        "$numberInt": "0"
+      },
+      "eviction walk pages seen that were dirty": {
+        "$numberInt": "0"
+      },
+      "eviction walk passes of a file": {
+        "$numberInt": "0"
+      },
+      "eviction walk target pages histogram - 0-9": {
+        "$numberInt": "0"
+      },
+      "eviction walk target pages histogram - 10-31": {
+        "$numberInt": "0"
+      },
+      "eviction walk target pages histogram - 128 and higher": {
+        "$numberInt": "0"
+      },
+      "eviction walk target pages histogram - 32-63": {
+        "$numberInt": "0"
+      },
+      "eviction walk target pages histogram - 64-128": {
+        "$numberInt": "0"
+      },
+      "eviction walk target pages reduced due to history store cache pressure": {
+        "$numberInt": "0"
+      },
+      "eviction walks abandoned": {
+        "$numberInt": "0"
+      },
+      "eviction walks gave up because they restarted their walk twice": {
+        "$numberInt": "0"
+      },
+      "eviction walks gave up because they saw too many pages and found no candidates": {
+        "$numberInt": "0"
+      },
+      "eviction walks gave up because they saw too many pages and found too few candidates": {
+        "$numberInt": "0"
+      },
+      "eviction walks random search fails to locate a page, results in a null position": {
+        "$numberInt": "0"
+      },
+      "eviction walks reached end of tree": {
+        "$numberInt": "0"
+      },
+      "eviction walks restarted": {
+        "$numberInt": "0"
+      },
+      "eviction walks started from root of tree": {
+        "$numberInt": "0"
+      },
+      "eviction walks started from saved location in tree": {
+        "$numberInt": "0"
+      },
+      "hazard pointer blocked page eviction": {
+        "$numberInt": "0"
+      },
+      "history store table insert calls": {
+        "$numberInt": "0"
+      },
+      "history store table insert calls that returned restart": {
+        "$numberInt": "0"
+      },
+      "history store table reads": {
+        "$numberInt": "0"
+      },
+      "history store table reads missed": {
+        "$numberInt": "0"
+      },
+      "history store table reads requiring squashed modifies": {
+        "$numberInt": "0"
+      },
+      "history store table resolved updates without timestamps that lose their durable timestamp": {
+        "$numberInt": "0"
+      },
+      "history store table truncation by rollback to stable to remove an unstable update": {
+        "$numberInt": "0"
+      },
+      "history store table truncation by rollback to stable to remove an update": {
+        "$numberInt": "0"
+      },
+      "history store table truncation to remove all the keys of a btree": {
+        "$numberInt": "0"
+      },
+      "history store table truncation to remove an update": {
+        "$numberInt": "0"
+      },
+      "history store table truncation to remove range of updates due to an update without a timestamp on data page": {
+        "$numberInt": "0"
+      },
+      "history store table truncation to remove range of updates due to key being removed from the data page during reconciliation": {
+        "$numberInt": "0"
+      },
+      "history store table truncations that would have happened in non-dryrun mode": {
+        "$numberInt": "0"
+      },
+      "history store table truncations to remove an unstable update that would have happened in non-dryrun mode": {
+        "$numberInt": "0"
+      },
+      "history store table truncations to remove an update that would have happened in non-dryrun mode": {
+        "$numberInt": "0"
+      },
+      "history store table updates without timestamps fixed up by reinserting with the fixed timestamp": {
+        "$numberInt": "0"
+      },
+      "history store table writes requiring squashed modifies": {
+        "$numberInt": "0"
+      },
+      "in-memory page passed criteria to be split": {
+        "$numberInt": "0"
+      },
+      "in-memory page splits": {
+        "$numberInt": "0"
+      },
+      "internal page split blocked its eviction": {
+        "$numberInt": "0"
+      },
+      "internal pages evicted": {
+        "$numberInt": "0"
+      },
+      "internal pages split during eviction": {
+        "$numberInt": "0"
+      },
+      "leaf pages split during eviction": {
+        "$numberInt": "0"
+      },
+      "locate a random in-mem ref by examining all entries on the root page": {
+        "$numberInt": "0"
+      },
+      "modified pages evicted": {
+        "$numberInt": "0"
+      },
+      "multi-block reconciliation blocked whilst checkpoint is running": {
+        "$numberInt": "0"
+      },
+      "number of times dirty trigger was reached": {
+        "$numberInt": "0"
+      },
+      "number of times eviction trigger was reached": {
+        "$numberInt": "0"
+      },
+      "number of times updates trigger was reached": {
+        "$numberInt": "0"
+      },
+      "obsolete updates removed": {
+        "$numberInt": "0"
+      },
+      "overflow keys on a multiblock row-store page blocked its eviction": {
+        "$numberInt": "0"
+      },
+      "overflow pages read into cache": {
+        "$numberInt": "0"
+      },
+      "page split during eviction deepened the tree": {
+        "$numberInt": "0"
+      },
+      "page written requiring history store records": {
+        "$numberInt": "0"
+      },
+      "pages dirtied due to obsolete time window by eviction": {
+        "$numberInt": "0"
+      },
+      "pages read into cache": {
+        "$numberInt": "31"
+      },
+      "pages read into cache after truncate": {
+        "$numberInt": "0"
+      },
+      "pages read into cache after truncate in prepare state": {
+        "$numberInt": "0"
+      },
+      "pages read into cache by checkpoint": {
+        "$numberInt": "0"
+      },
+      "pages requested from the cache": {
+        "$numberInt": "0"
+      },
+      "pages requested from the cache due to pre-fetch": {
+        "$numberInt": "0"
+      },
+      "pages requested from the history store": {
+        "$numberInt": "0"
+      },
+      "pages seen by eviction walk": {
+        "$numberInt": "0"
+      },
+      "pages written from cache": {
+        "$numberInt": "0"
+      },
+      "pages written requiring in-memory restoration": {
+        "$numberInt": "0"
+      },
+      "recent modification of a page blocked its eviction": {
+        "$numberInt": "0"
+      },
+      "reverse splits performed": {
+        "$numberInt": "0"
+      },
+      "reverse splits skipped because of VLCS namespace gap restrictions": {
+        "$numberInt": "0"
+      },
+      "the number of saved update lists processed in __wt_hs_insert_updates": {
+        "$numberInt": "0"
+      },
+      "the number of times full update inserted to history store": {
+        "$numberInt": "0"
+      },
+      "the number of times reverse modify inserted to history store": {
+        "$numberInt": "0"
+      },
+      "the number of updates processed in __wt_hs_insert_updates": {
+        "$numberInt": "0"
+      },
+      "tracked dirty bytes in the cache": {
+        "$numberInt": "0"
+      },
+      "tracked dirty internal page bytes in the cache": {
+        "$numberInt": "0"
+      },
+      "tracked dirty leaf page bytes in the cache": {
+        "$numberInt": "0"
+      },
+      "uncommitted truncate blocked page eviction": {
+        "$numberInt": "0"
+      },
+      "unmodified pages evicted": {
+        "$numberInt": "0"
+      }
+    },
+    "cache_walk": {
+      "Average difference between current eviction generation when the page was last considered": {
+        "$numberInt": "0"
+      },
+      "Average on-disk page image size seen": {
+        "$numberInt": "0"
+      },
+      "Average time in cache for pages that have been visited by the eviction server": {
+        "$numberInt": "0"
+      },
+      "Average time in cache for pages that have not been visited by the eviction server": {
+        "$numberInt": "0"
+      },
+      "Clean pages currently in cache": {
+        "$numberInt": "0"
+      },
+      "Current eviction generation": {
+        "$numberInt": "0"
+      },
+      "Dirty pages currently in cache": {
+        "$numberInt": "0"
+      },
+      "Entries in the root page": {
+        "$numberInt": "0"
+      },
+      "Internal pages currently in cache": {
+        "$numberInt": "0"
+      },
+      "Leaf pages currently in cache": {
+        "$numberInt": "0"
+      },
+      "Maximum difference between current eviction generation when the page was last considered": {
+        "$numberInt": "0"
+      },
+      "Maximum page size seen": {
+        "$numberInt": "0"
+      },
+      "Minimum on-disk page image size seen": {
+        "$numberInt": "0"
+      },
+      "Number of pages never visited by eviction server": {
+        "$numberInt": "0"
+      },
+      "On-disk page image sizes smaller than a single allocation unit": {
+        "$numberInt": "0"
+      },
+      "Pages created in memory and never written": {
+        "$numberInt": "0"
+      },
+      "Pages currently queued for eviction": {
+        "$numberInt": "0"
+      },
+      "Pages that could not be queued for eviction": {
+        "$numberInt": "0"
+      },
+      "Refs skipped during cache traversal": {
+        "$numberInt": "0"
+      },
+      "Size of the root page": {
+        "$numberInt": "0"
+      },
+      "Total number of pages currently in cache": {
+        "$numberInt": "0"
+      }
+    },
+    "checkpoint": {
+      "checkpoint has acquired a snapshot for its transaction": {
+        "$numberInt": "0"
+      },
+      "transaction checkpoints due to obsolete pages": {
+        "$numberInt": "0"
+      }
+    },
+    "checkpoint-cleanup": {
+      "pages added for eviction": {
+        "$numberInt": "0"
+      },
+      "pages dirtied due to obsolete time window": {
+        "$numberInt": "0"
+      },
+      "pages read into cache (reclaim_space)": {
+        "$numberInt": "0"
+      },
+      "pages read into cache due to obsolete time window": {
+        "$numberInt": "0"
+      },
+      "pages removed": {
+        "$numberInt": "0"
+      },
+      "pages skipped during tree walk": {
+        "$numberInt": "0"
+      },
+      "pages visited": {
+        "$numberInt": "0"
+      }
+    },
+    "compression": {
+      "compressed page maximum internal page size prior to compression": {
+        "$numberInt": "4096"
+      },
+      "compressed page maximum leaf page size prior to compression ": {
+        "$numberInt": "131072"
+      },
+      "page written to disk failed to compress": {
+        "$numberInt": "0"
+      },
+      "page written to disk was too small to compress": {
+        "$numberInt": "0"
+      },
+      "pages read from disk": {
+        "$numberInt": "0"
+      },
+      "pages read from disk with compression ratio greater than 64": {
+        "$numberInt": "0"
+      },
+      "pages read from disk with compression ratio smaller than  2": {
+        "$numberInt": "0"
+      },
+      "pages read from disk with compression ratio smaller than  4": {
+        "$numberInt": "0"
+      },
+      "pages read from disk with compression ratio smaller than  8": {
+        "$numberInt": "0"
+      },
+      "pages read from disk with compression ratio smaller than 16": {
+        "$numberInt": "0"
+      },
+      "pages read from disk with compression ratio smaller than 32": {
+        "$numberInt": "0"
+      },
+      "pages read from disk with compression ratio smaller than 64": {
+        "$numberInt": "0"
+      },
+      "pages written to disk": {
+        "$numberInt": "0"
+      },
+      "pages written to disk with compression ratio greater than 64": {
+        "$numberInt": "0"
+      },
+      "pages written to disk with compression ratio smaller than  2": {
+        "$numberInt": "0"
+      },
+      "pages written to disk with compression ratio smaller than  4": {
+        "$numberInt": "0"
+      },
+      "pages written to disk with compression ratio smaller than  8": {
+        "$numberInt": "0"
+      },
+      "pages written to disk with compression ratio smaller than 16": {
+        "$numberInt": "0"
+      },
+      "pages written to disk with compression ratio smaller than 32": {
+        "$numberInt": "0"
+      },
+      "pages written to disk with compression ratio smaller than 64": {
+        "$numberInt": "0"
+      }
+    },
+    "cursor": {
+      "Total number of deleted pages skipped during tree walk": {
+        "$numberInt": "0"
+      },
+      "Total number of entries skipped by cursor next calls": {
+        "$numberInt": "0"
+      },
+      "Total number of entries skipped by cursor prev calls": {
+        "$numberInt": "0"
+      },
+      "Total number of entries skipped to position the history store cursor": {
+        "$numberInt": "0"
+      },
+      "Total number of in-memory deleted pages skipped during tree walk": {
+        "$numberInt": "0"
+      },
+      "Total number of on-disk deleted pages skipped during tree walk": {
+        "$numberInt": "0"
+      },
+      "Total number of times a search near has exited due to prefix config": {
+        "$numberInt": "0"
+      },
+      "Total number of times cursor fails to temporarily release pinned page to encourage eviction of hot or large page": {
+        "$numberInt": "0"
+      },
+      "Total number of times cursor temporarily releases pinned page to encourage eviction of hot or large page": {
+        "$numberInt": "0"
+      },
+      "bulk loaded cursor insert calls": {
+        "$numberInt": "0"
+      },
+      "cache cursors reuse count": {
+        "$numberInt": "0"
+      },
+      "close calls that result in cache": {
+        "$numberInt": "0"
+      },
+      "create calls": {
+        "$numberInt": "0"
+      },
+      "cursor bound calls that return an error": {
+        "$numberInt": "0"
+      },
+      "cursor bounds cleared from reset": {
+        "$numberInt": "0"
+      },
+      "cursor bounds comparisons performed": {
+        "$numberInt": "0"
+      },
+      "cursor bounds next called on an unpositioned cursor": {
+        "$numberInt": "0"
+      },
+      "cursor bounds next early exit": {
+        "$numberInt": "0"
+      },
+      "cursor bounds prev called on an unpositioned cursor": {
+        "$numberInt": "0"
+      },
+      "cursor bounds prev early exit": {
+        "$numberInt": "0"
+      },
+      "cursor bounds search early exit": {
+        "$numberInt": "0"
+      },
+      "cursor bounds search near call repositioned cursor": {
+        "$numberInt": "0"
+      },
+      "cursor cache calls that return an error": {
+        "$numberInt": "0"
+      },
+      "cursor close calls that return an error": {
+        "$numberInt": "0"
+      },
+      "cursor compare calls that return an error": {
+        "$numberInt": "0"
+      },
+      "cursor equals calls that return an error": {
+        "$numberInt": "0"
+      },
+      "cursor get key calls that return an error": {
+        "$numberInt": "0"
+      },
+      "cursor get value calls that return an error": {
+        "$numberInt": "0"
+      },
+      "cursor insert calls that return an error": {
+        "$numberInt": "0"
+      },
+      "cursor insert check calls that return an error": {
+        "$numberInt": "0"
+      },
+      "cursor largest key calls that return an error": {
+        "$numberInt": "0"
+      },
+      "cursor modify calls that return an error": {
+        "$numberInt": "0"
+      },
+      "cursor next calls that return an error": {
+        "$numberInt": "0"
+      },
+      "cursor next calls that skip due to a globally visible history store tombstone": {
+        "$numberInt": "0"
+      },
+      "cursor next calls that skip greater than 1 and fewer than 100 entries": {
+        "$numberInt": "0"
+      },
+      "cursor next calls that skip greater than or equal to 100 entries": {
+        "$numberInt": "0"
+      },
+      "cursor next random calls that return an error": {
+        "$numberInt": "0"
+      },
+      "cursor prev calls that return an error": {
+        "$numberInt": "0"
+      },
+      "cursor prev calls that skip due to a globally visible history store tombstone": {
+        "$numberInt": "0"
+      },
+      "cursor prev calls that skip greater than or equal to 100 entries": {
+        "$numberInt": "0"
+      },
+      "cursor prev calls that skip less than 100 entries": {
+        "$numberInt": "0"
+      },
+      "cursor reconfigure calls that return an error": {
+        "$numberInt": "0"
+      },
+      "cursor remove calls that return an error": {
+        "$numberInt": "0"
+      },
+      "cursor reopen calls that return an error": {
+        "$numberInt": "0"
+      },
+      "cursor reserve calls that return an error": {
+        "$numberInt": "0"
+      },
+      "cursor reset calls that return an error": {
+        "$numberInt": "0"
+      },
+      "cursor search calls that return an error": {
+        "$numberInt": "0"
+      },
+      "cursor search near calls that return an error": {
+        "$numberInt": "0"
+      },
+      "cursor update calls that return an error": {
+        "$numberInt": "0"
+      },
+      "insert calls": {
+        "$numberInt": "0"
+      },
+      "insert key and value bytes": {
+        "$numberInt": "0"
+      },
+      "modify": {
+        "$numberInt": "0"
+      },
+      "modify key and value bytes affected": {
+        "$numberInt": "0"
+      },
+      "modify value bytes modified": {
+        "$numberInt": "0"
+      },
+      "next calls": {
+        "$numberInt": "0"
+      },
+      "open cursor count": {
+        "$numberInt": "0"
+      },
+      "operation restarted": {
+        "$numberInt": "0"
+      },
+      "prev calls": {
+        "$numberInt": "0"
+      },
+      "remove calls": {
+        "$numberInt": "0"
+      },
+      "remove key bytes removed": {
+        "$numberInt": "0"
+      },
+      "reserve calls": {
+        "$numberInt": "0"
+      },
+      "reset calls": {
+        "$numberInt": "0"
+      },
+      "search calls": {
+        "$numberInt": "0"
+      },
+      "search history store calls": {
+        "$numberInt": "0"
+      },
+      "search near calls": {
+        "$numberInt": "0"
+      },
+      "truncate calls": {
+        "$numberInt": "0"
+      },
+      "update calls": {
+        "$numberInt": "0"
+      },
+      "update key and value bytes": {
+        "$numberInt": "0"
+      },
+      "update value size change": {
+        "$numberInt": "0"
+      }
+    },
+    "reconciliation": {
+      "VLCS pages explicitly reconciled as empty": {
+        "$numberInt": "0"
+      },
+      "approximate byte size of timestamps in pages written": {
+        "$numberInt": "0"
+      },
+      "approximate byte size of transaction IDs in pages written": {
+        "$numberInt": "0"
+      },
+      "cursor next/prev calls during HS wrapup search_near": {
+        "$numberInt": "0"
+      },
+      "dictionary matches": {
+        "$numberInt": "0"
+      },
+      "fast-path pages deleted": {
+        "$numberInt": "0"
+      },
+      "internal page key bytes discarded using suffix compression": {
+        "$numberInt": "0"
+      },
+      "internal page multi-block writes": {
+        "$numberInt": "0"
+      },
+      "leaf page key bytes discarded using prefix compression": {
+        "$numberInt": "0"
+      },
+      "leaf page multi-block writes": {
+        "$numberInt": "0"
+      },
+      "leaf-page overflow keys": {
+        "$numberInt": "0"
+      },
+      "maximum blocks required for a page": {
+        "$numberInt": "0"
+      },
+      "overflow values written": {
+        "$numberInt": "0"
+      },
+      "page reconciliation calls": {
+        "$numberInt": "0"
+      },
+      "page reconciliation calls for eviction": {
+        "$numberInt": "0"
+      },
+      "pages deleted": {
+        "$numberInt": "0"
+      },
+      "pages written including an aggregated newest start durable timestamp ": {
+        "$numberInt": "0"
+      },
+      "pages written including an aggregated newest stop durable timestamp ": {
+        "$numberInt": "0"
+      },
+      "pages written including an aggregated newest stop timestamp ": {
+        "$numberInt": "0"
+      },
+      "pages written including an aggregated newest stop transaction ID": {
+        "$numberInt": "0"
+      },
+      "pages written including an aggregated newest transaction ID ": {
+        "$numberInt": "0"
+      },
+      "pages written including an aggregated oldest start timestamp ": {
+        "$numberInt": "0"
+      },
+      "pages written including an aggregated prepare": {
+        "$numberInt": "0"
+      },
+      "pages written including at least one prepare": {
+        "$numberInt": "0"
+      },
+      "pages written including at least one start durable timestamp": {
+        "$numberInt": "0"
+      },
+      "pages written including at least one start timestamp": {
+        "$numberInt": "0"
+      },
+      "pages written including at least one start transaction ID": {
+        "$numberInt": "0"
+      },
+      "pages written including at least one stop durable timestamp": {
+        "$numberInt": "0"
+      },
+      "pages written including at least one stop timestamp": {
+        "$numberInt": "0"
+      },
+      "pages written including at least one stop transaction ID": {
+        "$numberInt": "0"
+      },
+      "records written including a prepare": {
+        "$numberInt": "0"
+      },
+      "records written including a start durable timestamp": {
+        "$numberInt": "0"
+      },
+      "records written including a start timestamp": {
+        "$numberInt": "0"
+      },
+      "records written including a start transaction ID": {
+        "$numberInt": "0"
+      },
+      "records written including a stop durable timestamp": {
+        "$numberInt": "0"
+      },
+      "records written including a stop timestamp": {
+        "$numberInt": "0"
+      },
+      "records written including a stop transaction ID": {
+        "$numberInt": "0"
+      }
+    },
+    "session": {
+      "object compaction": {
+        "$numberInt": "0"
+      }
+    },
+    "transaction": {
+      "a reader raced with a prepared transaction commit and skipped an update or updates": {
+        "$numberInt": "0"
+      },
+      "number of times overflow removed value is read": {
+        "$numberInt": "0"
+      },
+      "race to read prepared update retry": {
+        "$numberInt": "0"
+      },
+      "rollback to stable history store keys that would have been swept in non-dryrun mode": {
+        "$numberInt": "0"
+      },
+      "rollback to stable history store records with stop timestamps older than newer records": {
+        "$numberInt": "0"
+      },
+      "rollback to stable inconsistent checkpoint": {
+        "$numberInt": "0"
+      },
+      "rollback to stable keys removed": {
+        "$numberInt": "0"
+      },
+      "rollback to stable keys restored": {
+        "$numberInt": "0"
+      },
+      "rollback to stable keys that would have been removed in non-dryrun mode": {
+        "$numberInt": "0"
+      },
+      "rollback to stable keys that would have been restored in non-dryrun mode": {
+        "$numberInt": "0"
+      },
+      "rollback to stable restored tombstones from history store": {
+        "$numberInt": "0"
+      },
+      "rollback to stable restored updates from history store": {
+        "$numberInt": "0"
+      },
+      "rollback to stable skipping delete rle": {
+        "$numberInt": "0"
+      },
+      "rollback to stable skipping stable rle": {
+        "$numberInt": "0"
+      },
+      "rollback to stable sweeping history store keys": {
+        "$numberInt": "0"
+      },
+      "rollback to stable tombstones from history store that would have been restored in non-dryrun mode": {
+        "$numberInt": "0"
+      },
+      "rollback to stable updates from history store that would have been restored in non-dryrun mode": {
+        "$numberInt": "0"
+      },
+      "rollback to stable updates removed from history store": {
+        "$numberInt": "0"
+      },
+      "rollback to stable updates that would have been removed from history store in non-dryrun mode": {
+        "$numberInt": "0"
+      },
+      "update conflicts": {
+        "$numberInt": "0"
+      }
+    }
+  },
+  "sharded": false,
+  "size": {
+    "$numberInt": "688047254"
+  },
+  "count": {
+    "$numberInt": "3175654"
+  },
+  "numOrphanDocs": {
+    "$numberInt": "0"
+  },
+  "storageSize": {
+    "$numberInt": "165244928"
+  },
+  "totalIndexSize": {
+    "$numberInt": "279310336"
+  },
+  "totalSize": {
+    "$numberInt": "444555264"
+  },
+  "indexSizes": {
+    "_id_": {
+      "$numberInt": "107716608"
+    },
+    "release_id_1_label_id_1": {
+      "$numberInt": "112640000"
+    },
+    "label_id_1_release_id_1": {
+      "$numberInt": "58953728"
+    }
+  },
+  "avgObjSize": {
+    "$numberInt": "216"
+  },
+  "ns": "music_catalog_structured.release_labels",
+  "nindexes": {
+    "$numberInt": "3"
+  },
+  "scaleFactor": {
+    "$numberInt": "1"
+  }
+}
