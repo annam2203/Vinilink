@@ -1,0 +1,58 @@
+{
+  "release_tracks.csv.gz": {
+    "gruppo": "relationships",
+    "tipo": "HAS_TRACK"
+  },
+  "release_media.csv.gz": {
+    "gruppo": "relationships",
+    "tipo": "HAS_MEDIUM"
+  },
+  "medium_tracks.csv.gz": {
+    "gruppo": "relationships",
+    "tipo": "CONTAINS_TRACK"
+  },
+  "track_artists.csv.gz": {
+    "gruppo": "relationships",
+    "tipo": "HAS_TRACK_CREDIT"
+  },
+  "release_has_details.csv.gz": {
+    "gruppo": "relationships",
+    "tipo": "HAS_DETAILS"
+  },
+  "details_formats.csv.gz": {
+    "gruppo": "relationships",
+    "tipo": "HAS_FORMAT"
+  },
+  "details_events.csv.gz": {
+    "gruppo": "relationships",
+    "tipo": "HAS_RELEASE_EVENT"
+  },
+  "release_has_identifier.csv.gz": {
+    "gruppo": "relationships",
+    "tipo": "HAS_IDENTIFIER"
+  },
+  "media.csv.gz": {
+    "gruppo": "nodes",
+    "tipo": "Medium"
+  },
+  "tracks.csv.gz": {
+    "gruppo": "nodes",
+    "tipo": "Track"
+  },
+  "release_details.csv.gz": {
+    "gruppo": "nodes",
+    "tipo": "ReleaseDetails"
+  },
+  "release_formats.csv.gz": {
+    "gruppo": "nodes",
+    "tipo": "ReleaseFormat"
+  },
+  "release_events.csv.gz": {
+    "gruppo": "nodes",
+    "tipo": "ReleaseEvent"
+  },
+  "release_identifiers.csv.gz": {
+    "gruppo": "nodes",
+    "tipo": "Identifier"
+  }
+}

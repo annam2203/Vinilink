@@ -1,0 +1,1204 @@
+_id,release_id,label_id,source,label_name_at_release,catalog_number
+discogs:release:4829#label:0,discogs:release:4829,discogs:label:791,Discogs,Grow!,grow! 001
+discogs:release:7212#label:0,discogs:release:7212,discogs:label:1772,Discogs,Bushido Recordings,bushido 01
+discogs:release:11320#label:0,discogs:release:11320,discogs:label:2440,Discogs,Mego,MEGO 020
+discogs:release:2476421#label:0,discogs:release:2476421,discogs:label:6800,Discogs,Bellaphon,100·30·027
+discogs:release:2789016#label:0,discogs:release:2789016,discogs:label:1818,Discogs,Not On Label,WICKED VINYL 07
+discogs:release:5168533#label:0,discogs:release:5168533,discogs:label:5410,Discogs,Ariola,16 139 AU
+discogs:release:5303221#label:0,discogs:release:5303221,discogs:label:2564,Discogs,Harvest,12C 006 63494
+discogs:release:5303221#label:1,discogs:release:5303221,discogs:label:2564,Discogs,Harvest,1C 006-63494
+discogs:release:5303221#label:2,discogs:release:5303221,discogs:label:917,Discogs,EMI Electrola,1C 006-63494
+discogs:release:5815887#label:0,discogs:release:5815887,discogs:label:307988,Discogs,Koch Records International,AS 145.459
+discogs:release:9701083#label:0,discogs:release:9701083,discogs:label:2266,Discogs,Vertigo,6078 220
+discogs:release:9769061#label:0,discogs:release:9769061,discogs:label:307988,Discogs,Koch Records International,E 121 006
+discogs:release:10022206#label:0,discogs:release:10022206,discogs:label:39357,Discogs,Mercury,6310 505
+discogs:release:10280499#label:0,discogs:release:10280499,discogs:label:25051,Discogs,Club Play,CBP 658289 6
+discogs:release:10280499#label:1,discogs:release:10280499,discogs:label:25051,Discogs,Club Play,658289 6
+discogs:release:11289327#label:0,discogs:release:11289327,discogs:label:1296977,Discogs,Erste Allgemeine Versicherung,120 861
+discogs:release:14208116#label:0,discogs:release:14208116,discogs:label:889802,Discogs,Flexiton,none
+discogs:release:15650875#label:0,discogs:release:15650875,discogs:label:129455,Discogs,Harmona 3D,EP 5640
+discogs:release:15908099#label:0,discogs:release:15908099,discogs:label:896342,Discogs,Plan 9 Trash Records,P9E187
+discogs:release:19561423#label:0,discogs:release:19561423,discogs:label:86293,Discogs,VM Records (2),13713
+discogs:release:25178686#label:0,discogs:release:25178686,discogs:label:262240,Discogs,Lebendige Vergangenheit,LV 198
+discogs:release:29110336#label:0,discogs:release:29110336,discogs:label:5410,Discogs,Ariola,103 210
+discogs:release:29110336#label:1,discogs:release:29110336,discogs:label:5410,Discogs,Ariola,103 210 - 100
+discogs:release:29110336#label:2,discogs:release:29110336,discogs:label:23175,Discogs,CGD,103 210
+discogs:release:29110336#label:3,discogs:release:29110336,discogs:label:23175,Discogs,CGD,103 210 - 100
+discogs:release:21659#label:0,discogs:release:21659,discogs:label:1250,Discogs,Buzz,BZZXL 2100007
+discogs:release:36277#label:0,discogs:release:36277,discogs:label:2486,Discogs,XTC,XTC 078
+discogs:release:276008#label:0,discogs:release:276008,discogs:label:87664,Discogs,Play It Again Sam Records,7 BIAS 77
+discogs:release:600715#label:0,discogs:release:600715,discogs:label:403672,Discogs,ACE Records (9),ACE 868
+discogs:release:916857#label:0,discogs:release:916857,discogs:label:10663,Discogs,Bit Music,2102709
+discogs:release:1220851#label:0,discogs:release:1220851,discogs:label:61970,Discogs,GIP,36.541
+discogs:release:1220851#label:1,discogs:release:1220851,discogs:label:61970,Discogs,GIP,36.541-X
+discogs:release:1641678#label:0,discogs:release:1641678,discogs:label:139476,Discogs,Exquisite Products,EDOB059
+discogs:release:1676087#label:0,discogs:release:1676087,discogs:label:37556,Discogs,BASF,20 29256-1
+discogs:release:2175683#label:0,discogs:release:2175683,discogs:label:49423,Discogs,Scorpion,SPNL 1015
+discogs:release:4045080#label:0,discogs:release:4045080,discogs:label:1610,Discogs,Polydor,2051 116
+discogs:release:4443120#label:0,discogs:release:4443120,discogs:label:176388,Discogs,Musique En Wallonie,MW 34
+discogs:release:4530155#label:0,discogs:release:4530155,discogs:label:35879,Discogs,W.B. Sound,5027
+discogs:release:4604653#label:0,discogs:release:4604653,discogs:label:18797,Discogs,Monopole,S. 251
+discogs:release:4604653#label:1,discogs:release:4604653,discogs:label:18797,Discogs,Monopole,S.251
+discogs:release:5048043#label:0,discogs:release:5048043,discogs:label:204973,Discogs,Control Records (4),CTRL-10
+discogs:release:5438853#label:0,discogs:release:5438853,discogs:label:5320,Discogs,Decca,123254
+discogs:release:5868115#label:0,discogs:release:5868115,discogs:label:1818,Discogs,Not on Label,none
+discogs:release:6217108#label:0,discogs:release:6217108,discogs:label:109502,Discogs,Best Seller,4B 006-82382
+discogs:release:7116149#label:0,discogs:release:7116149,discogs:label:111905,Discogs,Golden Music,GM 837
+discogs:release:7823182#label:0,discogs:release:7823182,discogs:label:26398,Discogs,Penny Farthing,6067 058
+discogs:release:7995956#label:0,discogs:release:7995956,discogs:label:20893,Discogs,Immediate,IM 069
+discogs:release:8048096#label:0,discogs:release:8048096,discogs:label:140861,Discogs,Cardinal Records (2),EPC 305
+discogs:release:8400269#label:0,discogs:release:8400269,discogs:label:548289,Discogs,Weyrd Son Records,WyS-014 
+discogs:release:10200430#label:0,discogs:release:10200430,discogs:label:140861,Discogs,Cardinal Records (2),3178
+discogs:release:10200430#label:1,discogs:release:10200430,discogs:label:98891,Discogs,Cardinal International,C. 3178
+discogs:release:10457092#label:0,discogs:release:10457092,discogs:label:80945,Discogs,Token,TOKEN74
+discogs:release:11209617#label:0,discogs:release:11209617,discogs:label:35879,Discogs,W.B. Sound,WBS 1730
+discogs:release:11810805#label:0,discogs:release:11810805,discogs:label:1610,Discogs,Polydor,4026
+discogs:release:12146285#label:0,discogs:release:12146285,discogs:label:44957,Discogs,Ultra Eczema,ultra eczema 242
+discogs:release:13705232#label:0,discogs:release:13705232,discogs:label:561965,Discogs,Azur Records,Azur 1022
+discogs:release:14024651#label:0,discogs:release:14024651,discogs:label:1415048,Discogs,Ethan Fawkes No Label,EF014
+discogs:release:16278097#label:0,discogs:release:16278097,discogs:label:37640,Discogs,Surprise (3),JTU.AL.11
+discogs:release:16278097#label:1,discogs:release:16278097,discogs:label:37640,Discogs,Surprise (3),JTU AL 11
+discogs:release:17991286#label:0,discogs:release:17991286,discogs:label:728527,Discogs,Will Records (5),LP 517
+discogs:release:21140578#label:0,discogs:release:21140578,discogs:label:1370,Discogs,DiKi Records,DIKI2107
+discogs:release:22697813#label:0,discogs:release:22697813,discogs:label:589812,Discogs,MD (6),MD 106
+discogs:release:24248045#label:0,discogs:release:24248045,discogs:label:2885297,Discogs,Gigi-Dede Music,GDM 001
+discogs:release:26031679#label:0,discogs:release:26031679,discogs:label:61218,Discogs,[PIAS] Recordings,945.0186.130
+discogs:release:29212471#label:0,discogs:release:29212471,discogs:label:589812,Discogs,MD (6),MD 0039
+discogs:release:32786457#label:0,discogs:release:32786457,discogs:label:1173848,Discogs,Polderrecords,PR045-TP
+discogs:release:33514268#label:0,discogs:release:33514268,discogs:label:118324,Discogs,Consouling Sounds,SOULCCXVII
+discogs:release:37364025#label:0,discogs:release:37364025,discogs:label:5320,Discogs,Decca,770/163.002-X
+discogs:release:37364025#label:1,discogs:release:37364025,discogs:label:5320,Discogs,Decca,770-163.002 X
+discogs:release:37364025#label:2,discogs:release:37364025,discogs:label:89833,Discogs,Omega (2),770/163.002-X
+discogs:release:37364025#label:3,discogs:release:37364025,discogs:label:89833,Discogs,Omega (2),770-163.002 X
+discogs:release:8185526#label:0,discogs:release:8185526,discogs:label:25738,Discogs,Балкантон,ВТА 11540
+discogs:release:12960712#label:0,discogs:release:12960712,discogs:label:636372,Discogs,Balkanton Trading Ltd.,BTTtL 1050 
+discogs:release:17029479#label:0,discogs:release:17029479,discogs:label:25738,Discogs,Балкантон,ВАА 1400
+discogs:release:23516795#label:0,discogs:release:23516795,discogs:label:25738,Discogs,Балкантон,ВНМ 5890
+discogs:release:38141532#label:0,discogs:release:38141532,discogs:label:178801,Discogs,Geenger Records,GNGR187
+discogs:release:82622#label:0,discogs:release:82622,discogs:label:7660,Discogs,Fylo,FYLO 01
+discogs:release:8037772#label:0,discogs:release:8037772,discogs:label:29515,Discogs,Monitor (2),010100-1331
+discogs:release:16638510#label:0,discogs:release:16638510,discogs:label:40427,Discogs,Malarie Records,none
+discogs:release:16638510#label:1,discogs:release:16638510,discogs:label:189919,Discogs,Burina Records,none
+discogs:release:16638510#label:2,discogs:release:16638510,discogs:label:1249387,Discogs,Cultburger Rec.,none
+discogs:release:21363631#label:0,discogs:release:21363631,discogs:label:2530510,Discogs,Not On Label (Martians (5) Self-released),none
+discogs:release:1588385#label:0,discogs:release:1588385,discogs:label:135402,Discogs,Better Day Records,BDLP 701
+discogs:release:2376123#label:0,discogs:release:2376123,discogs:label:37150,Discogs,His Master's Voice,KELP 138
+discogs:release:2620216#label:0,discogs:release:2620216,discogs:label:26126,Discogs,EMI,5099996491317
+discogs:release:3413336#label:0,discogs:release:3413336,discogs:label:16207,Discogs,Sonet,T 8180
+discogs:release:4849564#label:0,discogs:release:4849564,discogs:label:25693,Discogs,Apple Records,6C 006-05529
+discogs:release:7532821#label:0,discogs:release:7532821,discogs:label:7704,Discogs,Philips,422 070 PE
+discogs:release:8654471#label:0,discogs:release:8654471,discogs:label:904,Discogs,A&M Records,ams 862
+discogs:release:8654471#label:1,discogs:release:8654471,discogs:label:904,Discogs,A&M Records,AMS 862
+discogs:release:10967988#label:0,discogs:release:10967988,discogs:label:654,Discogs,Capitol Records,EAP 3-993
+discogs:release:11150471#label:0,discogs:release:11150471,discogs:label:37150,Discogs,His Master's Voice,7PK 31
+discogs:release:11150471#label:1,discogs:release:11150471,discogs:label:37150,Discogs,His Master's Voice,7 PK 31
+discogs:release:12821634#label:0,discogs:release:12821634,discogs:label:7704,Discogs,Philips,421 103 PE
+discogs:release:20517787#label:0,discogs:release:20517787,discogs:label:54908,Discogs,Electrola,E 22958
+discogs:release:20517787#label:1,discogs:release:20517787,discogs:label:37150,Discogs,His Master's Voice,E 22958
+discogs:release:24230837#label:0,discogs:release:24230837,discogs:label:1866,Discogs,Columbia,SEGS 97
+discogs:release:25171291#label:0,discogs:release:25171291,discogs:label:107130,Discogs,Tono,ST 41285
+discogs:release:28362325#label:0,discogs:release:28362325,discogs:label:101458,Discogs,KMF,JKLP 658
+discogs:release:22049359#label:0,discogs:release:22049359,discogs:label:3150260,Discogs,Not On Label (Haldi Self-released),none
+discogs:release:23457677#label:0,discogs:release:23457677,discogs:label:406907,Discogs,BGM Records (2),BGLP002
+discogs:release:30096605#label:0,discogs:release:30096605,discogs:label:78285,Discogs,Viska Mulda Records,VMRLP006
+discogs:release:1924666#label:0,discogs:release:1924666,discogs:label:155333,Discogs,Vaihtoehto,Vaihtoehto-85
+discogs:release:3215932#label:0,discogs:release:3215932,discogs:label:17071,Discogs,Poko Rekords,PIS 008
+discogs:release:3300228#label:0,discogs:release:3300228,discogs:label:7172,Discogs,Bad Vugum,BV-19
+discogs:release:3300228#label:1,discogs:release:3300228,discogs:label:237465,Discogs,TNT TAPES & RECORDS SERVICES,TNT-1!
+discogs:release:4296459#label:0,discogs:release:4296459,discogs:label:7470,Discogs,Scandia,SLP 502
+discogs:release:7777294#label:0,discogs:release:7777294,discogs:label:646978,Discogs,Rytmi Neliapila,RN 4123
+discogs:release:9658748#label:0,discogs:release:9658748,discogs:label:39812,Discogs,Finnlevy,FS 68
+discogs:release:10043411#label:0,discogs:release:10043411,discogs:label:2294,Discogs,Parlophone,45-PAR 902
+discogs:release:10519523#label:0,discogs:release:10519523,discogs:label:156020,Discogs,Svart Records,SRE193
+discogs:release:12612498#label:0,discogs:release:12612498,discogs:label:2487214,Discogs,Alfies Music Production,AMP 001
+discogs:release:12830864#label:0,discogs:release:12830864,discogs:label:535226,Discogs,Blood Music (2),BLOOD-222
+discogs:release:12846505#label:0,discogs:release:12846505,discogs:label:116627,Discogs,Safir,SAFLP2072
+discogs:release:13943664#label:0,discogs:release:13943664,discogs:label:31217,Discogs,Warner Music Finland,5054197049675
+discogs:release:16397958#label:0,discogs:release:16397958,discogs:label:1866,Discogs,Columbia,45-DYC 1188
+discogs:release:19411153#label:0,discogs:release:19411153,discogs:label:7704,Discogs,Philips,6034 017
+discogs:release:24066665#label:0,discogs:release:24066665,discogs:label:1678665,Discogs,Echocentric Records,ECR013
+discogs:release:27411264#label:0,discogs:release:27411264,discogs:label:3301167,Discogs,Sammakka-Pop,none
+discogs:release:36669274#label:0,discogs:release:36669274,discogs:label:157576,Discogs,KHY Suomen Musiikki Oy,6417698027457
+discogs:release:3457#label:0,discogs:release:3457,discogs:label:562,Discogs,Subscience,SB016
+discogs:release:40910#label:0,discogs:release:40910,discogs:label:227,Discogs,Fnac Music Dance Division,590155
+discogs:release:395453#label:0,discogs:release:395453,discogs:label:36092,Discogs,Gimmick Productions,RC-264
+discogs:release:764177#label:0,discogs:release:764177,discogs:label:1610,Discogs,Polydor,887 062-1
+discogs:release:870979#label:0,discogs:release:870979,discogs:label:1610,Discogs,Polydor,865 197 - 1
+discogs:release:1173530#label:0,discogs:release:1173530,discogs:label:102171,Discogs,Kedzie Records,60.3741
+discogs:release:1173530#label:1,discogs:release:1173530,discogs:label:102171,Discogs,Kedzie Records,60-3741
+discogs:release:1211257#label:0,discogs:release:1211257,discogs:label:80870,Discogs,Inkalink Records,IKL005
+discogs:release:1274353#label:0,discogs:release:1274353,discogs:label:11358,Discogs,RCA Victor,XL12895
+discogs:release:1281416#label:0,discogs:release:1281416,discogs:label:1723,Discogs,Motown,310925
+discogs:release:1281416#label:1,discogs:release:1281416,discogs:label:8708,Discogs,Vogue,310925
+discogs:release:1381362#label:0,discogs:release:1381362,discogs:label:109727,Discogs,BMA,K 84 S 063
+discogs:release:1381413#label:0,discogs:release:1381413,discogs:label:16207,Discogs,Sonet,101300
+discogs:release:1381413#label:1,discogs:release:1381413,discogs:label:8708,Discogs,Vogue,101300
+discogs:release:1602578#label:0,discogs:release:1602578,discogs:label:576959,Discogs,Not On Label (DJ Daddy K Self-released),DADDYK 12
+discogs:release:1844501#label:0,discogs:release:1844501,discogs:label:73327,Discogs,Rotorelief,ROTOR0014
+discogs:release:2028018#label:0,discogs:release:2028018,discogs:label:45591,Discogs,Hot Casa Records,HC 09
+discogs:release:2058464#label:0,discogs:release:2058464,discogs:label:63488,Discogs,La Voix De Son Maître,2C 069-02165
+discogs:release:2058464#label:1,discogs:release:2058464,discogs:label:63488,Discogs,La Voix De Son Maître,C 069-02165
+discogs:release:2106067#label:0,discogs:release:2106067,discogs:label:116740,Discogs,The Bombist Reggae Remixes,BB21BB22
+discogs:release:2239926#label:0,discogs:release:2239926,discogs:label:162278,Discogs,Not On Label (Lady Gaga),PICT 11
+discogs:release:2271430#label:0,discogs:release:2271430,discogs:label:135273,Discogs,Not On Label (Beyoncé),PICT14
+discogs:release:2271430#label:1,discogs:release:2271430,discogs:label:162278,Discogs,Not On Label (Lady Gaga),PICT14
+discogs:release:2299196#label:0,discogs:release:2299196,discogs:label:177960,Discogs,Hachette,G.M. 037-076
+discogs:release:2323882#label:0,discogs:release:2323882,discogs:label:8708,Discogs,Vogue,LD. 20238
+discogs:release:2363116#label:0,discogs:release:2363116,discogs:label:14882,Discogs,Jarring Effects,FX 992
+discogs:release:2449959#label:0,discogs:release:2449959,discogs:label:11358,Discogs,RCA Victor,PB 8381
+discogs:release:2453310#label:0,discogs:release:2453310,discogs:label:1610,Discogs,Polydor,861 067-1
+discogs:release:2475106#label:0,discogs:release:2475106,discogs:label:1866,Discogs,Columbia,FCX 379-80
+discogs:release:2552703#label:0,discogs:release:2552703,discogs:label:27579,Discogs,M6 Interactions,F.6-P
+discogs:release:2556057#label:0,discogs:release:2556057,discogs:label:3072,Discogs,CBS,CBS 76418
+discogs:release:2556057#label:1,discogs:release:2556057,discogs:label:3072,Discogs,CBS,76.418
+discogs:release:2764875#label:0,discogs:release:2764875,discogs:label:61966,Discogs,Palm,PALM 28
+discogs:release:2776718#label:0,discogs:release:2776718,discogs:label:236839,Discogs,Les Disques De La Face Cachée,LSBV10
+discogs:release:2818602#label:0,discogs:release:2818602,discogs:label:3304,Discogs,Barclay,80 379
+discogs:release:2933623#label:0,discogs:release:2933623,discogs:label:14624,Discogs,Brunswick,840.111
+discogs:release:3129645#label:0,discogs:release:3129645,discogs:label:1228,Discogs,Adult Only,AO 38
+discogs:release:3130783#label:0,discogs:release:3130783,discogs:label:35759,Discogs,PSI,PSI-X 20722
+discogs:release:3479321#label:0,discogs:release:3479321,discogs:label:277288,Discogs,R.$.J.Recordz,RSJ003
+discogs:release:3536378#label:0,discogs:release:3536378,discogs:label:2564,Discogs,Harvest,SHVL 759
+discogs:release:3536378#label:1,discogs:release:3536378,discogs:label:2564,Discogs,Harvest,1E 062°90505
+discogs:release:3624179#label:0,discogs:release:3624179,discogs:label:8708,Discogs,Vogue,500 204
+discogs:release:3808218#label:0,discogs:release:3808218,discogs:label:7704,Discogs,Philips,437.471 BE
+discogs:release:3808218#label:1,discogs:release:3808218,discogs:label:854292,Discogs,Robert Morel,437.471 BE
+discogs:release:3819953#label:0,discogs:release:3819953,discogs:label:70230,Discogs,Pathé,2C 006-10041 M
+discogs:release:3966345#label:0,discogs:release:3966345,discogs:label:382235,Discogs,Artys Records,A8888 SH8
+discogs:release:4125982#label:0,discogs:release:4125982,discogs:label:36012,Discogs,Ode Records (2),SP 77.013
+discogs:release:4125982#label:1,discogs:release:4125982,discogs:label:36012,Discogs,Ode Records (2),SP77013
+discogs:release:4125982#label:2,discogs:release:4125982,discogs:label:904,Discogs,A&M Records,SP77013
+discogs:release:4130890#label:0,discogs:release:4130890,discogs:label:19309,Discogs,Versailles,VER 34105
+discogs:release:4778433#label:0,discogs:release:4778433,discogs:label:4751109,Discogs,Muflone Prod.,CMR001
+discogs:release:4861118#label:0,discogs:release:4861118,discogs:label:66111,Discogs,Forlane,UM 3141
+discogs:release:4869150#label:0,discogs:release:4869150,discogs:label:34548,Discogs,Le Chant Du Monde,LDY-4173
+discogs:release:4957119#label:0,discogs:release:4957119,discogs:label:104273,Discogs,Arfolk,SB 316 / 317
+discogs:release:5189791#label:0,discogs:release:5189791,discogs:label:19591,Discogs,Prestige,PR 7821
+discogs:release:5189791#label:1,discogs:release:5189791,discogs:label:19591,Discogs,Prestige,68447
+discogs:release:5229255#label:0,discogs:release:5229255,discogs:label:7704,Discogs,Philips,B 08.167 L
+discogs:release:5281876#label:0,discogs:release:5281876,discogs:label:230955,Discogs,Dirty Guys Rock,DGR016
+discogs:release:5281876#label:1,discogs:release:5281876,discogs:label:638892,Discogs,Derrick Hunter Records,DR055
+discogs:release:5281876#label:2,discogs:release:5281876,discogs:label:243145,Discogs,Dingleberry Records,DBR 047
+discogs:release:5281876#label:3,discogs:release:5281876,discogs:label:210188,Discogs,Flipped Up Records,F.U.R.015
+discogs:release:5322620#label:0,discogs:release:5322620,discogs:label:681,Discogs,Atlantic,789596-7
+discogs:release:5390885#label:0,discogs:release:5390885,discogs:label:70230,Discogs,Pathé,PF 11551
+discogs:release:5474226#label:0,discogs:release:5474226,discogs:label:649260,Discogs,Sam Records (8),SR06/1
+discogs:release:5474226#label:1,discogs:release:5474226,discogs:label:3304,Discogs,Barclay,84.042
+discogs:release:5480008#label:0,discogs:release:5480008,discogs:label:18079,Discogs,Disques Déesse,DDLX 263
+discogs:release:5615917#label:0,discogs:release:5615917,discogs:label:895,Discogs,RCA,PB 61049
+discogs:release:5666217#label:0,discogs:release:5666217,discogs:label:3072,Discogs,CBS,76 869
+discogs:release:5700088#label:0,discogs:release:5700088,discogs:label:5195,Discogs,Celluloid,CEL 6751
+discogs:release:5769051#label:0,discogs:release:5769051,discogs:label:89176,Discogs,Harmonia Mundi France,HMO 346
+discogs:release:5887222#label:0,discogs:release:5887222,discogs:label:64095,Discogs,Disques Adès,11.130
+discogs:release:6022738#label:0,discogs:release:6022738,discogs:label:34349,Discogs,Disques Festival,FX 1267 M
+discogs:release:6124006#label:0,discogs:release:6124006,discogs:label:26126,Discogs,EMI,1945191
+discogs:release:6124006#label:1,discogs:release:6124006,discogs:label:29715,Discogs,Fame,1945191
+discogs:release:6436048#label:0,discogs:release:6436048,discogs:label:11358,Discogs,RCA Victor,PB13926
+discogs:release:6903649#label:0,discogs:release:6903649,discogs:label:904,Discogs,A&M Records,SP 4.236
+discogs:release:6903649#label:1,discogs:release:6903649,discogs:label:904,Discogs,A&M Records,SP 4236
+discogs:release:6933478#label:0,discogs:release:6933478,discogs:label:29600,Discogs,Erato,NUM 75181
+discogs:release:7178281#label:0,discogs:release:7178281,discogs:label:238327,Discogs,Bookmaker Records,bkm10
+discogs:release:7317015#label:0,discogs:release:7317015,discogs:label:13531,Discogs,Liberty,LEP 2236 F
+discogs:release:7939745#label:0,discogs:release:7939745,discogs:label:173951,Discogs,Disques DOM,D.2005.
+discogs:release:7967071#label:0,discogs:release:7967071,discogs:label:29600,Discogs,Erato,STU 70727
+discogs:release:7986125#label:0,discogs:release:7986125,discogs:label:247264,Discogs,Labat Editions Nouvelles,BAT. 100
+discogs:release:8448804#label:0,discogs:release:8448804,discogs:label:895,Discogs,RCA,PB 5057
+discogs:release:8448804#label:1,discogs:release:8448804,discogs:label:11358,Discogs,RCA Victor,PB 5057
+discogs:release:8502824#label:0,discogs:release:8502824,discogs:label:895,Discogs,RCA,ZC 8352
+discogs:release:8502824#label:1,discogs:release:8502824,discogs:label:68653,Discogs,Jamaica Sound,ZC 8352
+discogs:release:8506350#label:0,discogs:release:8506350,discogs:label:33930,Discogs,Odeon,MOE 2098
+discogs:release:8685578#label:0,discogs:release:8685578,discogs:label:31676,Discogs,Deram,SML 1.050
+discogs:release:8810182#label:0,discogs:release:8810182,discogs:label:673201,Discogs,Macacas Productions,01-MOT-FIN-16
+discogs:release:8853032#label:0,discogs:release:8853032,discogs:label:44301,Discogs,Concert Hall,SVS 2610
+discogs:release:8892042#label:0,discogs:release:8892042,discogs:label:90098,Discogs,Guilde Internationale Du Disque,M - 2245
+discogs:release:8892042#label:1,discogs:release:8892042,discogs:label:90098,Discogs,Guilde Internationale Du Disque,MMS-2245
+discogs:release:9114084#label:0,discogs:release:9114084,discogs:label:90098,Discogs,Guilde Internationale Du Disque,M-2259
+discogs:release:9114084#label:1,discogs:release:9114084,discogs:label:89201,Discogs,Musical Masterpiece Society,M-2259
+discogs:release:9210311#label:0,discogs:release:9210311,discogs:label:70230,Discogs,Pathé,2C 008-72.252
+discogs:release:9524656#label:0,discogs:release:9524656,discogs:label:3304,Discogs,Barclay,72381
+discogs:release:9570145#label:0,discogs:release:9570145,discogs:label:63488,Discogs,La Voix De Son Maître,2C 053-10.010 P
+discogs:release:9625358#label:0,discogs:release:9625358,discogs:label:34349,Discogs,Disques Festival,FLD 38
+discogs:release:9651684#label:0,discogs:release:9651684,discogs:label:206375,Discogs,Mélisse Music,MEL666017
+discogs:release:9702596#label:0,discogs:release:9702596,discogs:label:575289,Discogs,Safie Deen,S 05
+discogs:release:10006560#label:0,discogs:release:10006560,discogs:label:29600,Discogs,Erato,STU 70344
+discogs:release:10118323#label:0,discogs:release:10118323,discogs:label:16148,Discogs,Savoir Faire Records,156448
+discogs:release:10513000#label:0,discogs:release:10513000,discogs:label:135829,Discogs,DS Audio,DS289 274
+discogs:release:10597170#label:0,discogs:release:10597170,discogs:label:11358,Discogs,RCA Victor,640.728/32
+discogs:release:10597170#label:1,discogs:release:10597170,discogs:label:895,Discogs,RCA,640.728/32
+discogs:release:10597170#label:2,discogs:release:10597170,discogs:label:11358,Discogs,RCA Victor,SOR 640.728/32
+discogs:release:10671375#label:0,discogs:release:10671375,discogs:label:991888,Discogs,Gypedisc,LP 102
+discogs:release:10737931#label:0,discogs:release:10737931,discogs:label:7704,Discogs,Philips,6680 295
+discogs:release:10899650#label:0,discogs:release:10899650,discogs:label:1005,Discogs,Epic,EPC 462941 1
+discogs:release:11066624#label:0,discogs:release:11066624,discogs:label:39357,Discogs,Mercury,6120 003
+discogs:release:11158349#label:0,discogs:release:11158349,discogs:label:737116,Discogs,Poulain,A. 1
+discogs:release:11299703#label:0,discogs:release:11299703,discogs:label:5195,Discogs,Celluloid,LTM 6006
+discogs:release:11557208#label:0,discogs:release:11557208,discogs:label:69801,Discogs,Bel Air,211192 M
+discogs:release:11595399#label:0,discogs:release:11595399,discogs:label:34327,Discogs,Revenge Records (2),MIG 12
+discogs:release:11789116#label:0,discogs:release:11789116,discogs:label:89055,Discogs,Super Majestic,SM BBH 1.940
+discogs:release:12125478#label:0,discogs:release:12125478,discogs:label:895,Discogs,RCA,A 75253
+discogs:release:12209979#label:0,discogs:release:12209979,discogs:label:1818,Discogs,Not On Label,6531007
+discogs:release:12224839#label:0,discogs:release:12224839,discogs:label:494213,Discogs,Rat Pack Records (2),3700477828196
+discogs:release:12328083#label:0,discogs:release:12328083,discogs:label:19369,Discogs,Harmonia Mundi,HMO 30.751
+discogs:release:12357129#label:0,discogs:release:12357129,discogs:label:89055,Discogs,Super Majestic,STPL 510.420
+discogs:release:12450623#label:0,discogs:release:12450623,discogs:label:895,Discogs,RCA,PB 44285
+discogs:release:12832420#label:0,discogs:release:12832420,discogs:label:1071240,Discogs,Décérébration Tactique Records,DTR 1/8
+discogs:release:13663895#label:0,discogs:release:13663895,discogs:label:111447,Discogs,L'Encyclopédie Sonore,230 E 814
+discogs:release:13663895#label:1,discogs:release:13663895,discogs:label:177960,Discogs,Hachette,230 E 814
+discogs:release:13663895#label:2,discogs:release:13663895,discogs:label:26613,Discogs,Ducretet Thomson,230 E 814
+discogs:release:13892439#label:0,discogs:release:13892439,discogs:label:1018146,Discogs,Watt Hellz Records,W.H.R 666
+discogs:release:14299108#label:0,discogs:release:14299108,discogs:label:7704,Discogs,Philips,437.007 BE
+discogs:release:14395429#label:0,discogs:release:14395429,discogs:label:163371,Discogs,Dicap,2 C 066-97207
+discogs:release:14411067#label:0,discogs:release:14411067,discogs:label:393403,Discogs,Mexisonor,30.14
+discogs:release:14558587#label:0,discogs:release:14558587,discogs:label:7704,Discogs,Philips,HE 424.933
+discogs:release:14702030#label:0,discogs:release:14702030,discogs:label:69801,Discogs,Bel Air,241 051
+discogs:release:14999208#label:0,discogs:release:14999208,discogs:label:37354,Discogs,AZ,m6inicop2p
+discogs:release:15066420#label:0,discogs:release:15066420,discogs:label:69315,Discogs,Vega,C 30 A 5
+discogs:release:15069677#label:0,discogs:release:15069677,discogs:label:5320,Discogs,Decca,70.775
+discogs:release:15217291#label:0,discogs:release:15217291,discogs:label:161906,Discogs,Voice Of Lebanon,VLMX 84
+discogs:release:15274457#label:0,discogs:release:15274457,discogs:label:95939,Discogs,Cairophon,LPC 2
+discogs:release:15346516#label:0,discogs:release:15346516,discogs:label:1866,Discogs,Columbia,SCRF 127
+discogs:release:16207207#label:0,discogs:release:16207207,discogs:label:1866,Discogs,Columbia,SCRF 701
+discogs:release:16224850#label:0,discogs:release:16224850,discogs:label:39357,Discogs,Mercury,131.012 MSY
+discogs:release:16325010#label:0,discogs:release:16325010,discogs:label:3304,Discogs,Barclay,352 194-8
+discogs:release:16656036#label:0,discogs:release:16656036,discogs:label:3072,Discogs,CBS,S 61015
+discogs:release:17993869#label:0,discogs:release:17993869,discogs:label:1243314,Discogs,DELODIO,DEL08
+discogs:release:18007060#label:0,discogs:release:18007060,discogs:label:29600,Discogs,Erato,STU 71461
+discogs:release:21203161#label:0,discogs:release:21203161,discogs:label:34349,Discogs,Disques Festival,FX 45 1576
+discogs:release:21262822#label:0,discogs:release:21262822,discogs:label:102955,Discogs,Disques Mouloudji,DN 11204
+discogs:release:21320878#label:0,discogs:release:21320878,discogs:label:33633,Discogs,Vogue Productions,L.D. 001
+discogs:release:21320878#label:1,discogs:release:21320878,discogs:label:56631,Discogs,Vogue Records,L.D. 001
+discogs:release:21884533#label:0,discogs:release:21884533,discogs:label:59590,Discogs,CBS Special Products,LSP 13195
+discogs:release:21981016#label:0,discogs:release:21981016,discogs:label:296710,Discogs,Les Discophiles Français,DF 42-43-44
+discogs:release:21996040#label:0,discogs:release:21996040,discogs:label:154658,Discogs,Kanal Hysterik,KH63
+discogs:release:21996040#label:1,discogs:release:21996040,discogs:label:1686040,Discogs,Kick Your Asso,Kay 05
+discogs:release:21996040#label:2,discogs:release:21996040,discogs:label:55793,Discogs,MALOKA,Mal206
+discogs:release:21996040#label:3,discogs:release:21996040,discogs:label:485232,Discogs,Ronce Records,RP 072
+discogs:release:22707518#label:0,discogs:release:22707518,discogs:label:404291,Discogs,Abacab Records,194337
+discogs:release:22725449#label:0,discogs:release:22725449,discogs:label:90098,Discogs,Guilde Internationale du Disque,SMS-2176
+discogs:release:24056477#label:0,discogs:release:24056477,discogs:label:24512,Discogs,Osmose Productions,OPLP021
+discogs:release:25655071#label:0,discogs:release:25655071,discogs:label:33082,Discogs,Listenable Records,POSH656
+discogs:release:25808776#label:0,discogs:release:25808776,discogs:label:786441,Discogs,AMG Records (7),678001
+discogs:release:26667152#label:0,discogs:release:26667152,discogs:label:1698052,Discogs,Egregore Collective,EGV002
+discogs:release:28560445#label:0,discogs:release:28560445,discogs:label:173982,Discogs,Aztec Musique,CM2890
+discogs:release:28693972#label:0,discogs:release:28693972,discogs:label:202240,Discogs,Rusty Knife Records,RKR 118
+discogs:release:29007511#label:0,discogs:release:29007511,discogs:label:3304,Discogs,Barclay,70 378
+discogs:release:29007511#label:1,discogs:release:29007511,discogs:label:3304,Discogs,Barclay,70378
+discogs:release:29553715#label:0,discogs:release:29553715,discogs:label:1610,Discogs,Polydor,2675 089
+discogs:release:29894281#label:0,discogs:release:29894281,discogs:label:654,Discogs,Capitol Records,2S 068-81902
+discogs:release:30250676#label:0,discogs:release:30250676,discogs:label:29158,Discogs,Warner Music France,0825646167371
+discogs:release:30832746#label:0,discogs:release:30832746,discogs:label:5320,Discogs,Decca,SSL 40.238
+discogs:release:30832746#label:1,discogs:release:30832746,discogs:label:5320,Discogs,Decca,SSL 40.239
+discogs:release:31043644#label:0,discogs:release:31043644,discogs:label:57784,Discogs,Ocora,558536
+discogs:release:31043644#label:1,discogs:release:31043644,discogs:label:57784,Discogs,Ocora,558.536
+discogs:release:31043644#label:2,discogs:release:31043644,discogs:label:27139,Discogs,Radio France,558536
+discogs:release:31708763#label:0,discogs:release:31708763,discogs:label:58850,Discogs,Compuphonic,COMPU19
+discogs:release:32215353#label:0,discogs:release:32215353,discogs:label:10584,Discogs,Musidisc,30 AB 5611
+discogs:release:32215353#label:1,discogs:release:32215353,discogs:label:10584,Discogs,Musidisc,AB 5611
+discogs:release:32243997#label:0,discogs:release:32243997,discogs:label:199978,Discogs,Vox Musicalis,35002
+discogs:release:32418993#label:0,discogs:release:32418993,discogs:label:116375,Discogs,X-Ray Production,XRPVY2418
+discogs:release:32510853#label:0,discogs:release:32510853,discogs:label:30630,Discogs,Walt Disney Records,050087562311
+discogs:release:32707398#label:0,discogs:release:32707398,discogs:label:3956991,Discogs,Genebro,230 G
+discogs:release:32940219#label:0,discogs:release:32940219,discogs:label:292572,Discogs,Pagans,PAG050LP
+discogs:release:33404357#label:0,discogs:release:33404357,discogs:label:2670836,Discogs,Ultim Atom Records,UAR01
+discogs:release:33850098#label:0,discogs:release:33850098,discogs:label:19855,Discogs,Disc'Az,LPS. 2
+discogs:release:33850098#label:1,discogs:release:33850098,discogs:label:19855,Discogs,Disc'Az,AZ LPS 2
+discogs:release:34137934#label:0,discogs:release:34137934,discogs:label:7704,Discogs,Philips,P 370.224 F
+discogs:release:34840277#label:0,discogs:release:34840277,discogs:label:589202,Discogs,Revue EPS,DS 83080681
+discogs:release:34840277#label:1,discogs:release:34840277,discogs:label:589202,Discogs,Revue EPS,DS 83.080681
+discogs:release:34871597#label:0,discogs:release:34871597,discogs:label:1341723,Discogs,ODT Records,ODTV001
+discogs:release:7399#label:0,discogs:release:7399,discogs:label:234,Discogs,Chain Reaction,CR-03
+discogs:release:8119#label:0,discogs:release:8119,discogs:label:914,Discogs,Leaded,leaded #012
+discogs:release:8119#label:1,discogs:release:8119,discogs:label:1968,Discogs,Fuel Records,8573-86759-0
+discogs:release:51075#label:0,discogs:release:51075,discogs:label:959,Discogs,Cocoon Recordings,"COR12""002"
+discogs:release:65115#label:0,discogs:release:65115,discogs:label:51167,Discogs,Rough Trade,RTD 199-0014-1
+discogs:release:65115#label:1,discogs:release:65115,discogs:label:23528,Discogs,Warp Records,RTD 199-0014-1
+discogs:release:72034#label:0,discogs:release:72034,discogs:label:27055,Discogs,House Nation,HN 065
+discogs:release:72034#label:1,discogs:release:72034,discogs:label:26336,Discogs,Dance Street,DST 1461-12
+discogs:release:124528#label:0,discogs:release:124528,discogs:label:1751,Discogs,Underdog,UD 009-1
+discogs:release:245382#label:0,discogs:release:245382,discogs:label:4766,Discogs,Liquid Rec.,LQ 035-6
+discogs:release:255939#label:0,discogs:release:255939,discogs:label:1957,Discogs,Technogold,TEG 023-6
+discogs:release:268524#label:0,discogs:release:268524,discogs:label:25840,Discogs,Soundschieber Records,none
+discogs:release:302406#label:0,discogs:release:302406,discogs:label:1818,Discogs,Not On Label,ÄTSCH 06
+discogs:release:306204#label:0,discogs:release:306204,discogs:label:910378,Discogs,Benztown Records,0110440BTN
+discogs:release:329760#label:0,discogs:release:329760,discogs:label:2300,Discogs,Epidrome,EPD 664263 8
+discogs:release:341566#label:0,discogs:release:341566,discogs:label:3147,Discogs,Tesco Organisation,TESCO 000
+discogs:release:447233#label:0,discogs:release:447233,discogs:label:5980,Discogs,Dropout,DROP 0454-6
+discogs:release:461017#label:0,discogs:release:461017,discogs:label:2256061,Discogs,Not On Label (Oliver Klitzing Self-released),VKTD007
+discogs:release:482708#label:0,discogs:release:482708,discogs:label:917,Discogs,EMI Electrola,12P 519576
+discogs:release:548537#label:0,discogs:release:548537,discogs:label:17309,Discogs,Voltage Musique Records,VMR 007
+discogs:release:551351#label:0,discogs:release:551351,discogs:label:49483,Discogs,Teknosushi,TS001
+discogs:release:599418#label:0,discogs:release:599418,discogs:label:13227,Discogs,Membrum Debile Propaganda,MDP 6000-20
+discogs:release:603680#label:0,discogs:release:603680,discogs:label:2186,Discogs,Jive,6.26730
+discogs:release:657460#label:0,discogs:release:657460,discogs:label:13880,Discogs,Beam Traxx,BEAM-TRAXX 019
+discogs:release:675151#label:0,discogs:release:675151,discogs:label:34154,Discogs,Grover Records,GRO-LP 017
+discogs:release:696277#label:0,discogs:release:696277,discogs:label:10209,Discogs,Mental Madness,MMR-082
+discogs:release:697011#label:0,discogs:release:697011,discogs:label:2167,Discogs,Blow Up,INT 125.637
+discogs:release:697011#label:1,discogs:release:697011,discogs:label:71234,Discogs,Intercord,INT 125.637
+discogs:release:761958#label:0,discogs:release:761958,discogs:label:750,Discogs,Virgin,600 060
+discogs:release:761958#label:1,discogs:release:761958,discogs:label:750,Discogs,Virgin,600 060-213
+discogs:release:789523#label:0,discogs:release:789523,discogs:label:39357,Discogs,Mercury,884 691-1
+discogs:release:789523#label:1,discogs:release:789523,discogs:label:39357,Discogs,Mercury,884 691-1 Q
+discogs:release:811972#label:0,discogs:release:811972,discogs:label:298612,Discogs,Arcade Records (3),ADE G 24
+discogs:release:1000364#label:0,discogs:release:1000364,discogs:label:28745,Discogs,Level Non Zero,LNZ 009-6
+discogs:release:1007327#label:0,discogs:release:1007327,discogs:label:73915,Discogs,Welcome House Records,No 1
+discogs:release:1077162#label:0,discogs:release:1077162,discogs:label:41679,Discogs,Mobilee,mobilee 028
+discogs:release:1104208#label:0,discogs:release:1104208,discogs:label:2646,Discogs,Curb Records,INT 147.719
+discogs:release:1104208#label:1,discogs:release:1104208,discogs:label:35909,Discogs,Wheatley Records,INT 147.719
+discogs:release:1290881#label:0,discogs:release:1290881,discogs:label:4829,Discogs,Polytox Records,Polytox 006
+discogs:release:1353658#label:0,discogs:release:1353658,discogs:label:12472,Discogs,Relish Records,FOR 88697234201
+discogs:release:1385514#label:0,discogs:release:1385514,discogs:label:11937,Discogs,Pure Freude,03
+discogs:release:1436302#label:0,discogs:release:1436302,discogs:label:21133,Discogs,Guajira Recordings,GUA006
+discogs:release:1436302#label:1,discogs:release:1436302,discogs:label:21133,Discogs,Guajira Recordings,GUA 006
+discogs:release:1497771#label:0,discogs:release:1497771,discogs:label:185017,Discogs,Crystal (5),066 CRY 45 295
+discogs:release:1535648#label:0,discogs:release:1535648,discogs:label:10390,Discogs,Shift Music,SFT 0030-12
+discogs:release:1638589#label:0,discogs:release:1638589,discogs:label:24010,Discogs,Fucky Laibel,fucky 4
+discogs:release:1652615#label:0,discogs:release:1652615,discogs:label:22714,Discogs,BMG Berlin Musik GmbH,74321-74589-1
+discogs:release:1689488#label:0,discogs:release:1689488,discogs:label:7703,Discogs,Deutsche Grammophon,2530 416
+discogs:release:1704665#label:0,discogs:release:1704665,discogs:label:1610,Discogs,Polydor,881 871-7
+discogs:release:1764627#label:0,discogs:release:1764627,discogs:label:1060,Discogs,London Records,DL 20 610
+discogs:release:1851793#label:0,discogs:release:1851793,discogs:label:74889,Discogs,8bit Records,8bit 023
+discogs:release:1905035#label:0,discogs:release:1905035,discogs:label:29600,Discogs,Erato,ZL 30522
+discogs:release:1936781#label:0,discogs:release:1936781,discogs:label:165925,Discogs,Kiss 'n' Tell,KISS 001
+discogs:release:1941508#label:0,discogs:release:1941508,discogs:label:166308,Discogs,Sunstreet Records,SSR 894
+discogs:release:2059357#label:0,discogs:release:2059357,discogs:label:1610,Discogs,Polydor,2374 167
+discogs:release:2103561#label:0,discogs:release:2103561,discogs:label:43139,Discogs,Deviant Records (2),DEV024
+discogs:release:2107865#label:0,discogs:release:2107865,discogs:label:157,Discogs,Reprise Records,REP 14 167
+discogs:release:2107865#label:1,discogs:release:2107865,discogs:label:157,Discogs,Reprise Records,REP 1084
+discogs:release:2109372#label:0,discogs:release:2109372,discogs:label:47851,Discogs,Marlboro Music,0087750MRO
+discogs:release:2111493#label:0,discogs:release:2111493,discogs:label:4898,Discogs,United Artists Records,UAS 30 045 XOT
+discogs:release:2111493#label:1,discogs:release:2111493,discogs:label:4898,Discogs,United Artists Records,96 260
+discogs:release:2172306#label:0,discogs:release:2172306,discogs:label:3072,Discogs,CBS,CBSA 12.7070
+discogs:release:2172306#label:1,discogs:release:2172306,discogs:label:3072,Discogs,CBS,A 12.7070
+discogs:release:2192126#label:0,discogs:release:2192126,discogs:label:32168,Discogs,Style Rockets,mission 17
+discogs:release:2225343#label:0,discogs:release:2225343,discogs:label:4428,Discogs,Below,022
+discogs:release:2334294#label:0,discogs:release:2334294,discogs:label:21163,Discogs,Kapp Records,KS-3562
+discogs:release:2334294#label:1,discogs:release:2334294,discogs:label:21163,Discogs,Kapp Records,LDVS 17156
+discogs:release:2366489#label:0,discogs:release:2366489,discogs:label:46035,Discogs,Backdoor,818 720-1Q
+discogs:release:2366489#label:1,discogs:release:2366489,discogs:label:39357,Discogs,Mercury,818 720-1
+discogs:release:2384310#label:0,discogs:release:2384310,discogs:label:27055,Discogs,House Nation,HN 057
+discogs:release:2384310#label:1,discogs:release:2384310,discogs:label:26336,Discogs,Dance Street,DST 1450-12
+discogs:release:2570319#label:0,discogs:release:2570319,discogs:label:3109,Discogs,Charisma,31 478 1
+discogs:release:2589206#label:0,discogs:release:2589206,discogs:label:61692,Discogs,Crazy Love Records,CLLP 64272
+discogs:release:2603219#label:0,discogs:release:2603219,discogs:label:895,Discogs,RCA,PT 43146
+discogs:release:2641110#label:0,discogs:release:2641110,discogs:label:5410,Discogs,Ariola,14 338 AT
+discogs:release:2660604#label:0,discogs:release:2660604,discogs:label:33930,Discogs,Odeon,O 23 897
+discogs:release:2692344#label:0,discogs:release:2692344,discogs:label:48113,Discogs,Selected Sound,STEREO 104
+discogs:release:2726489#label:0,discogs:release:2726489,discogs:label:32541,Discogs,No Colours Records,NC 096
+discogs:release:2766009#label:0,discogs:release:2766009,discogs:label:57483,Discogs,Aentitainment,AENT.013
+discogs:release:2780628#label:0,discogs:release:2780628,discogs:label:87047,Discogs,Zong,2770 020
+discogs:release:2899523#label:0,discogs:release:2899523,discogs:label:51682,Discogs,SR International,42 791
+discogs:release:2970233#label:0,discogs:release:2970233,discogs:label:69495,Discogs,Beniihana Records,BHR026
+discogs:release:3033814#label:0,discogs:release:3033814,discogs:label:201630,Discogs,Babiczstyle,BABICZSTYLE003
+discogs:release:3041814#label:0,discogs:release:3041814,discogs:label:54908,Discogs,Electrola,SME 81 100
+discogs:release:3041814#label:1,discogs:release:3041814,discogs:label:165007,Discogs,Die Stimme Seines Herrn,SME 81 100
+discogs:release:3128911#label:0,discogs:release:3128911,discogs:label:5410,Discogs,Ariola,211 755
+discogs:release:3345800#label:0,discogs:release:3345800,discogs:label:1866,Discogs,Columbia,1 C 006-45 738
+discogs:release:3345800#label:1,discogs:release:3345800,discogs:label:917,Discogs,EMI Electrola,1 C 006-45 738
+discogs:release:3525729#label:0,discogs:release:3525729,discogs:label:5320,Discogs,Decca,LXT 5198
+discogs:release:3579618#label:0,discogs:release:3579618,discogs:label:34842,Discogs,Scumfuck,SM 01
+discogs:release:3628358#label:0,discogs:release:3628358,discogs:label:4906,Discogs,Shogun Records,Shogun 21
+discogs:release:3636470#label:0,discogs:release:3636470,discogs:label:46332,Discogs,Connaisseur Recordings,cns049-6
+discogs:release:3644568#label:0,discogs:release:3644568,discogs:label:51167,Discogs,Rough Trade,ROUGH 151
+discogs:release:3696030#label:0,discogs:release:3696030,discogs:label:162885,Discogs,Sweatshop,SWSH011
+discogs:release:3707282#label:0,discogs:release:3707282,discogs:label:65067,Discogs,Tempo (2),890
+discogs:release:3744611#label:0,discogs:release:3744611,discogs:label:207664,Discogs,Strength Thru Oi! Records,none
+discogs:release:3745983#label:0,discogs:release:3745983,discogs:label:115401,Discogs,High Roller Records,HRR 233
+discogs:release:3772367#label:0,discogs:release:3772367,discogs:label:424645,Discogs,Splendid (2),none
+discogs:release:3782390#label:0,discogs:release:3782390,discogs:label:71234,Discogs,Intercord,28 503-1 U
+discogs:release:3795020#label:0,discogs:release:3795020,discogs:label:228551,Discogs,Grand Canyon,35002
+discogs:release:3905710#label:0,discogs:release:3905710,discogs:label:3072,Discogs,CBS,4166
+discogs:release:3921131#label:0,discogs:release:3921131,discogs:label:63884,Discogs,Big Mouth,6.12 632
+discogs:release:3921131#label:1,discogs:release:3921131,discogs:label:63884,Discogs,Big Mouth,6.12632 AC
+discogs:release:4094921#label:0,discogs:release:4094921,discogs:label:175439,Discogs,Truemmer Pogo,TrP 026
+discogs:release:4094921#label:1,discogs:release:4094921,discogs:label:200921,Discogs,Boelzcore Music,none
+discogs:release:4094921#label:2,discogs:release:4094921,discogs:label:571957,Discogs,Doomed To Extinction Records (2),none
+discogs:release:4105931#label:0,discogs:release:4105931,discogs:label:904,Discogs,A&M Records,10 881 AT
+discogs:release:4112932#label:0,discogs:release:4112932,discogs:label:89473,Discogs,RCA Victor Red Seal,LM-2346-C
+discogs:release:4114259#label:0,discogs:release:4114259,discogs:label:46968,Discogs,Bertelsmann Schallplattenring,51 147
+discogs:release:4163369#label:0,discogs:release:4163369,discogs:label:81216,Discogs,Fusion (3),8005
+discogs:release:4167635#label:0,discogs:release:4167635,discogs:label:195084,Discogs,Mutual Musik,MUTUAL03
+discogs:release:4307250#label:0,discogs:release:4307250,discogs:label:260282,Discogs,Ton liebt Klang, TLK016
+discogs:release:4362102#label:0,discogs:release:4362102,discogs:label:912,Discogs,Dos Or Die Recordings,DOS 002
+discogs:release:4532658#label:0,discogs:release:4532658,discogs:label:1005,Discogs,Epic,5-10473
+discogs:release:4532658#label:1,discogs:release:4532658,discogs:label:1005,Discogs,Epic,5-10 473
+discogs:release:4646839#label:0,discogs:release:4646839,discogs:label:113640,Discogs,Orfeo (2),S 058 831 A
+discogs:release:4787490#label:0,discogs:release:4787490,discogs:label:1866,Discogs,Columbia,C 48 045
+discogs:release:4995522#label:0,discogs:release:4995522,discogs:label:62399,Discogs,AFU Limited,AFULTD.42
+discogs:release:5008398#label:0,discogs:release:5008398,discogs:label:26126,Discogs,EMI,1C 2LP 186-7 93847 1
+discogs:release:5109465#label:0,discogs:release:5109465,discogs:label:33651,Discogs,L+R Records,LR 42.039
+discogs:release:5238953#label:0,discogs:release:5238953,discogs:label:1110790,Discogs,RCA Extra,PL 28314
+discogs:release:5323912#label:0,discogs:release:5323912,discogs:label:5410,Discogs,Ariola,89 253
+discogs:release:5359678#label:0,discogs:release:5359678,discogs:label:1818,Discogs,Not On Label,none
+discogs:release:5505237#label:0,discogs:release:5505237,discogs:label:15402,Discogs,Magic Vinyl,MV006
+discogs:release:5513824#label:0,discogs:release:5513824,discogs:label:5041,Discogs,Verve Records,2009 022
+discogs:release:5559440#label:0,discogs:release:5559440,discogs:label:89289,Discogs,Archiv Produktion,198 166 SAPM
+discogs:release:5565301#label:0,discogs:release:5565301,discogs:label:5115,Discogs,Paisley Park,928 705-7
+discogs:release:5600502#label:0,discogs:release:5600502,discogs:label:11358,Discogs,RCA Victor,PPBO-4063
+discogs:release:5600502#label:1,discogs:release:5600502,discogs:label:11358,Discogs,RCA Victor,26.11 258
+discogs:release:5600502#label:2,discogs:release:5600502,discogs:label:895,Discogs,RCA,PPBO - 4063
+discogs:release:5600502#label:3,discogs:release:5600502,discogs:label:895,Discogs,RCA,26.11258
+discogs:release:5644792#label:0,discogs:release:5644792,discogs:label:1866,Discogs,Columbia,C 40 316
+discogs:release:5644792#label:1,discogs:release:5644792,discogs:label:1866,Discogs,Columbia,SEBW 3801
+discogs:release:5746312#label:0,discogs:release:5746312,discogs:label:3072,Discogs,CBS,S 1083
+discogs:release:5874043#label:0,discogs:release:5874043,discogs:label:1610,Discogs,Polydor,2459 342
+discogs:release:6020017#label:0,discogs:release:6020017,discogs:label:3551,Discogs,Secret Service Records,DY-002
+discogs:release:6176400#label:0,discogs:release:6176400,discogs:label:5320,Discogs,Decca,6.42789
+discogs:release:6180359#label:0,discogs:release:6180359,discogs:label:2928,Discogs,Hansa,17 420 AT
+discogs:release:6316639#label:0,discogs:release:6316639,discogs:label:764424,Discogs,Regenbogenpinguin,none
+discogs:release:6399939#label:0,discogs:release:6399939,discogs:label:242612,Discogs,Europa Jugend,115 713.2
+discogs:release:6602591#label:0,discogs:release:6602591,discogs:label:77423,Discogs,Smallville Records,SMALLVILLE 40
+discogs:release:6639390#label:0,discogs:release:6639390,discogs:label:63884,Discogs,Big Mouth,6.14070
+discogs:release:6648920#label:0,discogs:release:6648920,discogs:label:1610,Discogs,Polydor,2042 154
+discogs:release:6721840#label:0,discogs:release:6721840,discogs:label:31572,Discogs,Capricorn Records,2429 170
+discogs:release:6791528#label:0,discogs:release:6791528,discogs:label:45118,Discogs,Mojuba,mojuba jouem 4
+discogs:release:6945784#label:0,discogs:release:6945784,discogs:label:1866,Discogs,Columbia,SMC 74419
+discogs:release:6945784#label:1,discogs:release:6945784,discogs:label:1866,Discogs,Columbia,SMC 74 419
+discogs:release:6993656#label:0,discogs:release:6993656,discogs:label:1610,Discogs,Polydor,2041 363
+discogs:release:7306884#label:0,discogs:release:7306884,discogs:label:5870,Discogs,Metronome,0030.365
+discogs:release:7356293#label:0,discogs:release:7356293,discogs:label:131552,Discogs,Musica Viva,MV 30-1069
+discogs:release:7508950#label:0,discogs:release:7508950,discogs:label:12534,Discogs,Strand,6. 12769
+discogs:release:7524803#label:0,discogs:release:7524803,discogs:label:895,Discogs,RCA,LPM-2648
+discogs:release:7524803#label:1,discogs:release:7524803,discogs:label:895,Discogs,RCA,LPM 2648
+discogs:release:7545575#label:0,discogs:release:7545575,discogs:label:40536,Discogs,Europa,74321 66234 1
+discogs:release:7713683#label:0,discogs:release:7713683,discogs:label:500853,Discogs,Spirit Of The Streets Records,SOTS162-1
+discogs:release:7735042#label:0,discogs:release:7735042,discogs:label:34248,Discogs,Telefunken,UV 184
+discogs:release:7736590#label:0,discogs:release:7736590,discogs:label:2564,Discogs,Harvest,1C 064-96 918
+discogs:release:7814098#label:0,discogs:release:7814098,discogs:label:654,Discogs,Capitol Records,134 EVC 85 061/62
+discogs:release:7828475#label:0,discogs:release:7828475,discogs:label:44301,Discogs,Concert Hall,V-527
+discogs:release:7848505#label:0,discogs:release:7848505,discogs:label:145893,Discogs,Shaker Plates,SHPL019
+discogs:release:7859022#label:0,discogs:release:7859022,discogs:label:260,Discogs,Kanzleramt,KA64
+discogs:release:8173718#label:0,discogs:release:8173718,discogs:label:1818,Discogs,Not On Label,RW 1
+discogs:release:8210667#label:0,discogs:release:8210667,discogs:label:46968,Discogs,Bertelsmann Schallplattenring,56 104
+discogs:release:8263910#label:0,discogs:release:8263910,discogs:label:5320,Discogs,Decca,TXS 101
+discogs:release:8277849#label:0,discogs:release:8277849,discogs:label:984999,Discogs,Funksitzung,none
+discogs:release:8329861#label:0,discogs:release:8329861,discogs:label:917,Discogs,EMI Electrola,1 C 063-02 485
+discogs:release:8428876#label:0,discogs:release:8428876,discogs:label:40536,Discogs,Europa,111 576.6
+discogs:release:8613675#label:0,discogs:release:8613675,discogs:label:109853,Discogs,Türküola,7438
+discogs:release:9061395#label:0,discogs:release:9061395,discogs:label:1610,Discogs,Polydor,249 161
+discogs:release:9061395#label:1,discogs:release:9061395,discogs:label:65224,Discogs,Stern Musik,249 161
+discogs:release:9348449#label:0,discogs:release:9348449,discogs:label:177356,Discogs,Schall Und Ton In Der Medizin,Rheuma 1
+discogs:release:9348449#label:1,discogs:release:9348449,discogs:label:177355,Discogs,J. F. Lehmanns Verlag,Rheuma 1
+discogs:release:9506215#label:0,discogs:release:9506215,discogs:label:182313,Discogs,Opera,4340
+discogs:release:9514809#label:0,discogs:release:9514809,discogs:label:1866,Discogs,Columbia,88985362921
+discogs:release:9514809#label:1,discogs:release:9514809,discogs:label:25487,Discogs,Sony Music,88985362921
+discogs:release:9553617#label:0,discogs:release:9553617,discogs:label:513173,Discogs,BerlinBeat Records,1065005BBT
+discogs:release:9707624#label:0,discogs:release:9707624,discogs:label:8921,Discogs,GTO,2099 185
+discogs:release:9720255#label:0,discogs:release:9720255,discogs:label:5870,Discogs,Metronome,MLP 15.564
+discogs:release:9729401#label:0,discogs:release:9729401,discogs:label:1610,Discogs,Polydor,59 174
+discogs:release:10068936#label:0,discogs:release:10068936,discogs:label:44915,Discogs,Christophorus,CY 75089
+discogs:release:10084769#label:0,discogs:release:10084769,discogs:label:55833,Discogs,Motorbuch Verlag,5398
+discogs:release:10084769#label:1,discogs:release:10084769,discogs:label:55833,Discogs,Motorbuch Verlag,5399
+discogs:release:10140571#label:0,discogs:release:10140571,discogs:label:39357,Discogs,Mercury,6310 502
+discogs:release:10152762#label:0,discogs:release:10152762,discogs:label:11499,Discogs,Nuclear Blast,NBCLP 3504-1
+discogs:release:10152762#label:1,discogs:release:10152762,discogs:label:13012,Discogs,Cargo Records,NBCLP 3504-1
+discogs:release:10181844#label:0,discogs:release:10181844,discogs:label:5320,Discogs,Decca,D 18 970
+discogs:release:10396462#label:0,discogs:release:10396462,discogs:label:39357,Discogs,Mercury,6310 500
+discogs:release:10469548#label:0,discogs:release:10469548,discogs:label:16560,Discogs,Element 106 Recording,Elent 03
+discogs:release:10774783#label:0,discogs:release:10774783,discogs:label:34068,Discogs,Grand Hotel Van Cleef,none
+discogs:release:10774783#label:1,discogs:release:10774783,discogs:label:455529,Discogs,Solitary Records,none
+discogs:release:11091508#label:0,discogs:release:11091508,discogs:label:1074546,Discogs,Techno Vinyls Records,TVR032
+discogs:release:11249443#label:0,discogs:release:11249443,discogs:label:5320,Discogs,Decca,LXT 6117
+discogs:release:11310800#label:0,discogs:release:11310800,discogs:label:319832,Discogs,Milupa,SHOL2724
+discogs:release:11387691#label:0,discogs:release:11387691,discogs:label:76829,Discogs,ECHO (3),ECHO 1000
+discogs:release:11550387#label:0,discogs:release:11550387,discogs:label:54908,Discogs,Electrola,E 41 131
+discogs:release:11550387#label:1,discogs:release:11550387,discogs:label:54908,Discogs,Electrola,7 EGW 8597
+discogs:release:11558092#label:0,discogs:release:11558092,discogs:label:118,Discogs,Talkin' Loud,868 359-1 
+discogs:release:11617588#label:0,discogs:release:11617588,discogs:label:34248,Discogs,Telefunken,SUV 1004
+discogs:release:11727523#label:0,discogs:release:11727523,discogs:label:21163,Discogs,Kapp Records,10 018 AT
+discogs:release:11890119#label:0,discogs:release:11890119,discogs:label:34044,Discogs,RCA Camden,CAL 741
+discogs:release:11943495#label:0,discogs:release:11943495,discogs:label:640877,Discogs,Love On The Rocks,LOTR017
+discogs:release:12073016#label:0,discogs:release:12073016,discogs:label:13288,Discogs,Figure,FIGURELP02
+discogs:release:12073016#label:1,discogs:release:12073016,discogs:label:13288,Discogs,Figure,LP02
+discogs:release:12196952#label:0,discogs:release:12196952,discogs:label:469103,Discogs,Parade (8),45-S-1009
+discogs:release:12725691#label:0,discogs:release:12725691,discogs:label:197920,Discogs,Karthago Records,KR083 LP
+discogs:release:12851230#label:0,discogs:release:12851230,discogs:label:1060,Discogs,London Records,HA-D 13
+discogs:release:12859972#label:0,discogs:release:12859972,discogs:label:1026622,Discogs,Diabolic Might Records,D.M.R.028
+discogs:release:12996855#label:0,discogs:release:12996855,discogs:label:14879,Discogs,Pooledmusic,pld-039
+discogs:release:13016403#label:0,discogs:release:13016403,discogs:label:34248,Discogs,Telefunken,U 45 691
+discogs:release:13198631#label:0,discogs:release:13198631,discogs:label:157,Discogs,Reprise Records,REP 54 018
+discogs:release:13274933#label:0,discogs:release:13274933,discogs:label:44346,Discogs,Barnaby Records,BLPS 19213
+discogs:release:13349553#label:0,discogs:release:13349553,discogs:label:34248,Discogs,Telefunken,U 55 887
+discogs:release:13359061#label:0,discogs:release:13359061,discogs:label:860730,Discogs,ACT (4),ACT 9875-1
+discogs:release:13458037#label:0,discogs:release:13458037,discogs:label:715,Discogs,Kompakt,KOMPAKT 398
+discogs:release:13458037#label:1,discogs:release:13458037,discogs:label:715,Discogs,Kompakt,KOMPAKT 398 LIM
+discogs:release:13472155#label:0,discogs:release:13472155,discogs:label:79947,Discogs,Four Roses Recordings,15233
+discogs:release:13890749#label:0,discogs:release:13890749,discogs:label:709840,Discogs,Getting Out Our Dreams (2),002
+discogs:release:13963978#label:0,discogs:release:13963978,discogs:label:24665,Discogs,Tramp Records,TR-268
+discogs:release:14262372#label:0,discogs:release:14262372,discogs:label:603498,Discogs,Frohe Botschaft Im Lied,65 044
+discogs:release:14403388#label:0,discogs:release:14403388,discogs:label:75934,Discogs,Dimmer,dimmer010
+discogs:release:14414322#label:0,discogs:release:14414322,discogs:label:39233,Discogs,Bella Musica,BM-S 124
+discogs:release:14445488#label:0,discogs:release:14445488,discogs:label:3185447,Discogs,Not On Label (One On One (5) Self-released),none
+discogs:release:14475258#label:0,discogs:release:14475258,discogs:label:6800,Discogs,Bellaphon,BJS 4047
+discogs:release:14514924#label:0,discogs:release:14514924,discogs:label:1725089,Discogs,Tschiep Production,none
+discogs:release:14583652#label:0,discogs:release:14583652,discogs:label:7703,Discogs,Deutsche Grammophon,2562 071
+discogs:release:14606969#label:0,discogs:release:14606969,discogs:label:104892,Discogs,KB Records,kbr-141-LP
+discogs:release:14650023#label:0,discogs:release:14650023,discogs:label:297128,Discogs,Dead Serious Recordings (2),DS.715.1
+discogs:release:14771917#label:0,discogs:release:14771917,discogs:label:1031769,Discogs,MICRA,MOP004
+discogs:release:14858758#label:0,discogs:release:14858758,discogs:label:71234,Discogs,Intercord,INT 180.054
+discogs:release:15381394#label:0,discogs:release:15381394,discogs:label:1818,Discogs,Not On Label,40 368
+discogs:release:15519906#label:0,discogs:release:15519906,discogs:label:45737,Discogs,Tobacco Road,B / 2641
+discogs:release:15528740#label:0,discogs:release:15528740,discogs:label:115401,Discogs,High Roller Records,HRR 193
+discogs:release:15538292#label:0,discogs:release:15538292,discogs:label:1610,Discogs,Polydor,54028
+discogs:release:15738937#label:0,discogs:release:15738937,discogs:label:1642321,Discogs,Thirty Something Records,Thirty 010
+discogs:release:16943121#label:0,discogs:release:16943121,discogs:label:337941,Discogs,Prism Leisure Corporation,IHLP 12
+discogs:release:17177203#label:0,discogs:release:17177203,discogs:label:117458,Discogs,Young Blood International,DL 25639
+discogs:release:17177203#label:1,discogs:release:17177203,discogs:label:117458,Discogs,Young Blood International,DL 25 639
+discogs:release:18239596#label:0,discogs:release:18239596,discogs:label:110385,Discogs,Hansa International,204 067
+discogs:release:18239596#label:1,discogs:release:18239596,discogs:label:110385,Discogs,Hansa International,204 067-320
+discogs:release:18697159#label:0,discogs:release:18697159,discogs:label:895,Discogs,RCA,PL 28375
+discogs:release:18697159#label:1,discogs:release:18697159,discogs:label:11358,Discogs,RCA Victor,PL 28375
+discogs:release:20245123#label:0,discogs:release:20245123,discogs:label:2400145,Discogs,RMS Audio,RMS IBS-LP
+discogs:release:20724886#label:0,discogs:release:20724886,discogs:label:1924153,Discogs,mental concept,me888con
+discogs:release:20841457#label:0,discogs:release:20841457,discogs:label:2468062,Discogs,Sucking Macabre,SLMD001
+discogs:release:21229744#label:0,discogs:release:21229744,discogs:label:7704,Discogs,Philips,6305 193
+discogs:release:21260227#label:0,discogs:release:21260227,discogs:label:136058,Discogs,Catweezle Records,CW 001
+discogs:release:22267207#label:0,discogs:release:22267207,discogs:label:1018951,Discogs,falling apart,fa014
+discogs:release:22675121#label:0,discogs:release:22675121,discogs:label:35018,Discogs,Safari Records,821 452-1
+discogs:release:22675121#label:1,discogs:release:22675121,discogs:label:5870,Discogs,Metronome,821 452-1 ME
+discogs:release:22922990#label:0,discogs:release:22922990,discogs:label:33149,Discogs,Noise International,N 0117-1
+discogs:release:23296400#label:0,discogs:release:23296400,discogs:label:1531274,Discogs,Not On Label (I Am The Fly Self-released),none
+discogs:release:23330033#label:0,discogs:release:23330033,discogs:label:98451,Discogs,No Balls Records,NBR 2-2021
+discogs:release:23446523#label:0,discogs:release:23446523,discogs:label:2784554,Discogs,Gasolio Dubplate Series,GDSDUB01
+discogs:release:23480198#label:0,discogs:release:23480198,discogs:label:7703,Discogs,Deutsche Grammophon,2531 305
+discogs:release:24560246#label:0,discogs:release:24560246,discogs:label:5320,Discogs,Decca,D 29 111
+discogs:release:25517602#label:0,discogs:release:25517602,discogs:label:43294,Discogs,Apache (2),240 295-1
+discogs:release:26106610#label:0,discogs:release:26106610,discogs:label:91608,Discogs,Major Label (2),none
+discogs:release:26106610#label:1,discogs:release:26106610,discogs:label:1478677,Discogs,Edition Iron Curtain Radio,ICR 004
+discogs:release:26460401#label:0,discogs:release:26460401,discogs:label:65218,Discogs,Cornet Special,16038
+discogs:release:26919389#label:0,discogs:release:26919389,discogs:label:54908,Discogs,Electrola,06024 4870175
+discogs:release:27222684#label:0,discogs:release:27222684,discogs:label:13574,Discogs,KM-Musik,T.O. 112
+discogs:release:27507621#label:0,discogs:release:27507621,discogs:label:1528486,Discogs,D-Music (2),D 5
+discogs:release:27799296#label:0,discogs:release:27799296,discogs:label:1348693,Discogs,Psychobilly Earthquake,none
+discogs:release:27810099#label:0,discogs:release:27810099,discogs:label:3350634,Discogs,Not On Label (Das Format Self-Released),none
+discogs:release:28646119#label:0,discogs:release:28646119,discogs:label:5870,Discogs,Metronome,M 25477
+discogs:release:28964161#label:0,discogs:release:28964161,discogs:label:1866,Discogs,Columbia,1 C 006-10 721 
+discogs:release:28977697#label:0,discogs:release:28977697,discogs:label:38732,Discogs,Northern Silence Productions,NSP 269
+discogs:release:29779246#label:0,discogs:release:29779246,discogs:label:2928,Discogs,Hansa,18 316 AU
+discogs:release:29944351#label:0,discogs:release:29944351,discogs:label:7703,Discogs,Deutsche Grammophon,SLPM 139 435/36
+discogs:release:30366269#label:0,discogs:release:30366269,discogs:label:118976,Discogs,Nachtstrom Schallplatten,NST181
+discogs:release:30969655#label:0,discogs:release:30969655,discogs:label:1866,Discogs,Columbia,LWX 349
+discogs:release:30969655#label:1,discogs:release:30969655,discogs:label:1866,Discogs,Columbia,LWX 350
+discogs:release:30969655#label:2,discogs:release:30969655,discogs:label:1866,Discogs,Columbia,LWX 351
+discogs:release:30969655#label:3,discogs:release:30969655,discogs:label:1866,Discogs,Columbia,LWX 352
+discogs:release:31006144#label:0,discogs:release:31006144,discogs:label:35206,Discogs,Iron Bonehead Productions,IBP607
+discogs:release:31244101#label:0,discogs:release:31244101,discogs:label:917,Discogs,EMI Electrola,1 C 065-02 579
+discogs:release:31732514#label:0,discogs:release:31732514,discogs:label:106610,Discogs,Toccata,FSM 53 635
+discogs:release:32168010#label:0,discogs:release:32168010,discogs:label:453296,Discogs,Mutant Rock Records,2927441MNT
+discogs:release:33352004#label:0,discogs:release:33352004,discogs:label:165676,Discogs,Pelagic Records,PEL 277-V
+discogs:release:33956094#label:0,discogs:release:33956094,discogs:label:4114212,Discogs,In The Mood For Space,ITMFS-001
+discogs:release:34012566#label:0,discogs:release:34012566,discogs:label:1922003,Discogs,Home Again,HOMEAGAIN005
+discogs:release:34453360#label:0,discogs:release:34453360,discogs:label:34534,Discogs,Lava Records,LV 84030 S
+discogs:release:34453360#label:1,discogs:release:34453360,discogs:label:34534,Discogs,Lava Records,84.030 S
+discogs:release:35956339#label:0,discogs:release:35956339,discogs:label:2564,Discogs,Harvest,1 C 064-96 918
+discogs:release:35962144#label:0,discogs:release:35962144,discogs:label:1363179,Discogs,Not On Label (The Alan Parsons Project),none
+discogs:release:37890891#label:0,discogs:release:37890891,discogs:label:1818,Discogs,Not On Label,none
+discogs:release:37902120#label:0,discogs:release:37902120,discogs:label:4308973,Discogs,PATENT,PATENT003
+discogs:release:2695140#label:0,discogs:release:2695140,discogs:label:26126,Discogs,EMI,0777 7 81174 1 4
+discogs:release:3103917#label:0,discogs:release:3103917,discogs:label:1610,Discogs,Polydor,839728-1
+discogs:release:3143379#label:0,discogs:release:3143379,discogs:label:40396,Discogs,WEA,903 177247-1
+discogs:release:3191348#label:0,discogs:release:3191348,discogs:label:33930,Discogs,Odeon,DSOG 3464
+discogs:release:4487413#label:0,discogs:release:4487413,discogs:label:5320,Discogs,Decca,45-GD 5168
+discogs:release:4498269#label:0,discogs:release:4498269,discogs:label:5811,Discogs,RSO,2090 205
+discogs:release:4959088#label:0,discogs:release:4959088,discogs:label:1610,Discogs,Polydor,2310 556
+discogs:release:4959088#label:1,discogs:release:4959088,discogs:label:1610,Discogs,Polydor,2344 069
+discogs:release:5921921#label:0,discogs:release:5921921,discogs:label:1610,Discogs,Polydor,833 691-1
+discogs:release:6475665#label:0,discogs:release:6475665,discogs:label:1866,Discogs,Columbia,2J 064-70141
+discogs:release:6523710#label:0,discogs:release:6523710,discogs:label:265050,Discogs,Fabrika Records,FP016
+discogs:release:6592179#label:0,discogs:release:6592179,discogs:label:105064,Discogs,Pan-Vox (2),PAN 7513
+discogs:release:6612293#label:0,discogs:release:6612293,discogs:label:1060,Discogs,London Records,849063
+discogs:release:7622866#label:0,discogs:release:7622866,discogs:label:39357,Discogs,Mercury,MERL 37
+discogs:release:7622866#label:1,discogs:release:7622866,discogs:label:19050,Discogs,Phonogram,818 365-1
+discogs:release:7691466#label:0,discogs:release:7691466,discogs:label:105064,Discogs,Pan-Vox (2),X33 SPV 10232
+discogs:release:7691466#label:1,discogs:release:7691466,discogs:label:105064,Discogs,Pan-Vox (2),X33SPV 10232
+discogs:release:10631819#label:0,discogs:release:10631819,discogs:label:16470,Discogs,Music Box International,MBI 10428
+discogs:release:11031494#label:0,discogs:release:11031494,discogs:label:835762,Discogs,Rythmophone,ΡΥ 19
+discogs:release:11158549#label:0,discogs:release:11158549,discogs:label:261551,Discogs,Vasipap,VAS 425
+discogs:release:12028662#label:0,discogs:release:12028662,discogs:label:750,Discogs,Virgin,VG 50187
+discogs:release:12028662#label:1,discogs:release:12028662,discogs:label:51167,Discogs,Rough Trade,VG 50187
+discogs:release:12028662#label:2,discogs:release:12028662,discogs:label:750,Discogs,Virgin,VG-50187
+discogs:release:12428627#label:0,discogs:release:12428627,discogs:label:902,Discogs,10 Records,VG 2014 Z
+discogs:release:12428627#label:1,discogs:release:12428627,discogs:label:902,Discogs,10 Records,062-VG 2014 Z
+discogs:release:12428627#label:2,discogs:release:12428627,discogs:label:750,Discogs,Virgin,062-VG 2014 Z
+discogs:release:12443378#label:0,discogs:release:12443378,discogs:label:11358,Discogs,RCA Victor,48g 2731
+discogs:release:12701172#label:0,discogs:release:12701172,discogs:label:16470,Discogs,Music Box International,LP 10677/8
+discogs:release:13104981#label:0,discogs:release:13104981,discogs:label:1610,Discogs,Polydor,NHH 54 931
+discogs:release:14951012#label:0,discogs:release:14951012,discogs:label:73677,Discogs,Lyra,LS 1093
+discogs:release:14990381#label:0,discogs:release:14990381,discogs:label:37150,Discogs,His Master's Voice,7PG 2685
+discogs:release:15000145#label:0,discogs:release:15000145,discogs:label:64352,Discogs,Music-Box,MB 495
+discogs:release:15193960#label:0,discogs:release:15193960,discogs:label:2294,Discogs,Parlophone,GDSP 3043
+discogs:release:15758912#label:0,discogs:release:15758912,discogs:label:135467,Discogs,Not On Label (The Sisters Of Mercy),SOM
+discogs:release:17127060#label:0,discogs:release:17127060,discogs:label:1780179,Discogs,Jeffrey Records (3),none
+discogs:release:24934550#label:0,discogs:release:24934550,discogs:label:40396,Discogs,WEA,254291-1
+discogs:release:25159162#label:0,discogs:release:25159162,discogs:label:1731226,Discogs,His Wounds,NAIL053
+discogs:release:27316413#label:0,discogs:release:27316413,discogs:label:192788,Discogs,Fidelity (2),7432
+discogs:release:33813513#label:0,discogs:release:33813513,discogs:label:7704,Discogs,Philips,PH880619-7
+discogs:release:3123961#label:0,discogs:release:3123961,discogs:label:47701,Discogs,Start (2),SLPM 17960
+discogs:release:5211315#label:0,discogs:release:5211315,discogs:label:57574,Discogs,Qualiton,HLPX 137
+discogs:release:5211315#label:1,discogs:release:5211315,discogs:label:57574,Discogs,Qualiton,HLP.137
+discogs:release:2354146#label:0,discogs:release:2354146,discogs:label:204519,Discogs,Snap (2),SN 42
+discogs:release:3119547#label:0,discogs:release:3119547,discogs:label:11716,Discogs,Pye Records,7N.17685
+discogs:release:3562254#label:0,discogs:release:3562254,discogs:label:101282,Discogs,The Firstborn Is Dead Recordings,none
+discogs:release:3562254#label:1,discogs:release:3562254,discogs:label:157552,Discogs,Psycho Sound Records,none
+discogs:release:5919399#label:0,discogs:release:5919399,discogs:label:55813,Discogs,Solid Records (4),ROK 738
+discogs:release:5973702#label:0,discogs:release:5973702,discogs:label:202633,Discogs,Solo (7),SOLO.147
+discogs:release:8613797#label:0,discogs:release:8613797,discogs:label:350414,Discogs,Gael-Linn,CEF 041
+discogs:release:8613797#label:1,discogs:release:8613797,discogs:label:350414,Discogs,Gael-Linn,CEF.041
+discogs:release:9215184#label:0,discogs:release:9215184,discogs:label:7704,Discogs,Philips,"9102,006"
+discogs:release:10223938#label:0,discogs:release:10223938,discogs:label:39357,Discogs,Mercury,6008 010
+discogs:release:10237792#label:0,discogs:release:10237792,discogs:label:39357,Discogs,Mercury,6008 022
+discogs:release:10249625#label:0,discogs:release:10249625,discogs:label:39357,Discogs,Mercury,6008 025
+discogs:release:10286989#label:0,discogs:release:10286989,discogs:label:39357,Discogs,Mercury,TEN 10
+discogs:release:13464569#label:0,discogs:release:13464569,discogs:label:224019,Discogs,Round Tower Music,RTMS 19
+discogs:release:14109897#label:0,discogs:release:14109897,discogs:label:1178608,Discogs,Black Bones,Blackbones006
+discogs:release:14116975#label:0,discogs:release:14116975,discogs:label:161109,Discogs,Dolphin Records (6),DOS 37
+discogs:release:15439076#label:0,discogs:release:15439076,discogs:label:54438,Discogs,Invictus Productions,IP090
+discogs:release:16196590#label:0,discogs:release:16196590,discogs:label:405940,Discogs,Cuchulainn Records,CCH.011
+discogs:release:31161767#label:0,discogs:release:31161767,discogs:label:4898,Discogs,United Artists Records,UP(I) 1033
+discogs:release:3393#label:0,discogs:release:3393,discogs:label:937,Discogs,ACV,ACVDP 014
+discogs:release:5627#label:0,discogs:release:5627,discogs:label:2664,Discogs,UMM,UMM 224 PR
+discogs:release:12060#label:0,discogs:release:12060,discogs:label:24826,Discogs,Heartbeat,HB 044
+discogs:release:13305#label:0,discogs:release:13305,discogs:label:937,Discogs,ACV,ACVDP010
+discogs:release:14162#label:0,discogs:release:14162,discogs:label:2664,Discogs,UMM,UMM 201
+discogs:release:15534#label:0,discogs:release:15534,discogs:label:3093,Discogs,Kromode Records,KRM 04
+discogs:release:19502#label:0,discogs:release:19502,discogs:label:3656,Discogs,Muzic Without Control Records,MWC 017
+discogs:release:23983#label:0,discogs:release:23983,discogs:label:3093,Discogs,Kromode Records,KRM 01
+discogs:release:23984#label:0,discogs:release:23984,discogs:label:3093,Discogs,Kromode Records,KRM 02
+discogs:release:23986#label:0,discogs:release:23986,discogs:label:3093,Discogs,Kromode Records,KRM 05
+discogs:release:113457#label:0,discogs:release:113457,discogs:label:4690,Discogs,D-Boy Black Label,DB 066
+discogs:release:134349#label:0,discogs:release:134349,discogs:label:1842,Discogs,D:vision Records,DVDM 318
+discogs:release:222542#label:0,discogs:release:222542,discogs:label:18400,Discogs,Sounds Good,GOOD 67
+discogs:release:366978#label:0,discogs:release:366978,discogs:label:19976,Discogs,Lombardoni Publishings,LMB 029
+discogs:release:427985#label:0,discogs:release:427985,discogs:label:1201,Discogs,Bustin' Loose Recordings,BL053
+discogs:release:480389#label:0,discogs:release:480389,discogs:label:19979,Discogs,Jumbo Records,JU 12020
+discogs:release:509779#label:0,discogs:release:509779,discogs:label:23175,Discogs,CGD,RGH 20743
+discogs:release:599520#label:0,discogs:release:599520,discogs:label:5704,Discogs,Time Records,TRD 1189
+discogs:release:612072#label:0,discogs:release:612072,discogs:label:22062,Discogs,Mantra Smiles,MTR2236
+discogs:release:761354#label:0,discogs:release:761354,discogs:label:7142,Discogs,Temposphere,TSPH 0601
+discogs:release:950945#label:0,discogs:release:950945,discogs:label:13728,Discogs,Flea Records,FL 8466
+discogs:release:1052420#label:0,discogs:release:1052420,discogs:label:78649,Discogs,Downtown Base,DTR-B1150
+discogs:release:1149928#label:0,discogs:release:1149928,discogs:label:30835,Discogs,Black Saint,BSR 0086
+discogs:release:1293014#label:0,discogs:release:1293014,discogs:label:40454,Discogs,Rush Recordings,RUSH006
+discogs:release:1342821#label:0,discogs:release:1342821,discogs:label:681,Discogs,Atlantic,W 50338
+discogs:release:1386603#label:0,discogs:release:1386603,discogs:label:47203,Discogs,Mystika Records,GNM018
+discogs:release:1540052#label:0,discogs:release:1540052,discogs:label:17409,Discogs,RA - RE Productions,RA.RE 08792
+discogs:release:1926568#label:0,discogs:release:1926568,discogs:label:55184,Discogs,Joker (2),SM 3969
+discogs:release:1932486#label:0,discogs:release:1932486,discogs:label:8377,Discogs,Island Records,WIP 26762
+discogs:release:2009899#label:0,discogs:release:2009899,discogs:label:2466,Discogs,Flying Records,FLY 075
+discogs:release:2043934#label:0,discogs:release:2043934,discogs:label:1818,Discogs,Not On Label,BK 314
+discogs:release:2146453#label:0,discogs:release:2146453,discogs:label:89392,Discogs,MPL (2),3C 006-97683
+discogs:release:2272913#label:0,discogs:release:2272913,discogs:label:191993,Discogs,Istituto Internazionale Del Disco,SIL 4071
+discogs:release:2343803#label:0,discogs:release:2343803,discogs:label:2472,Discogs,Ocean Trax,OCN 053
+discogs:release:2365413#label:0,discogs:release:2365413,discogs:label:89621,Discogs,Five,FM 13047
+discogs:release:2480071#label:0,discogs:release:2480071,discogs:label:39413,Discogs,Circa,CIRCA 9
+discogs:release:2740445#label:0,discogs:release:2740445,discogs:label:3072,Discogs,CBS,S 70042
+discogs:release:2750941#label:0,discogs:release:2750941,discogs:label:186626,Discogs,Casual Records (3),CSL-03
+discogs:release:2769229#label:0,discogs:release:2769229,discogs:label:91009,Discogs,Pausa Records,PR 7160
+discogs:release:2789284#label:0,discogs:release:2789284,discogs:label:145538,Discogs,Il Musichiere,N. 20096
+discogs:release:2789284#label:1,discogs:release:2789284,discogs:label:105127,Discogs,The Red Record,N. 20096
+discogs:release:3104624#label:0,discogs:release:3104624,discogs:label:750,Discogs,Virgin,VINX 16
+discogs:release:3451603#label:0,discogs:release:3451603,discogs:label:23175,Discogs,CGD,YD 646
+discogs:release:3722500#label:0,discogs:release:3722500,discogs:label:4304,Discogs,Delicious Vinyl,BRWX 121
+discogs:release:3821734#label:0,discogs:release:3821734,discogs:label:61122,Discogs,Contour,2870 341
+discogs:release:4016251#label:0,discogs:release:4016251,discogs:label:29600,Discogs,Erato,STE 70474
+discogs:release:4016251#label:1,discogs:release:4016251,discogs:label:29600,Discogs,Erato,STU 40474
+discogs:release:4098132#label:0,discogs:release:4098132,discogs:label:100387,Discogs,Bluebell Record,BB 03104
+discogs:release:4349837#label:0,discogs:release:4349837,discogs:label:33930,Discogs,Odeon,3C 054-17955
+discogs:release:4349837#label:1,discogs:release:4349837,discogs:label:33930,Discogs,Odeon,3C 054 - 17955
+discogs:release:4364324#label:0,discogs:release:4364324,discogs:label:21436,Discogs,Dejavu,DJV 2000025
+discogs:release:4509408#label:0,discogs:release:4509408,discogs:label:681,Discogs,Atlantic,K 40379
+discogs:release:4696326#label:0,discogs:release:4696326,discogs:label:39357,Discogs,Mercury,6167 202
+discogs:release:4971861#label:0,discogs:release:4971861,discogs:label:9656,Discogs,Nitelite The Club Records,CLUB 10-00
+discogs:release:5075616#label:0,discogs:release:5075616,discogs:label:211451,Discogs,Paris Texas,PARIS 93105
+discogs:release:5105129#label:0,discogs:release:5105129,discogs:label:48958,Discogs,Record Bazaar,RB 135
+discogs:release:5105129#label:1,discogs:release:5105129,discogs:label:14624,Discogs,Brunswick,RB 135
+discogs:release:5193209#label:0,discogs:release:5193209,discogs:label:8377,Discogs,Island Records,WIP 26830
+discogs:release:5313541#label:0,discogs:release:5313541,discogs:label:821,Discogs,Geffen Records,92 8111-7
+discogs:release:5516578#label:0,discogs:release:5516578,discogs:label:92870,Discogs,Hello Records,ZSEL 55420
+discogs:release:5678838#label:0,discogs:release:5678838,discogs:label:422781,Discogs,Originaldisc,OD 6
+discogs:release:6095267#label:0,discogs:release:6095267,discogs:label:70384,Discogs,La Voce Del Padrone,QCLP 12049
+discogs:release:6413693#label:0,discogs:release:6413693,discogs:label:20141,Discogs,Carosello,CI 20227
+discogs:release:6460668#label:0,discogs:release:6460668,discogs:label:895,Discogs,RCA,ALPS 11013
+discogs:release:6460668#label:1,discogs:release:6460668,discogs:label:98662,Discogs,Arc (5),ALPS 11013
+discogs:release:6460668#label:2,discogs:release:6460668,discogs:label:94677,Discogs,RCA Italiana,ALPS 11013
+discogs:release:6754191#label:0,discogs:release:6754191,discogs:label:47232,Discogs,Agipunk,AG67
+discogs:release:6819826#label:0,discogs:release:6819826,discogs:label:106882,Discogs,Italfon,SPU. 83
+discogs:release:6905001#label:0,discogs:release:6905001,discogs:label:177387,Discogs,F.O.A.D. Records,F.O.A.D. 079
+discogs:release:6911311#label:0,discogs:release:6911311,discogs:label:215516,Discogs,Gulp!,KAL 1271
+discogs:release:6911311#label:1,discogs:release:6911311,discogs:label:215516,Discogs,Gulp!,LL 1271
+discogs:release:6919715#label:0,discogs:release:6919715,discogs:label:583940,Discogs,Disco Top,H 111
+discogs:release:7273132#label:0,discogs:release:7273132,discogs:label:11838,Discogs,No Colors,NC 22567-0218/0
+discogs:release:7456069#label:0,discogs:release:7456069,discogs:label:750,Discogs,Virgin,VUST 44
+discogs:release:7496200#label:0,discogs:release:7496200,discogs:label:95924,Discogs,Vis Radio,VIS LP 2086
+discogs:release:7755871#label:0,discogs:release:7755871,discogs:label:184911,Discogs,Embassy (2),ER 8002
+discogs:release:7982118#label:0,discogs:release:7982118,discogs:label:4920,Discogs,Regal,SRQ 91
+discogs:release:8001765#label:0,discogs:release:8001765,discogs:label:71728,Discogs,Music,LPM 2091
+discogs:release:8058858#label:0,discogs:release:8058858,discogs:label:70384,Discogs,La Voce Del Padrone,C053-28915
+discogs:release:8291375#label:0,discogs:release:8291375,discogs:label:70674,Discogs,Project 3,PR/5039SD
+discogs:release:8343824#label:0,discogs:release:8343824,discogs:label:370642,Discogs,Onde Italiane,ONIT LP 010
+discogs:release:8481379#label:0,discogs:release:8481379,discogs:label:5242,Discogs,Contempo Records,C01003EP
+discogs:release:8673564#label:0,discogs:release:8673564,discogs:label:43369,Discogs,Durium,Ld AI 7975
+discogs:release:9438495#label:0,discogs:release:9438495,discogs:label:247998,Discogs,Canopo,CNP 0106
+discogs:release:9941696#label:0,discogs:release:9941696,discogs:label:297978,Discogs,Fonotil,FNT 7001
+discogs:release:9994003#label:0,discogs:release:9994003,discogs:label:895,Discogs,RCA,TPL1-1123
+discogs:release:9994003#label:1,discogs:release:9994003,discogs:label:94677,Discogs,RCA Italiana,TPL1 1123
+discogs:release:10241376#label:0,discogs:release:10241376,discogs:label:49551,Discogs,Santeria,SAN 093 LP
+discogs:release:11269819#label:0,discogs:release:11269819,discogs:label:94495,Discogs,Carisch,VCA 26098
+discogs:release:11303820#label:0,discogs:release:11303820,discogs:label:95924,Discogs,Vis Radio,VLMQN 056400
+discogs:release:11372717#label:0,discogs:release:11372717,discogs:label:643463,Discogs,Dig-It International Records,DG 1129
+discogs:release:11957808#label:0,discogs:release:11957808,discogs:label:94677,Discogs,RCA Italiana,JB PM45 3390
+discogs:release:11972865#label:0,discogs:release:11972865,discogs:label:3072,Discogs,CBS,CBS 650148 6
+discogs:release:12200380#label:0,discogs:release:12200380,discogs:label:153974,Discogs,Wep,W 72455
+discogs:release:12391117#label:0,discogs:release:12391117,discogs:label:525295,Discogs,Italian Yank,IY 10.002
+discogs:release:12612143#label:0,discogs:release:12612143,discogs:label:104520,Discogs,Italdisc,RM - 97
+discogs:release:12681872#label:0,discogs:release:12681872,discogs:label:1041209,Discogs,Parkwood Entertainment (2),BYNCE8869790824
+discogs:release:12681872#label:1,discogs:release:12681872,discogs:label:149411,Discogs,Columbia (2),BYNCE8869790824
+discogs:release:12925701#label:0,discogs:release:12925701,discogs:label:846194,Discogs,Saphir (2),SA 306
+discogs:release:13102983#label:0,discogs:release:13102983,discogs:label:249482,Discogs,Discofolk,MB. 820
+discogs:release:13264469#label:0,discogs:release:13264469,discogs:label:1818,Discogs,Not On Label,none
+discogs:release:13675429#label:0,discogs:release:13675429,discogs:label:5410,Discogs,Ariola,302 283-1
+discogs:release:13951595#label:0,discogs:release:13951595,discogs:label:1692333,Discogs,Formation Records (3),BEYHOME713
+discogs:release:14180095#label:0,discogs:release:14180095,discogs:label:11358,Discogs,RCA Victor,LPM 10135
+discogs:release:14191870#label:0,discogs:release:14191870,discogs:label:895,Discogs,RCA,19075969221
+discogs:release:14191870#label:1,discogs:release:14191870,discogs:label:25487,Discogs,Sony Music,19075969221
+discogs:release:14191870#label:2,discogs:release:14191870,discogs:label:15491,Discogs,Legacy,19075969221
+discogs:release:14367878#label:0,discogs:release:14367878,discogs:label:55662,Discogs,EMI USA,06 20 4402 7
+discogs:release:14367878#label:1,discogs:release:14367878,discogs:label:55662,Discogs,EMI USA,06 2044027
+discogs:release:14483320#label:0,discogs:release:14483320,discogs:label:3072,Discogs,CBS,S 52612
+discogs:release:14483320#label:1,discogs:release:14483320,discogs:label:3072,Discogs,CBS,52612
+discogs:release:14621188#label:0,discogs:release:14621188,discogs:label:243536,Discogs,Quadrivium (2),SCA 004-1
+discogs:release:15063416#label:0,discogs:release:15063416,discogs:label:780734,Discogs,Mecca Record (2),HF 021
+discogs:release:15122116#label:0,discogs:release:15122116,discogs:label:75860,Discogs,Parlophon,QMSP 16135
+discogs:release:15317858#label:0,discogs:release:15317858,discogs:label:140339,Discogs,Urashima,UMA 137
+discogs:release:15865273#label:0,discogs:release:15865273,discogs:label:1610,Discogs,Polydor,SLPHM/D 184183/84
+discogs:release:16391172#label:0,discogs:release:16391172,discogs:label:1001559,Discogs,G.F.C.,GFC 029/30
+discogs:release:16667922#label:0,discogs:release:16667922,discogs:label:25693,Discogs,Apple Records,3C 006 - 04751
+discogs:release:16667922#label:1,discogs:release:16667922,discogs:label:25693,Discogs,Apple Records,3 C006-04751
+discogs:release:17872858#label:0,discogs:release:17872858,discogs:label:6868,Discogs,PRG (Progressive Motion Records),PRG 7023
+discogs:release:19220950#label:0,discogs:release:19220950,discogs:label:95714,Discogs,Fonit,EP. 4068
+discogs:release:20109424#label:0,discogs:release:20109424,discogs:label:1092231,Discogs,Tuff Kong Records,TKR206
+discogs:release:20109424#label:1,discogs:release:20109424,discogs:label:1975242,Discogs,WeBuyGold,TKR206
+discogs:release:21786259#label:0,discogs:release:21786259,discogs:label:1171701,Discogs,Omega Entertainment,OA9021LP
+discogs:release:21834376#label:0,discogs:release:21834376,discogs:label:7704,Discogs,Philips,322 247 BF
+discogs:release:21950623#label:0,discogs:release:21950623,discogs:label:61479,Discogs,Somerset,SS 507
+discogs:release:21950623#label:1,discogs:release:21950623,discogs:label:100387,Discogs,Bluebell Record,SM 507
+discogs:release:22274146#label:0,discogs:release:22274146,discogs:label:25487,Discogs,Sony Music,19439922231
+discogs:release:22407193#label:0,discogs:release:22407193,discogs:label:94677,Discogs,RCA Italiana,45NSC 0062
+discogs:release:22407193#label:1,discogs:release:22407193,discogs:label:895,Discogs,RCA,45 NSC 0062
+discogs:release:22888757#label:0,discogs:release:22888757,discogs:label:434371,Discogs,Fontana Argento,6570 721
+discogs:release:23011181#label:0,discogs:release:23011181,discogs:label:146117,Discogs,Sangue Dischi,SD 019
+discogs:release:23011181#label:1,discogs:release:23011181,discogs:label:112650,Discogs,Subsound Records (2),none
+discogs:release:24895175#label:0,discogs:release:24895175,discogs:label:43369,Discogs,Durium,msA 553
+discogs:release:26961119#label:0,discogs:release:26961119,discogs:label:70384,Discogs,La Voce Del Padrone,7E MQ 161
+discogs:release:26961119#label:1,discogs:release:26961119,discogs:label:70384,Discogs,La Voce Del Padrone,7E - MQ 161
+discogs:release:27025200#label:0,discogs:release:27025200,discogs:label:70384,Discogs,La Voce Del Padrone,7E MQ 23
+discogs:release:27860544#label:0,discogs:release:27860544,discogs:label:220106,Discogs,Dusktone,DUSK076TP
+discogs:release:28351702#label:0,discogs:release:28351702,discogs:label:94677,Discogs,RCA Italiana,A10V 0012
+discogs:release:28501990#label:0,discogs:release:28501990,discogs:label:360430,Discogs,Full Time Production,FTM2023-02
+discogs:release:29706670#label:0,discogs:release:29706670,discogs:label:50372,Discogs,Cetra,EP 0540
+discogs:release:30279956#label:0,discogs:release:30279956,discogs:label:136507,Discogs,Xing,XX01
+discogs:release:30319706#label:0,discogs:release:30319706,discogs:label:11370,Discogs,Paradise Project Records,PPR 016
+discogs:release:31842788#label:0,discogs:release:31842788,discogs:label:848186,Discogs,Dischi Soviet Studio,DSS080
+discogs:release:32176899#label:0,discogs:release:32176899,discogs:label:2589199,Discogs,Dance On The Beat,DOTB-22
+discogs:release:32250888#label:0,discogs:release:32250888,discogs:label:202985,Discogs,"I, Voidhanger Records",IVR229LP
+discogs:release:32250888#label:1,discogs:release:32250888,discogs:label:1878307,Discogs,Rubeus Obex,R7X005LP
+discogs:release:33073323#label:0,discogs:release:33073323,discogs:label:75860,Discogs,Parlophon,QMSP 16371
+discogs:release:33230871#label:0,discogs:release:33230871,discogs:label:206061,Discogs,BMG Rights Management,964144521
+discogs:release:35787196#label:0,discogs:release:35787196,discogs:label:3837605,Discogs,Underground Roughness,none
+discogs:release:36770848#label:0,discogs:release:36770848,discogs:label:3934122,Discogs,Formalibera,6FFCND186
+discogs:release:37028511#label:0,discogs:release:37028511,discogs:label:2088025,Discogs,Lantern Rec.,LANR063
+discogs:release:38484102#label:0,discogs:release:38484102,discogs:label:11358,Discogs,RCA Victor,45N 1242
+discogs:release:19420#label:0,discogs:release:19420,discogs:label:2795,Discogs,Push & Pull,PP 002
+discogs:release:23774#label:0,discogs:release:23774,discogs:label:3358,Discogs,Coolman Records,CM 033
+discogs:release:49125#label:0,discogs:release:49125,discogs:label:3617,Discogs,Armind,ARM005
+discogs:release:128163#label:0,discogs:release:128163,discogs:label:5658,Discogs,High Fashion Music,MS 128
+discogs:release:128163#label:1,discogs:release:128163,discogs:label:30300,Discogs,Dureco Benelux,MS 128
+discogs:release:194814#label:0,discogs:release:194814,discogs:label:7321,Discogs,Digi White,DIGI 063-12
+discogs:release:225729#label:0,discogs:release:225729,discogs:label:4488049,Discogs,Work (8),none
+discogs:release:369999#label:0,discogs:release:369999,discogs:label:750,Discogs,Virgin,25098 XOT
+discogs:release:386877#label:0,discogs:release:386877,discogs:label:35185,Discogs,Shade,Shade 01
+discogs:release:428574#label:0,discogs:release:428574,discogs:label:39420,Discogs,Electronique,ELEC 001-5
+discogs:release:614859#label:0,discogs:release:614859,discogs:label:3072,Discogs,CBS,CBSA 12.4779
+discogs:release:1010138#label:0,discogs:release:1010138,discogs:label:39357,Discogs,Mercury,6059 479
+discogs:release:1017510#label:0,discogs:release:1017510,discogs:label:39357,Discogs,Mercury,6008 046
+discogs:release:1080038#label:0,discogs:release:1080038,discogs:label:39357,Discogs,Mercury,870 569-7
+discogs:release:1080038#label:1,discogs:release:1080038,discogs:label:34285,Discogs,Hightone Records,870 569-7
+discogs:release:1131456#label:0,discogs:release:1131456,discogs:label:86421,Discogs,Garden Of Exile Records,GOE13
+discogs:release:1162849#label:0,discogs:release:1162849,discogs:label:2266,Discogs,Vertigo,6198 517
+discogs:release:1162849#label:1,discogs:release:1162849,discogs:label:169125,Discogs,Qcumber,6198 517
+discogs:release:1513528#label:0,discogs:release:1513528,discogs:label:39357,Discogs,Mercury,870 315-7
+discogs:release:1743436#label:0,discogs:release:1743436,discogs:label:61358,Discogs,Sound Products Holland,VR 22629
+discogs:release:1743436#label:1,discogs:release:1743436,discogs:label:5338,Discogs,Y Records,Y-12
+discogs:release:1830157#label:0,discogs:release:1830157,discogs:label:7424,Discogs,Enzyme K7,ENZYME K7 09
+discogs:release:2117088#label:0,discogs:release:2117088,discogs:label:67897,Discogs,CNR,660.025
+discogs:release:2134924#label:0,discogs:release:2134924,discogs:label:205,Discogs,Fontana,YF 278 093
+discogs:release:2134924#label:1,discogs:release:2134924,discogs:label:205,Discogs,Fontana,278 093 YF
+discogs:release:2246443#label:0,discogs:release:2246443,discogs:label:132427,Discogs,Love Recordings (2),LOVE003
+discogs:release:2391940#label:0,discogs:release:2391940,discogs:label:1000,Discogs,Warner Bros. Records,WB 17108
+discogs:release:2493547#label:0,discogs:release:2493547,discogs:label:7704,Discogs,Philips,429 128 BE
+discogs:release:2522058#label:0,discogs:release:2522058,discogs:label:33859,Discogs,Tamla Motown,5C 006-93182
+discogs:release:2522058#label:1,discogs:release:2522058,discogs:label:33859,Discogs,Tamla Motown,5C 006-93 182
+discogs:release:2635173#label:0,discogs:release:2635173,discogs:label:895,Discogs,RCA,PL 85017
+discogs:release:2715396#label:0,discogs:release:2715396,discogs:label:124934,Discogs,The Butterfly Records,none
+discogs:release:3044682#label:0,discogs:release:3044682,discogs:label:2153,Discogs,Blue Records,blue 024
+discogs:release:3044682#label:1,discogs:release:3044682,discogs:label:2153,Discogs,Blue Records,Blue 024
+discogs:release:3243038#label:0,discogs:release:3243038,discogs:label:69398,Discogs,Boni Records,BSI 2871487
+discogs:release:3348291#label:0,discogs:release:3348291,discogs:label:31162,Discogs,Hammerheart Records,HHR2011-01
+discogs:release:3455289#label:0,discogs:release:3455289,discogs:label:37789,Discogs,Chiswick Records,100.371
+discogs:release:3621323#label:0,discogs:release:3621323,discogs:label:7876,Discogs,BR Music,45019
+discogs:release:3724449#label:0,discogs:release:3724449,discogs:label:5320,Discogs,Decca,F 12 193
+discogs:release:3724449#label:1,discogs:release:3724449,discogs:label:5320,Discogs,Decca,F 12193
+discogs:release:3795874#label:0,discogs:release:3795874,discogs:label:3231,Discogs,Disky,DLP 2024
+discogs:release:5051473#label:0,discogs:release:5051473,discogs:label:15644,Discogs,Red Bus Records,OM 36.028-H
+discogs:release:5051473#label:1,discogs:release:5051473,discogs:label:31122,Discogs,Omega International,OM 36.028-H
+discogs:release:5131951#label:0,discogs:release:5131951,discogs:label:33064,Discogs,Counter Intelligence,CI006
+discogs:release:5211807#label:0,discogs:release:5211807,discogs:label:651,Discogs,Elektra,EK 45624
+discogs:release:5643106#label:0,discogs:release:5643106,discogs:label:3072,Discogs,CBS,CBS 86020
+discogs:release:5712546#label:0,discogs:release:5712546,discogs:label:7704,Discogs,Philips,6017 398
+discogs:release:5847219#label:0,discogs:release:5847219,discogs:label:71925,Discogs,JAD,JAD 5
+discogs:release:5865427#label:0,discogs:release:5865427,discogs:label:251404,Discogs,Country Classics Library,CCL 1111
+discogs:release:5992397#label:0,discogs:release:5992397,discogs:label:28549,Discogs,Carrere,221.043
+discogs:release:6029681#label:0,discogs:release:6029681,discogs:label:36550,Discogs,Capri,CA 20-G
+discogs:release:6361447#label:0,discogs:release:6361447,discogs:label:654,Discogs,Capitol Records,1A 006-86112
+discogs:release:6364879#label:0,discogs:release:6364879,discogs:label:100903,Discogs,Burning World Records,BWR042
+discogs:release:6468217#label:0,discogs:release:6468217,discogs:label:5041,Discogs,Verve Records,VV 20.068x45
+discogs:release:6471725#label:0,discogs:release:6471725,discogs:label:26126,Discogs,EMI,1A 006-1269797
+discogs:release:6532410#label:0,discogs:release:6532410,discogs:label:205,Discogs,Fontana,657 101 XPL
+discogs:release:6532410#label:1,discogs:release:6532410,discogs:label:205,Discogs,Fontana,6571003
+discogs:release:6535679#label:0,discogs:release:6535679,discogs:label:654,Discogs,Capitol Records,F 5573
+discogs:release:6709838#label:0,discogs:release:6709838,discogs:label:1614,Discogs,Arcade,ADEH408
+discogs:release:6722007#label:0,discogs:release:6722007,discogs:label:3072,Discogs,CBS,52079
+discogs:release:7151616#label:0,discogs:release:7151616,discogs:label:1005,Discogs,Epic,5-9943
+discogs:release:7837796#label:0,discogs:release:7837796,discogs:label:7704,Discogs,Philips,JF 327 607
+discogs:release:7837796#label:1,discogs:release:7837796,discogs:label:7704,Discogs,Philips,327 607 JF
+discogs:release:7872655#label:0,discogs:release:7872655,discogs:label:5320,Discogs,Decca,FM 264 279
+discogs:release:7966894#label:0,discogs:release:7966894,discogs:label:7704,Discogs,Philips,L 09399 L
+discogs:release:8116031#label:0,discogs:release:8116031,discogs:label:839046,Discogs,Square Records (27),034-3078-3
+discogs:release:8116031#label:1,discogs:release:8116031,discogs:label:59590,Discogs,CBS Special Products,LSP 15466
+discogs:release:8258354#label:0,discogs:release:8258354,discogs:label:102986,Discogs,London Enterprise,417 313-1
+discogs:release:8273250#label:0,discogs:release:8273250,discogs:label:620491,Discogs,Delft,Delft 012
+discogs:release:8589741#label:0,discogs:release:8589741,discogs:label:1005,Discogs,Epic,659138 6
+discogs:release:8624876#label:0,discogs:release:8624876,discogs:label:28607,Discogs,V2,VVNL22386
+discogs:release:9048439#label:0,discogs:release:9048439,discogs:label:1058,Discogs,Vanguard,VRS 35.145
+discogs:release:9799821#label:0,discogs:release:9799821,discogs:label:37608,Discogs,Negram,NAF-305
+discogs:release:10140045#label:0,discogs:release:10140045,discogs:label:39357,Discogs,Mercury,6008 035
+discogs:release:10390483#label:0,discogs:release:10390483,discogs:label:75859,Discogs,Basart Europhon,P 5054
+discogs:release:10512627#label:0,discogs:release:10512627,discogs:label:1610,Discogs,Polydor,810 568-7
+discogs:release:10644754#label:0,discogs:release:10644754,discogs:label:132427,Discogs,Love Recordings (2),Love003
+discogs:release:10760646#label:0,discogs:release:10760646,discogs:label:1313713,Discogs,Dutch Gems,DG001 EP
+discogs:release:11168929#label:0,discogs:release:11168929,discogs:label:13104,Discogs,Hispavox,HHS 11-285
+discogs:release:11168929#label:1,discogs:release:11168929,discogs:label:13104,Discogs,Hispavox,HHS 11285
+discogs:release:11297630#label:0,discogs:release:11297630,discogs:label:31122,Discogs,Omega International,OM 555 036 - G
+discogs:release:11824653#label:0,discogs:release:11824653,discogs:label:654,Discogs,Capitol Records,F 3874
+discogs:release:11926844#label:0,discogs:release:11926844,discogs:label:38442,Discogs,Telstar (2),1401
+discogs:release:11926844#label:1,discogs:release:11926844,discogs:label:38442,Discogs,Telstar (2),TS 1401 TF
+discogs:release:12742914#label:0,discogs:release:12742914,discogs:label:57807,Discogs,Elf Provinciën,ELF 9551
+discogs:release:12817323#label:0,discogs:release:12817323,discogs:label:192077,Discogs,Miragram,SP 345
+discogs:release:13258577#label:0,discogs:release:13258577,discogs:label:7704,Discogs,Philips,6514 275
+discogs:release:13344651#label:0,discogs:release:13344651,discogs:label:20131,Discogs,Pink Elephant,PE 22.578H
+discogs:release:13465708#label:0,discogs:release:13465708,discogs:label:1172103,Discogs,Pirate (6),PR45-001
+discogs:release:14050457#label:0,discogs:release:14050457,discogs:label:248727,Discogs,Bordello A Parigi,KOIJAYE
+discogs:release:14190919#label:0,discogs:release:14190919,discogs:label:7704,Discogs,Philips,6078 101
+discogs:release:14386019#label:0,discogs:release:14386019,discogs:label:52216,Discogs,Page One,POF 082
+discogs:release:14803532#label:0,discogs:release:14803532,discogs:label:128684,Discogs,CID (2),130.190
+discogs:release:15668102#label:0,discogs:release:15668102,discogs:label:23694,Discogs,Universal Music,072 585-9
+discogs:release:15668102#label:1,discogs:release:15668102,discogs:label:1617600,Discogs,Spark Records (10),072 585-9
+discogs:release:15876096#label:0,discogs:release:15876096,discogs:label:7704,Discogs,Philips,6500 017
+discogs:release:16157297#label:0,discogs:release:16157297,discogs:label:169635,Discogs,Music On Vinyl,MOVLP106
+discogs:release:16536057#label:0,discogs:release:16536057,discogs:label:7704,Discogs,Philips,835 099 AY
+discogs:release:16568688#label:0,discogs:release:16568688,discogs:label:93730,Discogs,Starlet (3),ST 10258
+discogs:release:16568688#label:1,discogs:release:16568688,discogs:label:93730,Discogs,Starlet (3),STARLET 10258
+discogs:release:16573101#label:0,discogs:release:16573101,discogs:label:1866,Discogs,Columbia,SCBF 110
+discogs:release:19901452#label:0,discogs:release:19901452,discogs:label:89833,Discogs,Omega (2),35189
+discogs:release:20269993#label:0,discogs:release:20269993,discogs:label:15486,Discogs,Мелодия,149 002
+discogs:release:20269993#label:1,discogs:release:20269993,discogs:label:15486,Discogs,Мелодия,149002
+discogs:release:20664292#label:0,discogs:release:20664292,discogs:label:135273,Discogs,Not On Label (Beyoncé),#BEYBEYLP006
+discogs:release:20861992#label:0,discogs:release:20861992,discogs:label:7704,Discogs,Philips,841 400 PZ
+discogs:release:22127317#label:0,discogs:release:22127317,discogs:label:3072,Discogs,CBS,EPCG 285.536
+discogs:release:22127317#label:1,discogs:release:22127317,discogs:label:3072,Discogs,CBS,CG 285.536
+discogs:release:25349254#label:0,discogs:release:25349254,discogs:label:1407668,Discogs,de Rap Winkel Records,DRW 139
+discogs:release:27625611#label:0,discogs:release:27625611,discogs:label:173031,Discogs,Mirasound,SP 285
+discogs:release:27734553#label:0,discogs:release:27734553,discogs:label:1818,Discogs,Not On Label,GS 198820
+discogs:release:28940845#label:0,discogs:release:28940845,discogs:label:350498,Discogs,NL Grammofoonplaten,NS 8441
+discogs:release:29009761#label:0,discogs:release:29009761,discogs:label:772445,Discogs,Sitas,110 964 T
+discogs:release:29634229#label:0,discogs:release:29634229,discogs:label:1403820,Discogs,Not Kvlt Records,NK30
+discogs:release:29634229#label:1,discogs:release:29634229,discogs:label:786357,Discogs,Wolves of Hades,WOLF040
+discogs:release:33193713#label:0,discogs:release:33193713,discogs:label:5320,Discogs,Decca,6103 091
+discogs:release:33275457#label:0,discogs:release:33275457,discogs:label:1081569,Discogs,Body 'N Deep,BND020
+discogs:release:36640813#label:0,discogs:release:36640813,discogs:label:4419832,Discogs,Iconyc (2),W016
+discogs:release:36826927#label:0,discogs:release:36826927,discogs:label:3310041,Discogs,RRC Music Co.,RRC-098
+discogs:release:1226812#label:0,discogs:release:1226812,discogs:label:34482,Discogs,Polskie Nagrania Muza,SX 1858
+discogs:release:2574418#label:0,discogs:release:2574418,discogs:label:34482,Discogs,Polskie Nagrania Muza,SX 2203
+discogs:release:2693472#label:0,discogs:release:2693472,discogs:label:34482,Discogs,Polskie Nagrania Muza,SX 2120
+discogs:release:2906885#label:0,discogs:release:2906885,discogs:label:34482,Discogs,Polskie Nagrania Muza,SXL 1000
+discogs:release:3602983#label:0,discogs:release:3602983,discogs:label:34482,Discogs,Polskie Nagrania Muza,SXL 0840
+discogs:release:5790137#label:0,discogs:release:5790137,discogs:label:702314,Discogs,Magic Carillon Music,MCM001
+discogs:release:5997182#label:0,discogs:release:5997182,discogs:label:179476,Discogs,Bocian Records,bcHC
+discogs:release:6612093#label:0,discogs:release:6612093,discogs:label:34364,Discogs,Witching Hour Productions,evil067LP
+discogs:release:12954906#label:0,discogs:release:12954906,discogs:label:34482,Discogs,Polskie Nagrania Muza,S-3 XW-1881
+discogs:release:12954906#label:1,discogs:release:12954906,discogs:label:34482,Discogs,Polskie Nagrania Muza,S-3 XW-1882
+discogs:release:14900207#label:0,discogs:release:14900207,discogs:label:179632,Discogs,Fat Ass Records (2),FAT033
+discogs:release:15964546#label:0,discogs:release:15964546,discogs:label:1702757,Discogs,Def Jam Recordings Poland,072 778 5
+discogs:release:27235917#label:0,discogs:release:27235917,discogs:label:87805,Discogs,Hammerbolt Productions,none
+discogs:release:28353106#label:0,discogs:release:28353106,discogs:label:33406,Discogs,Pagan Records,MOON 150
+discogs:release:34174129#label:0,discogs:release:34174129,discogs:label:224352,Discogs,No Pasaran Records,none
+discogs:release:34570051#label:0,discogs:release:34570051,discogs:label:88218,Discogs,Polskie Nagrania,SXL 0721
+discogs:release:34570051#label:1,discogs:release:34570051,discogs:label:25441,Discogs,Warner Music Poland,50217 3 27657 5 8
+discogs:release:2069759#label:0,discogs:release:2069759,discogs:label:1569,Discogs,Go! Discs,615477
+discogs:release:2367843#label:0,discogs:release:2367843,discogs:label:3072,Discogs,CBS,467819 1
+discogs:release:2489056#label:0,discogs:release:2489056,discogs:label:40232,Discogs,Transmedia,T 5001/2
+discogs:release:2489056#label:1,discogs:release:2489056,discogs:label:40232,Discogs,Transmedia,C.L. 77631
+discogs:release:2489056#label:2,discogs:release:2489056,discogs:label:40232,Discogs,Transmedia,T-7006
+discogs:release:3580926#label:0,discogs:release:3580926,discogs:label:4898,Discogs,United Artists Records,N-S-14-58
+discogs:release:5402104#label:0,discogs:release:5402104,discogs:label:126612,Discogs,Eagle Records (3),RISS 8092
+discogs:release:5567127#label:0,discogs:release:5567127,discogs:label:2266,Discogs,Vertigo,818 411-1
+discogs:release:5656923#label:0,discogs:release:5656923,discogs:label:59379,Discogs,Orfeu,ATEP 6399
+discogs:release:5991928#label:0,discogs:release:5991928,discogs:label:157,Discogs,Reprise Records,REP 54 037
+discogs:release:5991928#label:1,discogs:release:5991928,discogs:label:157,Discogs,Reprise Records,MS 2213
+discogs:release:6246771#label:0,discogs:release:6246771,discogs:label:3304,Discogs,Barclay,MOV-5012
+discogs:release:6580873#label:0,discogs:release:6580873,discogs:label:3072,Discogs,CBS,CBS 1545
+discogs:release:6593397#label:0,discogs:release:6593397,discogs:label:1060,Discogs,London Records,LES 549
+discogs:release:7970337#label:0,discogs:release:7970337,discogs:label:7704,Discogs,Philips,P37 053 PE
+discogs:release:8010252#label:0,discogs:release:8010252,discogs:label:182165,Discogs,Roda,RS 542
+discogs:release:8014825#label:0,discogs:release:8014825,discogs:label:97384,Discogs,Rossil,ROSS 7007
+discogs:release:8918250#label:0,discogs:release:8918250,discogs:label:147960,Discogs,A Voz Do Dono,11C 073 40427
+discogs:release:10257934#label:0,discogs:release:10257934,discogs:label:40370,Discogs,Copacabana,EP-73-174
+discogs:release:10275048#label:0,discogs:release:10275048,discogs:label:895,Discogs,RCA,PL 15470
+discogs:release:10297392#label:0,discogs:release:10297392,discogs:label:439540,Discogs,VDC (2),VN.2058.ES
+discogs:release:13790945#label:0,discogs:release:13790945,discogs:label:59379,Discogs,Orfeu,KSAT 689
+discogs:release:14330036#label:0,discogs:release:14330036,discogs:label:956223,Discogs,Produções BLÉ,LP 007
+discogs:release:15504424#label:0,discogs:release:15504424,discogs:label:26126,Discogs,EMI,PROMO 29/91
+discogs:release:32483619#label:0,discogs:release:32483619,discogs:label:40370,Discogs,Copacabana,COP 73 093
+discogs:release:37081110#label:0,discogs:release:37081110,discogs:label:1161567,Discogs,Larvae Records,LV118
+discogs:release:2963257#label:0,discogs:release:2963257,discogs:label:11624,Discogs,Electrecord,STM-EDE 01184
+discogs:release:2963257#label:1,discogs:release:2963257,discogs:label:11624,Discogs,Electrecord,ST-EDE 01184
+discogs:release:4252669#label:0,discogs:release:4252669,discogs:label:11624,Discogs,Electrecord,EPC 905
+discogs:release:4940841#label:0,discogs:release:4940841,discogs:label:11624,Discogs,Electrecord,EPE 04396
+discogs:release:5680706#label:0,discogs:release:5680706,discogs:label:101055,Discogs,Eurostar (3),CDS - 084
+discogs:release:5680706#label:1,discogs:release:5680706,discogs:label:291475,Discogs,Casa de discuri Stîngă,CDS - 084
+discogs:release:7758646#label:0,discogs:release:7758646,discogs:label:11624,Discogs,Electrecord,STM-EPE 0748
+discogs:release:8371426#label:0,discogs:release:8371426,discogs:label:11624,Discogs,Electrecord,ST-ECE 03528/03529
+discogs:release:14936992#label:0,discogs:release:14936992,discogs:label:11624,Discogs,Electrecord,ST-ECE 03587
+discogs:release:16896909#label:0,discogs:release:16896909,discogs:label:11624,Discogs,Electrecord,EXE 01318
+discogs:release:37101564#label:0,discogs:release:37101564,discogs:label:247956,Discogs,Facem Records,none
+discogs:release:261362#label:0,discogs:release:261362,discogs:label:13787,Discogs,Tempo Music,TM0342MX
+discogs:release:276960#label:0,discogs:release:276960,discogs:label:6068,Discogs,Vale Music,VLMX 273
+discogs:release:488265#label:0,discogs:release:488265,discogs:label:1967,Discogs,Blanco Y Negro (2),MX-497
+discogs:release:655765#label:0,discogs:release:655765,discogs:label:16344,Discogs,Xque Records,72253
+discogs:release:655765#label:1,discogs:release:655765,discogs:label:10663,Discogs,Bit Music,72253
+discogs:release:838043#label:0,discogs:release:838043,discogs:label:6905,Discogs,Bit Progressive Music,72-398
+discogs:release:842700#label:0,discogs:release:842700,discogs:label:26727,Discogs,Max Music,NM 1220 MX
+discogs:release:1006037#label:0,discogs:release:1006037,discogs:label:26126,Discogs,EMI,052 20 4164 6
+discogs:release:1006037#label:1,discogs:release:1006037,discogs:label:26126,Discogs,EMI,052 2041646
+discogs:release:1009487#label:0,discogs:release:1009487,discogs:label:1967,Discogs,Blanco Y Negro (2),MX  894 M
+discogs:release:1127838#label:0,discogs:release:1127838,discogs:label:5634,Discogs,Elefant Records,ER-255
+discogs:release:1390267#label:0,discogs:release:1390267,discogs:label:26391,Discogs,Mute,12MUTE142
+discogs:release:1439959#label:0,discogs:release:1439959,discogs:label:28549,Discogs,Carrere,CAR 0010
+discogs:release:2062980#label:0,discogs:release:2062980,discogs:label:101083,Discogs,Nox Records,NOX 018
+discogs:release:2564417#label:0,discogs:release:2564417,discogs:label:33930,Discogs,Odeon,DSOE 16.651
+discogs:release:2663878#label:0,discogs:release:2663878,discogs:label:13104,Discogs,Hispavox,006 8 76030 7
+discogs:release:2663878#label:1,discogs:release:2663878,discogs:label:13104,Discogs,Hispavox,006 8760307
+discogs:release:3245488#label:0,discogs:release:3245488,discogs:label:137109,Discogs,Belter,22.630
+discogs:release:3448510#label:0,discogs:release:3448510,discogs:label:106811,Discogs,Impacto,EL-029
+discogs:release:3818456#label:0,discogs:release:3818456,discogs:label:2350,Discogs,20th Century Records,S 32873
+discogs:release:3949131#label:0,discogs:release:3949131,discogs:label:33859,Discogs,Tamla Motown,M-5099
+discogs:release:3966924#label:0,discogs:release:3966924,discogs:label:82205,Discogs,La Voz De Su Amo,7 EPL 13.664
+discogs:release:4224751#label:0,discogs:release:4224751,discogs:label:83963,Discogs,PDI,A-10.1292
+discogs:release:4225270#label:0,discogs:release:4225270,discogs:label:3072,Discogs,CBS,650865 7
+discogs:release:4485793#label:0,discogs:release:4485793,discogs:label:226514,Discogs,EG,817 990-1
+discogs:release:4485793#label:1,discogs:release:4485793,discogs:label:1610,Discogs,Polydor,817 990-1
+discogs:release:4506598#label:0,discogs:release:4506598,discogs:label:33261,Discogs,MGM Records,61 033
+discogs:release:4776487#label:0,discogs:release:4776487,discogs:label:82205,Discogs,La Voz De Su Amo,1 J 065-00.089
+discogs:release:4776487#label:1,discogs:release:4776487,discogs:label:82205,Discogs,La Voz De Su Amo,1 J-065-00.089
+discogs:release:5050102#label:0,discogs:release:5050102,discogs:label:290519,Discogs,Soul Notes,SNX001
+discogs:release:5152723#label:0,discogs:release:5152723,discogs:label:1000,Discogs,Warner Bros. Records,17965
+discogs:release:5220612#label:0,discogs:release:5220612,discogs:label:3072,Discogs,CBS,CBS A 2812
+discogs:release:5220612#label:1,discogs:release:5220612,discogs:label:3072,Discogs,CBS,CBS A-2812
+discogs:release:5458354#label:0,discogs:release:5458354,discogs:label:11358,Discogs,RCA Victor,XB-1084
+discogs:release:5903204#label:0,discogs:release:5903204,discogs:label:3304,Discogs,Barclay,17.2795/6
+discogs:release:5903204#label:1,discogs:release:5903204,discogs:label:126855,Discogs,Blue Star,17.2795/6
+discogs:release:5903204#label:2,discogs:release:5903204,discogs:label:19475,Discogs,Movieplay,17.2795/6
+discogs:release:5927357#label:0,discogs:release:5927357,discogs:label:470624,Discogs,Top Rank (2),17.056
+discogs:release:5927357#label:1,discogs:release:5927357,discogs:label:37035,Discogs,Discophon,17.056
+discogs:release:6056041#label:0,discogs:release:6056041,discogs:label:14849,Discogs,Zafiro,LM-1.102
+discogs:release:6088932#label:0,discogs:release:6088932,discogs:label:5410,Discogs,Ariola,I-203.988
+discogs:release:6088932#label:1,discogs:release:6088932,discogs:label:5410,Discogs,Ariola,I-203988
+discogs:release:6280556#label:0,discogs:release:6280556,discogs:label:506061,Discogs,Paramecium Records,PAR 016
+discogs:release:6333235#label:0,discogs:release:6333235,discogs:label:37813,Discogs,Stateside,1 J 006-92.527 M
+discogs:release:6499418#label:0,discogs:release:6499418,discogs:label:4898,Discogs,United Artists Records,HUS 061-65
+discogs:release:6717275#label:0,discogs:release:6717275,discogs:label:1610,Discogs,Polydor,20 01 541
+discogs:release:6817370#label:0,discogs:release:6817370,discogs:label:19475,Discogs,Movieplay,M-18.018
+discogs:release:6817370#label:1,discogs:release:6817370,discogs:label:3304,Discogs,Barclay,M-18.018
+discogs:release:6963370#label:0,discogs:release:6963370,discogs:label:33930,Discogs,Odeon,BSOE 4.059
+discogs:release:7166701#label:0,discogs:release:7166701,discogs:label:26126,Discogs,EMI,006-2004047
+discogs:release:7249126#label:0,discogs:release:7249126,discogs:label:137109,Discogs,Belter,DB 040
+discogs:release:7264099#label:0,discogs:release:7264099,discogs:label:52910,Discogs,Perfil,33433
+discogs:release:7574558#label:0,discogs:release:7574558,discogs:label:47332,Discogs,CAM,ZDL1-7114
+discogs:release:7861263#label:0,discogs:release:7861263,discogs:label:895,Discogs,RCA,3B26045
+discogs:release:8117962#label:0,discogs:release:8117962,discogs:label:26126,Discogs,EMI,10 C 006.018.325
+discogs:release:8172775#label:0,discogs:release:8172775,discogs:label:82205,Discogs,La Voz De Su Amo,7EPL 13.242
+discogs:release:9221366#label:0,discogs:release:9221366,discogs:label:505409,Discogs,Rufus Recordings,RUF12021
+discogs:release:9221366#label:1,discogs:release:9221366,discogs:label:835250,Discogs,Black Stone Label,BLACK STONE III
+discogs:release:9436564#label:0,discogs:release:9436564,discogs:label:7704,Discogs,Philips,65 00 639
+discogs:release:10241488#label:0,discogs:release:10241488,discogs:label:373825,Discogs,Victoria (5),SS-119
+discogs:release:10241488#label:1,discogs:release:10241488,discogs:label:373825,Discogs,Victoria (5),S.S. 119
+discogs:release:10554250#label:0,discogs:release:10554250,discogs:label:566755,Discogs,Valdisc,VAL-S007
+discogs:release:11434625#label:0,discogs:release:11434625,discogs:label:142616,Discogs,Infecció Underground Produccions,none
+discogs:release:11434625#label:1,discogs:release:11434625,discogs:label:317413,Discogs,Neuralgia Records,none
+discogs:release:11434625#label:2,discogs:release:11434625,discogs:label:696602,Discogs,Base Record Production,none
+discogs:release:11434625#label:3,discogs:release:11434625,discogs:label:98743,Discogs,¡ZAS! Autoproduzioni,none
+discogs:release:12176585#label:0,discogs:release:12176585,discogs:label:11358,Discogs,RCA Victor,LSP-10465
+discogs:release:12176585#label:1,discogs:release:12176585,discogs:label:895,Discogs,RCA,LSP 10465
+discogs:release:12882846#label:0,discogs:release:12882846,discogs:label:2266,Discogs,Vertigo,872 359-1
+discogs:release:12882846#label:1,discogs:release:12882846,discogs:label:19050,Discogs,Phonogram,JOV R 412
+discogs:release:13316430#label:0,discogs:release:13316430,discogs:label:815793,Discogs,Forbidden Colours,0f1c0
+discogs:release:13790665#label:0,discogs:release:13790665,discogs:label:116298,Discogs,Montilla,EPFM-68
+discogs:release:13790665#label:1,discogs:release:13790665,discogs:label:14849,Discogs,Zafiro,EPFM-68
+discogs:release:14237498#label:0,discogs:release:14237498,discogs:label:7703,Discogs,Deutsche Grammophon,2531 331
+discogs:release:14393672#label:0,discogs:release:14393672,discogs:label:103341,Discogs,Victim Records (2),none
+discogs:release:14393672#label:1,discogs:release:14393672,discogs:label:227033,Discogs,El Lokal,none
+discogs:release:14393672#label:2,discogs:release:14393672,discogs:label:71241,Discogs,DDT,none
+discogs:release:14393672#label:3,discogs:release:14393672,discogs:label:1395726,Discogs,Frontal distribución,none
+discogs:release:14393672#label:4,discogs:release:14393672,discogs:label:1655929,Discogs,Incendiaria,none
+discogs:release:14393672#label:5,discogs:release:14393672,discogs:label:194091,Discogs,Muerte A Tipo,none
+discogs:release:15065825#label:0,discogs:release:15065825,discogs:label:19475,Discogs,Movieplay,02.3330/7
+discogs:release:15216824#label:0,discogs:release:15216824,discogs:label:5320,Discogs,Decca,EDGE 70.114
+discogs:release:15216824#label:1,discogs:release:15216824,discogs:label:1866,Discogs,Columbia,EDGE 70.114
+discogs:release:16284001#label:0,discogs:release:16284001,discogs:label:3072,Discogs,CBS,S 25100
+discogs:release:16688412#label:0,discogs:release:16688412,discogs:label:1866,Discogs,Columbia,MO 710
+discogs:release:16862259#label:0,discogs:release:16862259,discogs:label:460392,Discogs,Discorama (2),D-3008
+discogs:release:17477536#label:0,discogs:release:17477536,discogs:label:417581,Discogs,Theatre Projects Records,9199 992
+discogs:release:17477536#label:1,discogs:release:17477536,discogs:label:417581,Discogs,Theatre Projects Records,91 99 992
+discogs:release:17857504#label:0,discogs:release:17857504,discogs:label:1003,Discogs,BMG,538652691
+discogs:release:21818161#label:0,discogs:release:21818161,discogs:label:1610,Discogs,Polydor,Lloyd-1
+discogs:release:21859675#label:0,discogs:release:21859675,discogs:label:7703,Discogs,Deutsche Grammophon,2537 046
+discogs:release:21859675#label:1,discogs:release:21859675,discogs:label:7703,Discogs,Deutsche Grammophon,25 37 046
+discogs:release:22864283#label:0,discogs:release:22864283,discogs:label:2562169,Discogs,Newentun Records,013
+discogs:release:23862341#label:0,discogs:release:23862341,discogs:label:13104,Discogs,Hispavox,160277
+discogs:release:23890775#label:0,discogs:release:23890775,discogs:label:3072,Discogs,CBS,CBS 3435
+discogs:release:24468761#label:0,discogs:release:24468761,discogs:label:128979,Discogs,Sintonia,EP. 78.003
+discogs:release:24468761#label:1,discogs:release:24468761,discogs:label:159420,Discogs,Regojo,EP. 78.003
+discogs:release:26749397#label:0,discogs:release:26749397,discogs:label:8377,Discogs,Island Records,I-204 185
+discogs:release:28230499#label:0,discogs:release:28230499,discogs:label:95327,Discogs,Gramusic,GM-540
+discogs:release:28846312#label:0,discogs:release:28846312,discogs:label:654,Discogs,Capitol Records,10C 006-86200
+discogs:release:29337799#label:0,discogs:release:29337799,discogs:label:2763623,Discogs,Metales Preciosos Musica & Discos S.L.U.,0602455452368
+discogs:release:29337799#label:1,discogs:release:29337799,discogs:label:1257755,Discogs,"Universal Music Spain, S.L.U.",0602455452368
+discogs:release:32383365#label:0,discogs:release:32383365,discogs:label:51167,Discogs,Rough Trade,43 332 L
+discogs:release:32383365#label:1,discogs:release:32383365,discogs:label:14697,Discogs,Nuevos Medios,43 332 L
+discogs:release:33036420#label:0,discogs:release:33036420,discogs:label:1172926,Discogs,Escafismo Records,ESCR-056
+discogs:release:36071458#label:0,discogs:release:36071458,discogs:label:247280,Discogs,Yupy,S-14.086
+discogs:release:36102076#label:0,discogs:release:36102076,discogs:label:82205,Discogs,La Voz De Su Amo,7EML 28.126
+discogs:release:36273328#label:0,discogs:release:36273328,discogs:label:1054775,Discogs,ufc,UFC010
+discogs:release:37552110#label:0,discogs:release:37552110,discogs:label:281122,Discogs,Buenritmo Records,BR 161 LP
+discogs:release:37964310#label:0,discogs:release:37964310,discogs:label:4061523,Discogs,Discazos Records,DSCZ 013
+discogs:release:38290380#label:0,discogs:release:38290380,discogs:label:3072,Discogs,CBS,CBS 460176 1
+discogs:release:38339697#label:0,discogs:release:38339697,discogs:label:10584,Discogs,Musidisc,30 RC 871
+discogs:release:38339697#label:1,discogs:release:38339697,discogs:label:10584,Discogs,Musidisc,RC 871
+discogs:release:38898627#label:0,discogs:release:38898627,discogs:label:133425,Discogs,Bcore,BC.436LP
+discogs:release:722200#label:0,discogs:release:722200,discogs:label:307073,Discogs,Big Bag,BBR 025
+discogs:release:1850494#label:0,discogs:release:1850494,discogs:label:140504,Discogs,Mariann,MLPH 1261
+discogs:release:2945431#label:0,discogs:release:2945431,discogs:label:251722,Discogs,Blue Shadow Records (2),824
+discogs:release:3152699#label:0,discogs:release:3152699,discogs:label:3496348,Discogs,Not On Label (Pojkfan Trilskas Self-released),PF-1
+discogs:release:3379712#label:0,discogs:release:3379712,discogs:label:89202,Discogs,Bootleg Booze Records,Booze 022
+discogs:release:4203178#label:0,discogs:release:4203178,discogs:label:5320,Discogs,Decca,SDN 26
+discogs:release:4817247#label:0,discogs:release:4817247,discogs:label:301033,Discogs,Dragon (8),DRLP 137
+discogs:release:5012186#label:0,discogs:release:5012186,discogs:label:276095,Discogs,MNW Music AB,MLRLP 17
+discogs:release:5012186#label:1,discogs:release:5012186,discogs:label:124635,Discogs,Mistlur,MLRLP 17
+discogs:release:6221942#label:0,discogs:release:6221942,discogs:label:396655,Discogs,Ingrid,NGRD032
+discogs:release:6594268#label:0,discogs:release:6594268,discogs:label:79674,Discogs,Eurozont,EZS 018
+discogs:release:7135228#label:0,discogs:release:7135228,discogs:label:7704,Discogs,Philips,PY 842 566
+discogs:release:7354068#label:0,discogs:release:7354068,discogs:label:26148,Discogs,Proprius,PROP 7714
+discogs:release:7354068#label:1,discogs:release:7354068,discogs:label:26148,Discogs,Proprius,PROP 7715
+discogs:release:7366793#label:0,discogs:release:7366793,discogs:label:5398,Discogs,iDEAL Recordings,iDEAL128
+discogs:release:7932282#label:0,discogs:release:7932282,discogs:label:5870,Discogs,Metronome,J 45-522
+discogs:release:8782663#label:0,discogs:release:8782663,discogs:label:148272,Discogs,Anette,AS 113
+discogs:release:12095885#label:0,discogs:release:12095885,discogs:label:2294,Discogs,Parlophone,R 5602
+discogs:release:13320508#label:0,discogs:release:13320508,discogs:label:90236,Discogs,Hemmets Härold,GB-JS-003
+discogs:release:13320508#label:1,discogs:release:13320508,discogs:label:1520418,Discogs,Gravadora Monte Sinai,GB-JS-003
+discogs:release:13771310#label:0,discogs:release:13771310,discogs:label:163877,Discogs,Elevator Entertainment,334 43841
+discogs:release:13771310#label:1,discogs:release:13771310,discogs:label:812433,Discogs,Cosmos Music (2),334 43841
+discogs:release:13780420#label:0,discogs:release:13780420,discogs:label:558864,Discogs,Triol,RLP 111
+discogs:release:13811833#label:0,discogs:release:13811833,discogs:label:189111,Discogs,MRM,MREP-20
+discogs:release:14052542#label:0,discogs:release:14052542,discogs:label:63098,Discogs,AVCO Embassy,AVS-1008
+discogs:release:14052542#label:1,discogs:release:14052542,discogs:label:63098,Discogs,AVCO Embassy,AVS 1008
+discogs:release:14156956#label:0,discogs:release:14156956,discogs:label:666385,Discogs,Mechanix Records,MCHX 1020-1
+discogs:release:15078804#label:0,discogs:release:15078804,discogs:label:7704,Discogs,Philips,6015 065
+discogs:release:15212733#label:0,discogs:release:15212733,discogs:label:69222,Discogs,Bonniers Folkbibliotek,BFB 1025
+discogs:release:17840302#label:0,discogs:release:17840302,discogs:label:152533,Discogs,Roldex,RXLP-150
+discogs:release:18255847#label:0,discogs:release:18255847,discogs:label:134267,Discogs,Beluga Music,Beluga 105
+discogs:release:19061263#label:0,discogs:release:19061263,discogs:label:230684,Discogs,De:Nihil Records,NIHIL034
+discogs:release:19061263#label:1,discogs:release:19061263,discogs:label:2260009,Discogs,Triumph Beast,none
+discogs:release:19061263#label:2,discogs:release:19061263,discogs:label:2282047,Discogs,Make Way! Tapes & Records,WAY001
+discogs:release:19723159#label:0,discogs:release:19723159,discogs:label:4568,Discogs,Cold Meat Industry,CMI-02
+discogs:release:25272643#label:0,discogs:release:25272643,discogs:label:38766,Discogs,SR Records,RMLP 1107
+discogs:release:31658396#label:0,discogs:release:31658396,discogs:label:1190520,Discogs,UHT Records (2),UHT-030671
+discogs:release:33967149#label:0,discogs:release:33967149,discogs:label:16763,Discogs,Wire Records,WRLP 015
+discogs:release:38615787#label:0,discogs:release:38615787,discogs:label:1222995,Discogs,VÅRØ,VÅRØ094
+musicbrainz:release:4dab480c-cc93-4d35-9186-ddc34813af2f#label:0,musicbrainz:release:4dab480c-cc93-4d35-9186-ddc34813af2f,musicbrainz:label:3b435909-8c71-42d1-9688-b8a7208e01a4,MusicBrainz,Mego,MEGO 020
+musicbrainz:release:c518afad-5d2e-4de8-808c-df0978798633#label:0,musicbrainz:release:c518afad-5d2e-4de8-808c-df0978798633,musicbrainz:label:ee530f53-d71b-4c1e-9273-26048226128f,MusicBrainz,DoEasyRecords,DER010
+musicbrainz:release:8443c258-181c-4107-9b7c-ee89032a9cec#label:0,musicbrainz:release:8443c258-181c-4107-9b7c-ee89032a9cec,musicbrainz:label:1b528f82-a77b-4afd-b0ca-07273086e1a9,MusicBrainz,Green Martian,GM-2000-033
+musicbrainz:release:a00537a2-e61e-41ee-8282-6be0198c681a#label:0,musicbrainz:release:a00537a2-e61e-41ee-8282-6be0198c681a,musicbrainz:label:c933da07-75a1-40e5-a184-c73dd4ae2de6,MusicBrainz,Zolex Records,ZX 7162
+musicbrainz:release:b3d17347-e1a4-4886-aff3-50a203861731#label:0,musicbrainz:release:b3d17347-e1a4-4886-aff3-50a203861731,musicbrainz:label:0ed044c0-b936-4209-8d09-e0b387638517,MusicBrainz,Les Disques du Crépuscule,twi 035
+musicbrainz:release:0f9e9663-0d14-4652-9ac6-d25b1c5df0bd#label:0,musicbrainz:release:0f9e9663-0d14-4652-9ac6-d25b1c5df0bd,musicbrainz:label:ce1650a0-cda2-4248-9a7b-954aad390b4f,MusicBrainz,Just Woke Up,[none]
+musicbrainz:release:211607b3-f96b-4020-9bf7-caa506cb0a80#label:0,musicbrainz:release:211607b3-f96b-4020-9bf7-caa506cb0a80,musicbrainz:label:f519e914-d725-4dfe-89bf-290aaf005323,MusicBrainz,Kreisel 99,kreisel99/11
+musicbrainz:release:a46c786e-0c04-3699-9116-02576d1e9185#label:0,musicbrainz:release:a46c786e-0c04-3699-9116-02576d1e9185,musicbrainz:label:588eeef1-74c2-485c-bfdb-573b11d9e7c6,MusicBrainz,Polpop,polpop 04
+musicbrainz:release:e6f5c220-39c3-436f-a34c-25034ecaca70#label:0,musicbrainz:release:e6f5c220-39c3-436f-a34c-25034ecaca70,musicbrainz:label:6dba415b-e8ac-4c96-a95f-bc5479cee1ea,MusicBrainz,BASF,20 29035-2
+musicbrainz:release:79340462-5afd-449c-8022-58664eec8947#label:0,musicbrainz:release:79340462-5afd-449c-8022-58664eec8947,musicbrainz:label:32d88056-7c80-4b64-92ed-e298f35aceca,MusicBrainz,WEA International,WEA K 99 172 U
+musicbrainz:release:302f7f1a-e55f-4074-8b76-71a81adef4ca#label:0,musicbrainz:release:302f7f1a-e55f-4074-8b76-71a81adef4ca,musicbrainz:label:40eff784-c102-4045-b32d-f74d1449756d,MusicBrainz,Odeon,O 28710
+musicbrainz:release:00a3c904-9e55-487b-b560-2ba00359da47#label:0,musicbrainz:release:00a3c904-9e55-487b-b560-2ba00359da47,musicbrainz:label:530223ae-dc30-428f-9947-98a452bdf5c6,MusicBrainz,Star-Club Records,148596 STF
+musicbrainz:release:d44923ef-f6ce-4f73-a565-8b197170c8bf#label:0,musicbrainz:release:d44923ef-f6ce-4f73-a565-8b197170c8bf,musicbrainz:label:0702b97b-29b0-40a3-9354-107b4634728e,MusicBrainz,Per Koro,PK 048
+musicbrainz:release:ef3fb9e1-210a-4b3a-9922-8d41eeb1301b#label:0,musicbrainz:release:ef3fb9e1-210a-4b3a-9922-8d41eeb1301b,musicbrainz:label:5f3099dd-b99e-48a1-8ec2-9f6460e03e78,MusicBrainz,Squoodge Records,SR 17.44
+musicbrainz:release:b1de0125-4271-4332-9473-21d6dc38ba9b#label:0,musicbrainz:release:b1de0125-4271-4332-9473-21d6dc38ba9b,musicbrainz:label:ce24ab18-1bd6-4293-a486-546d13d6a5e2,MusicBrainz,Polydor,LPHM 46 393
+musicbrainz:release:096b46f3-fae3-4137-b30f-53374725910b#label:0,musicbrainz:release:096b46f3-fae3-4137-b30f-53374725910b,musicbrainz:label:8e603ad8-16c9-426b-9e4a-d21220bbfe4d,MusicBrainz,Türküola,EU-124
+musicbrainz:release:b131cde0-5f2b-4067-aedc-2d372ee07bc0#label:0,musicbrainz:release:b131cde0-5f2b-4067-aedc-2d372ee07bc0,musicbrainz:release:b131cde0-5f2b-4067-aedc-2d372ee07bc0#label:0,MusicBrainz,,6.14037
+musicbrainz:release:d2204baf-1576-4d5e-abce-ea9c59283fe2#label:0,musicbrainz:release:d2204baf-1576-4d5e-abce-ea9c59283fe2,musicbrainz:label:c62e3985-6370-446a-bfb8-f1f6122e9c33,MusicBrainz,Arista,1 C 006-63 346
+musicbrainz:release:d2204baf-1576-4d5e-abce-ea9c59283fe2#label:1,musicbrainz:release:d2204baf-1576-4d5e-abce-ea9c59283fe2,musicbrainz:label:04eb3226-fd4c-4dfb-ae02-c888f0a0e977,MusicBrainz,EMI Electrola,1 C 006-63 346
+musicbrainz:release:d2204baf-1576-4d5e-abce-ea9c59283fe2#label:2,musicbrainz:release:d2204baf-1576-4d5e-abce-ea9c59283fe2,musicbrainz:label:c62e3985-6370-446a-bfb8-f1f6122e9c33,MusicBrainz,Arista,1C 006-63 346
+musicbrainz:release:d2204baf-1576-4d5e-abce-ea9c59283fe2#label:3,musicbrainz:release:d2204baf-1576-4d5e-abce-ea9c59283fe2,musicbrainz:label:04eb3226-fd4c-4dfb-ae02-c888f0a0e977,MusicBrainz,EMI Electrola,1C 006-63 346
+musicbrainz:release:35c3966e-36e5-4903-9497-010c679daf4e#label:0,musicbrainz:release:35c3966e-36e5-4903-9497-010c679daf4e,musicbrainz:label:eb6c11d4-2416-4f39-9a04-bd0fc8ba146d,MusicBrainz,Force Inc. Music Works,FIM 115
+musicbrainz:release:2bac861c-61ff-4134-aa59-b5435d2f7f31#label:0,musicbrainz:release:2bac861c-61ff-4134-aa59-b5435d2f7f31,musicbrainz:label:888875e6-a416-494c-91fe-0cf35295f34f,MusicBrainz,Tresor,Tresor. 167
+musicbrainz:release:e0edcbd7-54f2-4e29-b696-8f3d7ff03aab#label:0,musicbrainz:release:e0edcbd7-54f2-4e29-b696-8f3d7ff03aab,musicbrainz:label:5a7b1f9c-9eea-47ec-99ff-2a305d6fa5f7,MusicBrainz,Migraine Records,MR 45-035
+musicbrainz:release:b3364ee6-9e8e-48f5-be93-147a04ab1020#label:0,musicbrainz:release:b3364ee6-9e8e-48f5-be93-147a04ab1020,musicbrainz:label:9e6b4d7f-4958-4db7-8504-d89e315836af,MusicBrainz,Sony Music,19439796371
+musicbrainz:release:b3364ee6-9e8e-48f5-be93-147a04ab1020#label:1,musicbrainz:release:b3364ee6-9e8e-48f5-be93-147a04ab1020,musicbrainz:label:af64e67e-e3e9-4bc3-bb1a-f8c23f285b31,MusicBrainz,Inside Out Music,IOMLP 570
+musicbrainz:release:c11d1f66-44ff-4427-828f-ad859d1ce7a6#label:0,musicbrainz:release:c11d1f66-44ff-4427-828f-ad859d1ce7a6,musicbrainz:label:f000a6a1-bf78-429a-9d74-9479635d6aa6,MusicBrainz,Santorin,SAN 0010 - 005
+musicbrainz:release:6369890a-c21a-468c-a9dc-1fd3c3637193#label:0,musicbrainz:release:6369890a-c21a-468c-a9dc-1fd3c3637193,musicbrainz:label:a84eea6b-afe1-477f-8f2a-9f6e784e7a16,MusicBrainz,Belter,51.775
+musicbrainz:release:2be7edb1-5d47-459c-ae33-e0e32b50516d#label:0,musicbrainz:release:2be7edb1-5d47-459c-ae33-e0e32b50516d,musicbrainz:label:f8f4acb3-e12d-4809-8327-b86ff720b931,MusicBrainz,La Castanya,LC.37
+musicbrainz:release:2be7edb1-5d47-459c-ae33-e0e32b50516d#label:1,musicbrainz:release:2be7edb1-5d47-459c-ae33-e0e32b50516d,musicbrainz:label:734cd855-d8c4-4ce9-bd0c-1c34038b1e03,MusicBrainz,Afeite Al Perro,[none]
+musicbrainz:release:d99f2f33-72d3-437f-8ff0-0ad2bf2f6452#label:0,musicbrainz:release:d99f2f33-72d3-437f-8ff0-0ad2bf2f6452,musicbrainz:label:ad6f8706-c95e-443b-8579-8e3ecd27126c,MusicBrainz,Columbia Records,5E 006-34239
+musicbrainz:release:e17caa2f-7242-4ee4-be53-8af124dfa701#label:0,musicbrainz:release:e17caa2f-7242-4ee4-be53-8af124dfa701,musicbrainz:label:31963efd-0dbf-4672-b36b-7cc2ea192bfe,MusicBrainz,Marzelle,9286 197
+musicbrainz:release:c876007e-89ae-4334-8557-87c7bee30dc0#label:0,musicbrainz:release:c876007e-89ae-4334-8557-87c7bee30dc0,musicbrainz:label:c09c1451-175c-494c-9ed5-8ef6b705e492,MusicBrainz,Disques Déesse,DPX 708
+musicbrainz:release:46a0ae5d-0556-4f27-bb2f-e32d64d6429d#label:0,musicbrainz:release:46a0ae5d-0556-4f27-bb2f-e32d64d6429d,musicbrainz:label:e15c1aca-e2e5-41e1-9ecb-9110aec79b09,MusicBrainz,ABM,ABM 1011
+musicbrainz:release:19d6c2be-9671-4dc0-b738-463086ea0d04#label:0,musicbrainz:release:19d6c2be-9671-4dc0-b738-463086ea0d04,musicbrainz:label:557f4367-685f-48b7-8e5e-7d7c3a63bdbb,MusicBrainz,Wip Records,863 005
+musicbrainz:release:380673b5-cbc8-4e5d-9296-f105411c98bc#label:0,musicbrainz:release:380673b5-cbc8-4e5d-9296-f105411c98bc,musicbrainz:label:cdd7c1fb-7d78-432d-a8d1-3096d106550a,MusicBrainz,Asmodee Productions,APM 030
+musicbrainz:release:0dcfa82f-8aa5-4f19-8e34-616f39a24712#label:0,musicbrainz:release:0dcfa82f-8aa5-4f19-8e34-616f39a24712,musicbrainz:label:5f86e467-1e78-4fc8-bff4-f1d02d2b8a9c,MusicBrainz,CRC Records,2933 128
+musicbrainz:release:b0db7ed4-83fa-4eb3-afbf-952c02172b97#label:0,musicbrainz:release:b0db7ed4-83fa-4eb3-afbf-952c02172b97,musicbrainz:label:993af7f6-bb99-456b-83e7-5e728ea80a0e,MusicBrainz,Harvest,2 C 168-63410/11
+musicbrainz:release:3db777c8-5072-49df-85d1-3a88e0297fc0#label:0,musicbrainz:release:3db777c8-5072-49df-85d1-3a88e0297fc0,musicbrainz:label:97ae117d-997e-4c65-a9b9-e557b86219ef,MusicBrainz,Royal Flush Records,RF054
+musicbrainz:release:bfb36341-5374-4b07-9302-477e9726e5b6#label:0,musicbrainz:release:bfb36341-5374-4b07-9302-477e9726e5b6,musicbrainz:label:9870539c-91b1-4c6e-8a1a-fb68b1b6b1fc,MusicBrainz,Le Diable Au Core,LDAC 02
+musicbrainz:release:3a3b7c5f-e80a-4302-9b60-4127b00da56a#label:0,musicbrainz:release:3a3b7c5f-e80a-4302-9b60-4127b00da56a,musicbrainz:label:8e479e57-ef44-490c-b75d-cd28df89bf1b,MusicBrainz,Motown,45027
+musicbrainz:release:85745cd4-530e-3db0-a835-3ff7ae49df9b#label:0,musicbrainz:release:85745cd4-530e-3db0-a835-3ff7ae49df9b,musicbrainz:label:a92d1684-4edb-48aa-b913-30e9da213004,MusicBrainz,Def Jam Recordings,BEAST 2
+musicbrainz:release:9ccdfda1-a7ee-45cd-bd71-1fc249f01a49#label:0,musicbrainz:release:9ccdfda1-a7ee-45cd-bd71-1fc249f01a49,musicbrainz:label:73f088ad-6bd5-45c0-b060-9882c08e9830,MusicBrainz,Ruby,RUB 152
+musicbrainz:release:6f941317-8b23-4de4-803e-4518686603f9#label:0,musicbrainz:release:6f941317-8b23-4de4-803e-4518686603f9,musicbrainz:label:73f088ad-6bd5-45c0-b060-9882c08e9830,MusicBrainz,Ruby,RUB 207
+musicbrainz:release:31e34e64-1ae6-4f98-9f04-2a7c09b755b2#label:0,musicbrainz:release:31e34e64-1ae6-4f98-9f04-2a7c09b755b2,musicbrainz:label:c029628b-6633-439e-bcee-ed02e8a338f7,MusicBrainz,EMI,7243 4 99046 1 3
+musicbrainz:release:571994e2-e408-42f7-9e2f-f2bada340c5e#label:0,musicbrainz:release:571994e2-e408-42f7-9e2f-f2bada340c5e,musicbrainz:label:f1ca0074-59ef-4850-82a4-91a6b364c81e,MusicBrainz,Ariston,AR/00815
+musicbrainz:release:96a4ccb1-3d8f-4e11-83a3-41e2d345d365#label:0,musicbrainz:release:96a4ccb1-3d8f-4e11-83a3-41e2d345d365,musicbrainz:label:97ff8689-725a-4340-bd13-b65ab23eed8b,MusicBrainz,CGD,9031 71085-1
+musicbrainz:release:c4b12afa-db0a-465a-9137-018911062950#label:0,musicbrainz:release:c4b12afa-db0a-465a-9137-018911062950,musicbrainz:label:6453141f-fc55-4f4a-84ed-13ec975700c1,MusicBrainz,Do It Youssef!,DO IT 44-02
+musicbrainz:release:715cf8f6-2557-4133-a639-2eed76d24b55#label:0,musicbrainz:release:715cf8f6-2557-4133-a639-2eed76d24b55,musicbrainz:label:5d7dc3b6-176e-46c1-97cb-7e4416e10594,MusicBrainz,Irma Casadiprimordine,ICP 042
+musicbrainz:release:9f0da918-5dac-444a-9f63-a081690cd183#label:0,musicbrainz:release:9f0da918-5dac-444a-9f63-a081690cd183,musicbrainz:label:45aebe59-0fed-447a-bdc7-0763a0983ff4,MusicBrainz,DFC,DFC 1498
+musicbrainz:release:2cc11c24-f50f-41b2-ae57-7eb7b5641c1c#label:0,musicbrainz:release:2cc11c24-f50f-41b2-ae57-7eb7b5641c1c,musicbrainz:label:c029628b-6633-439e-bcee-ed02e8a338f7,MusicBrainz,EMI,14 1186926
+musicbrainz:release:ed12afb6-6648-4438-8d89-fa5fd17f64b7#label:0,musicbrainz:release:ed12afb6-6648-4438-8d89-fa5fd17f64b7,musicbrainz:label:2ae08225-a70d-4558-86da-3765e600d42f,MusicBrainz,Work White,WORKW-11
+musicbrainz:release:4b1897c4-aec9-4093-9461-e4b89f559e51#label:0,musicbrainz:release:4b1897c4-aec9-4093-9461-e4b89f559e51,musicbrainz:label:95f0cde7-8db2-43f0-9d0b-99ce9f94af5c,MusicBrainz,Dureco Benelux,5151
+musicbrainz:release:2d85652f-6461-32d7-bc62-c698de744ca3#label:0,musicbrainz:release:2d85652f-6461-32d7-bc62-c698de744ca3,musicbrainz:label:b2eebd87-811e-48d1-9968-8e20eeecfcab,MusicBrainz,Situation Two,656.029
+musicbrainz:release:d0f5365d-7023-440e-84dc-0310af3c29f7#label:0,musicbrainz:release:d0f5365d-7023-440e-84dc-0310af3c29f7,musicbrainz:label:d327f822-7f6d-43c4-aba6-f4c52bd1760c,MusicBrainz,Dureco,DU 21.840 H
+musicbrainz:release:d0f5365d-7023-440e-84dc-0310af3c29f7#label:1,musicbrainz:release:d0f5365d-7023-440e-84dc-0310af3c29f7,musicbrainz:label:d327f822-7f6d-43c4-aba6-f4c52bd1760c,MusicBrainz,Dureco,DU 21.841 H
+musicbrainz:release:d0f5365d-7023-440e-84dc-0310af3c29f7#label:2,musicbrainz:release:d0f5365d-7023-440e-84dc-0310af3c29f7,musicbrainz:label:ae3b2899-433b-466a-b197-4e8145b7ab10,MusicBrainz,Pink Elephant,PE 22.551 H
+musicbrainz:release:d0f5365d-7023-440e-84dc-0310af3c29f7#label:3,musicbrainz:release:d0f5365d-7023-440e-84dc-0310af3c29f7,musicbrainz:label:ae3b2899-433b-466a-b197-4e8145b7ab10,MusicBrainz,Pink Elephant,PE 22.551-H
+musicbrainz:release:c47d3bdf-da0c-4b5c-b669-e01e17e747e0#label:0,musicbrainz:release:c47d3bdf-da0c-4b5c-b669-e01e17e747e0,musicbrainz:label:34b1f8a5-2e28-47a3-8e7d-22b6f9441f77,MusicBrainz,Telstar Music,2958
+musicbrainz:release:c47d3bdf-da0c-4b5c-b669-e01e17e747e0#label:1,musicbrainz:release:c47d3bdf-da0c-4b5c-b669-e01e17e747e0,musicbrainz:label:34b1f8a5-2e28-47a3-8e7d-22b6f9441f77,MusicBrainz,Telstar Music,TS 2958 TF
+musicbrainz:release:53642202-ad7a-46f5-80c3-4cdda8fbd16e#label:0,musicbrainz:release:53642202-ad7a-46f5-80c3-4cdda8fbd16e,musicbrainz:label:da5c759b-4c30-472f-8f76-fa5cca17f02d,MusicBrainz,Corduroy Records,CS 705
+musicbrainz:release:f01dee9a-392a-41bf-9b88-767356a88ece#label:0,musicbrainz:release:f01dee9a-392a-41bf-9b88-767356a88ece,musicbrainz:label:34b1f8a5-2e28-47a3-8e7d-22b6f9441f77,MusicBrainz,Telstar Music,TPO 11911 TL
+musicbrainz:release:33e3f7dc-9a3e-4f03-9662-d1ec0dfe8d53#label:0,musicbrainz:release:33e3f7dc-9a3e-4f03-9662-d1ec0dfe8d53,musicbrainz:release:33e3f7dc-9a3e-4f03-9662-d1ec0dfe8d53#label:0,MusicBrainz,,AR 831014
+musicbrainz:release:3e257547-51ba-449c-b25d-ca080da2fea0#label:0,musicbrainz:release:3e257547-51ba-449c-b25d-ca080da2fea0,musicbrainz:label:87f4da36-9344-43d0-9961-ccc14981a75e,MusicBrainz,Teeny Records,T. 5084
+musicbrainz:release:3e257547-51ba-449c-b25d-ca080da2fea0#label:1,musicbrainz:release:3e257547-51ba-449c-b25d-ca080da2fea0,musicbrainz:label:87f4da36-9344-43d0-9961-ccc14981a75e,MusicBrainz,Teeny Records,T.5084
+musicbrainz:release:08580a7a-fbac-4b51-87bf-d6ac18fb1a66#label:0,musicbrainz:release:08580a7a-fbac-4b51-87bf-d6ac18fb1a66,musicbrainz:label:ec99d584-54ef-48a6-aed0-02c41cb70603,MusicBrainz,Ivory Tower Records,Elf 65.233
+musicbrainz:release:8054b78e-3d52-472d-ad48-b19fb527fff5#label:0,musicbrainz:release:8054b78e-3d52-472d-ad48-b19fb527fff5,musicbrainz:label:41f9d77f-36bf-403c-b1a1-679eb38c43f7,MusicBrainz,Elf Provinciën,6567
+musicbrainz:release:cc1d1f08-0490-4082-ae9d-26c848afde87#label:0,musicbrainz:release:cc1d1f08-0490-4082-ae9d-26c848afde87,musicbrainz:label:d267561a-3520-45e9-b5d7-3658f648e28c,MusicBrainz,Hjernespind,HS10
+musicbrainz:release:a0971f55-d366-4302-b1e9-53cdafec0343#label:0,musicbrainz:release:a0971f55-d366-4302-b1e9-53cdafec0343,musicbrainz:label:8f638ddb-131a-4cc3-b3d4-7ebdac201b55,MusicBrainz,Epic,EPC 65536

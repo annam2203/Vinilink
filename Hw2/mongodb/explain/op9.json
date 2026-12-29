@@ -1,0 +1,448 @@
+{
+    "explainVersion": "1",
+    "stages": [
+      {
+        "$cursor": {
+          "queryPlanner": {
+            "namespace": "music_catalog_structured.release_artists",
+            "parsedQuery": {
+              "artist_id": {
+                "$eq": "discogs:artist:2296237"
+              }
+            },
+            "indexFilterSet": false,
+            "queryHash": "9AF83B46",
+            "planCacheShapeHash": "9AF83B46",
+            "planCacheKey": "AE545CE8",
+            "optimizationTimeMillis": 0,
+            "maxIndexedOrSolutionsReached": false,
+            "maxIndexedAndSolutionsReached": false,
+            "maxScansToExplodeReached": false,
+            "prunedSimilarIndexes": false,
+            "winningPlan": {
+              "isCached": false,
+              "stage": "PROJECTION_COVERED",
+              "transformBy": {
+                "release_id": 1,
+                "_id": 0
+              },
+              "inputStage": {
+                "stage": "DISTINCT_SCAN",
+                "keyPattern": {
+                  "artist_id": 1,
+                  "release_id": 1
+                },
+                "indexName": "artist_id_1_release_id_1",
+                "isMultiKey": false,
+                "multiKeyPaths": {
+                  "artist_id": [],
+                  "release_id": []
+                },
+                "isUnique": false,
+                "isSparse": false,
+                "isPartial": false,
+                "indexVersion": 2,
+                "direction": "forward",
+                "indexBounds": {
+                  "artist_id": [
+                    "[\"discogs:artist:2296237\", \"discogs:artist:2296237\"]"
+                  ],
+                  "release_id": ["[MinKey, MaxKey]"]
+                }
+              }
+            },
+            "rejectedPlans": []
+          },
+          "executionStats": {
+            "executionSuccess": true,
+            "nReturned": 4,
+            "executionTimeMillis": 1528,
+            "totalKeysExamined": 5,
+            "totalDocsExamined": 0,
+            "executionStages": {
+              "isCached": false,
+              "stage": "PROJECTION_COVERED",
+              "nReturned": 4,
+              "executionTimeMillisEstimate": 0,
+              "works": 5,
+              "advanced": 4,
+              "needTime": 0,
+              "needYield": 0,
+              "saveState": 1,
+              "restoreState": 1,
+              "isEOF": 1,
+              "transformBy": {
+                "release_id": 1,
+                "_id": 0
+              },
+              "inputStage": {
+                "stage": "DISTINCT_SCAN",
+                "nReturned": 4,
+                "executionTimeMillisEstimate": 0,
+                "works": 5,
+                "advanced": 4,
+                "needTime": 0,
+                "needYield": 0,
+                "saveState": 1,
+                "restoreState": 1,
+                "isEOF": 1,
+                "keyPattern": {
+                  "artist_id": 1,
+                  "release_id": 1
+                },
+                "indexName": "artist_id_1_release_id_1",
+                "isMultiKey": false,
+                "multiKeyPaths": {
+                  "artist_id": [],
+                  "release_id": []
+                },
+                "isUnique": false,
+                "isSparse": false,
+                "isPartial": false,
+                "indexVersion": 2,
+                "direction": "forward",
+                "indexBounds": {
+                  "artist_id": [
+                    "[\"discogs:artist:2296237\", \"discogs:artist:2296237\"]"
+                  ],
+                  "release_id": ["[MinKey, MaxKey]"]
+                },
+                "keysExamined": 5
+              }
+            }
+          }
+        },
+        "nReturned": 4,
+        "executionTimeMillisEstimate": 1
+      },
+      {
+        "$groupByDistinctScan": {
+          "newRoot": { "_id": "$release_id" }
+        },
+        "nReturned": 4,
+        "executionTimeMillisEstimate": 1
+      },
+      {
+        "$project": {
+          "_id": true,
+          "edizione": "$_id"
+        },
+        "nReturned": 4,
+        "executionTimeMillisEstimate": 1
+      },
+      {
+        "$lookup": {
+          "from": "release_artists",
+          "as": "credito",
+          "localField": "edizione",
+          "foreignField": "release_id",
+          "let": {},
+          "pipeline": [
+            {
+              "$match": {
+                "artist_id": {
+                  "$not": {
+                    "$in": [
+                      "discogs:artist:194",
+                      "discogs:artist:2296237"
+                    ]
+                  }
+                }
+              }
+            }
+          ],
+          "unwinding": {
+            "preserveNullAndEmptyArrays": false
+          }
+        },
+        "totalDocsExamined": 10,
+        "totalKeysExamined": 20,
+        "collectionScans": 0,
+        "indexesUsed": ["release_id_1_artist_id_1"],
+        "nReturned": 9,
+        "executionTimeMillisEstimate": 3
+      },
+      {
+        "$group": { "_id": "$credito.artist_id" },
+        "maxAccumulatorMemoryUsageBytes": {},
+        "totalOutputDataSizeBytes": 1551,
+        "usedDisk": false,
+        "spills": 0,
+        "spilledDataStorageSize": 0,
+        "numBytesSpilledEstimate": 0,
+        "spilledRecords": 0,
+        "nReturned": 6,
+        "executionTimeMillisEstimate": 3
+      },
+      {
+        "$lookup": {
+          "from": "release_artists",
+          "as": "credito",
+          "localField": "_id",
+          "foreignField": "artist_id",
+          "unwinding": {
+            "preserveNullAndEmptyArrays": false
+          }
+        },
+        "totalDocsExamined": 12200,
+        "totalKeysExamined": 12200,
+        "collectionScans": 0,
+        "indexesUsed": ["artist_id_1_release_id_1"],
+        "nReturned": 6479,
+        "executionTimeMillisEstimate": 118
+      },
+      {
+        "$group": {
+          "_id": "$credito.release_id",
+          "diretti": { "$addToSet": "$_id" }
+        },
+        "maxAccumulatorMemoryUsageBytes": {
+          "diretti": 488463
+        },
+        "totalOutputDataSizeBytes": 1226800,
+        "usedDisk": false,
+        "spills": 0,
+        "spilledDataStorageSize": 0,
+        "numBytesSpilledEstimate": 0,
+        "spilledRecords": 0,
+        "nReturned": 3125,
+        "executionTimeMillisEstimate": 157
+      },
+      {
+        "$project": {
+          "_id": true,
+          "diretti": true,
+          "edizione": "$_id"
+        },
+        "nReturned": 3125,
+        "executionTimeMillisEstimate": 157
+      },
+      {
+        "$lookup": {
+          "from": "release_artists",
+          "as": "credito",
+          "localField": "edizione",
+          "foreignField": "release_id",
+          "let": {},
+          "pipeline": [
+            {
+              "$match": {
+                "artist_id": {
+                  "$not": {
+                    "$in": [
+                      "discogs:artist:194",
+                      "discogs:artist:2296237"
+                    ]
+                  }
+                }
+              }
+            }
+          ],
+          "unwinding": {
+            "preserveNullAndEmptyArrays": false
+          }
+        },
+        "totalDocsExamined": 29965,
+        "totalKeysExamined": 33115,
+        "collectionScans": 0,
+        "indexesUsed": ["release_id_1_artist_id_1"],
+        "nReturned": 29963,
+        "executionTimeMillisEstimate": 1523
+      },
+      {
+        "$group": {
+          "_id": "$credito.artist_id",
+          "collaborazioni": {
+            "$min": {
+              "$cond": [
+                {
+                  "$in": [
+                    "$credito.artist_id",
+                    "$diretti"
+                  ]
+                },
+                { "$const": 1 },
+                { "$const": 2 }
+              ]
+            }
+          }
+        },
+        "maxAccumulatorMemoryUsageBytes": {
+          "collaborazioni": 236016
+        },
+        "totalOutputDataSizeBytes": 953990,
+        "usedDisk": false,
+        "spills": 0,
+        "spilledDataStorageSize": 0,
+        "numBytesSpilledEstimate": 0,
+        "spilledRecords": 0,
+        "nReturned": 3278,
+        "executionTimeMillisEstimate": 1524
+      },
+      {
+        "$group": {
+          "_id": "$collaborazioni",
+          "artisti": { "$sum": { "$const": 1 } }
+        },
+        "maxAccumulatorMemoryUsageBytes": {
+          "artisti": 256
+        },
+        "totalOutputDataSizeBytes": 490,
+        "usedDisk": false,
+        "spills": 0,
+        "spilledDataStorageSize": 0,
+        "numBytesSpilledEstimate": 0,
+        "spilledRecords": 0,
+        "nReturned": 2,
+        "executionTimeMillisEstimate": 1524
+      },
+      {
+        "$sort": { "sortKey": { "_id": 1 } },
+        "totalDataSizeSortedBytesEstimate": 506,
+        "usedDisk": false,
+        "spills": 0,
+        "spilledDataStorageSize": 0,
+        "nReturned": 2,
+        "executionTimeMillisEstimate": 1524
+      },
+      {
+        "$project": {
+          "artisti": true,
+          "collaborazioni": "$_id",
+          "_id": false
+        },
+        "nReturned": 2,
+        "executionTimeMillisEstimate": 1524
+      }
+    ],
+    "queryShapeHash": "F588A4AE6FB7750BC1A2BCDF2FA559FAC8DFB0117369C733C790A4D44A7E423E",
+    "serverInfo": {
+      "host": "LAPTOP-QGQ17FCA",
+      "port": 27019,
+      "version": "8.0.38",
+      "gitVersion": "b2f7afe3a6838999fd375c7a7ea678189f795568"
+    },
+    "serverParameters": {
+      "internalQueryFacetBufferSizeBytes": 104857600,
+      "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+      "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+      "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+      "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+      "internalQueryProhibitBlockingMergeOnMongoS": 0,
+      "internalQueryMaxAddToSetBytes": 104857600,
+      "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+      "internalQueryFrameworkControl": "trySbeRestricted",
+      "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+    },
+    "command": {
+      "aggregate": "release_artists",
+      "pipeline": [
+        {
+          "$match": {
+            "artist_id": "discogs:artist:2296237"
+          }
+        },
+        { "$group": { "_id": "$release_id" } },
+        { "$project": { "edizione": "$_id" } },
+        {
+          "$lookup": {
+            "from": "release_artists",
+            "localField": "edizione",
+            "foreignField": "release_id",
+            "as": "credito"
+          }
+        },
+        { "$unwind": "$credito" },
+        {
+          "$match": {
+            "credito.artist_id": {
+              "$nin": [
+                "discogs:artist:2296237",
+                "discogs:artist:194"
+              ]
+            }
+          }
+        },
+        {
+          "$group": { "_id": "$credito.artist_id" }
+        },
+        {
+          "$lookup": {
+            "from": "release_artists",
+            "localField": "_id",
+            "foreignField": "artist_id",
+            "as": "credito"
+          }
+        },
+        { "$unwind": "$credito" },
+        {
+          "$group": {
+            "_id": "$credito.release_id",
+            "diretti": { "$addToSet": "$_id" }
+          }
+        },
+        {
+          "$project": {
+            "edizione": "$_id",
+            "diretti": 1
+          }
+        },
+        {
+          "$lookup": {
+            "from": "release_artists",
+            "localField": "edizione",
+            "foreignField": "release_id",
+            "as": "credito"
+          }
+        },
+        { "$unwind": "$credito" },
+        {
+          "$match": {
+            "credito.artist_id": {
+              "$nin": [
+                "discogs:artist:2296237",
+                "discogs:artist:194"
+              ]
+            }
+          }
+        },
+        {
+          "$group": {
+            "_id": "$credito.artist_id",
+            "collaborazioni": {
+              "$min": {
+                "$cond": [
+                  {
+                    "$in": [
+                      "$credito.artist_id",
+                      "$diretti"
+                    ]
+                  },
+                  1,
+                  2
+                ]
+              }
+            }
+          }
+        },
+        {
+          "$group": {
+            "_id": "$collaborazioni",
+            "artisti": { "$sum": 1 }
+          }
+        },
+        { "$sort": { "_id": 1 } },
+        {
+          "$project": {
+            "_id": 0,
+            "collaborazioni": "$_id",
+            "artisti": 1
+          }
+        }
+      ],
+      "cursor": {},
+      "maxTimeMS": 60000,
+      "$db": "music_catalog_structured"
+    },
+    "ok": 1
+  }

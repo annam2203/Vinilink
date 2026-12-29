@@ -1,0 +1,968 @@
+[
+ {
+  "_id": "musicbrainz:release:00a3c904-9e55-487b-b560-2ba00359da47#media:1",
+  "release_id": "musicbrainz:release:00a3c904-9e55-487b-b560-2ba00359da47",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "7\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:08580a7a-fbac-4b51-87bf-d6ac18fb1a66#media:1",
+  "release_id": "musicbrainz:release:08580a7a-fbac-4b51-87bf-d6ac18fb1a66",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "7\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:096b46f3-fae3-4137-b30f-53374725910b#media:1",
+  "release_id": "musicbrainz:release:096b46f3-fae3-4137-b30f-53374725910b",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "7\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:0dcfa82f-8aa5-4f19-8e34-616f39a24712#media:1",
+  "release_id": "musicbrainz:release:0dcfa82f-8aa5-4f19-8e34-616f39a24712",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "6"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:0f9e9663-0d14-4652-9ac6-d25b1c5df0bd#media:1",
+  "release_id": "musicbrainz:release:0f9e9663-0d14-4652-9ac6-d25b1c5df0bd",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "12"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:0f9e9663-0d14-4652-9ac6-d25b1c5df0bd#media:2",
+  "release_id": "musicbrainz:release:0f9e9663-0d14-4652-9ac6-d25b1c5df0bd",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "2"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "12"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:19d6c2be-9671-4dc0-b738-463086ea0d04#media:1",
+  "release_id": "musicbrainz:release:19d6c2be-9671-4dc0-b738-463086ea0d04",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "16"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:211607b3-f96b-4020-9bf7-caa506cb0a80#media:1",
+  "release_id": "musicbrainz:release:211607b3-f96b-4020-9bf7-caa506cb0a80",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "7\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:2bac861c-61ff-4134-aa59-b5435d2f7f31#media:1",
+  "release_id": "musicbrainz:release:2bac861c-61ff-4134-aa59-b5435d2f7f31",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "5"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:2bac861c-61ff-4134-aa59-b5435d2f7f31#media:2",
+  "release_id": "musicbrainz:release:2bac861c-61ff-4134-aa59-b5435d2f7f31",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "2"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "4"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:2bac861c-61ff-4134-aa59-b5435d2f7f31#media:3",
+  "release_id": "musicbrainz:release:2bac861c-61ff-4134-aa59-b5435d2f7f31",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "3"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "6"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:2be7edb1-5d47-459c-ae33-e0e32b50516d#media:1",
+  "release_id": "musicbrainz:release:2be7edb1-5d47-459c-ae33-e0e32b50516d",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "17"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:2cc11c24-f50f-41b2-ae57-7eb7b5641c1c#media:1",
+  "release_id": "musicbrainz:release:2cc11c24-f50f-41b2-ae57-7eb7b5641c1c",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:2d85652f-6461-32d7-bc62-c698de744ca3#media:1",
+  "release_id": "musicbrainz:release:2d85652f-6461-32d7-bc62-c698de744ca3",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "8"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:302f7f1a-e55f-4074-8b76-71a81adef4ca#media:1",
+  "release_id": "musicbrainz:release:302f7f1a-e55f-4074-8b76-71a81adef4ca",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "10\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:31e34e64-1ae6-4f98-9f04-2a7c09b755b2#media:1",
+  "release_id": "musicbrainz:release:31e34e64-1ae6-4f98-9f04-2a7c09b755b2",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "9"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:33e3f7dc-9a3e-4f03-9662-d1ec0dfe8d53#media:1",
+  "release_id": "musicbrainz:release:33e3f7dc-9a3e-4f03-9662-d1ec0dfe8d53",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "7\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:35c3966e-36e5-4903-9497-010c679daf4e#media:1",
+  "release_id": "musicbrainz:release:35c3966e-36e5-4903-9497-010c679daf4e",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "4"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:35c3966e-36e5-4903-9497-010c679daf4e#media:2",
+  "release_id": "musicbrainz:release:35c3966e-36e5-4903-9497-010c679daf4e",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "2"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "3"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:380673b5-cbc8-4e5d-9296-f105411c98bc#media:1",
+  "release_id": "musicbrainz:release:380673b5-cbc8-4e5d-9296-f105411c98bc",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:3a3b7c5f-e80a-4302-9b60-4127b00da56a#media:1",
+  "release_id": "musicbrainz:release:3a3b7c5f-e80a-4302-9b60-4127b00da56a",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "10"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:3db777c8-5072-49df-85d1-3a88e0297fc0#media:1",
+  "release_id": "musicbrainz:release:3db777c8-5072-49df-85d1-3a88e0297fc0",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "3"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:3e257547-51ba-449c-b25d-ca080da2fea0#media:1",
+  "release_id": "musicbrainz:release:3e257547-51ba-449c-b25d-ca080da2fea0",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "7\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:46a0ae5d-0556-4f27-bb2f-e32d64d6429d#media:1",
+  "release_id": "musicbrainz:release:46a0ae5d-0556-4f27-bb2f-e32d64d6429d",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "13"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:4b1897c4-aec9-4093-9461-e4b89f559e51#media:1",
+  "release_id": "musicbrainz:release:4b1897c4-aec9-4093-9461-e4b89f559e51",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "7\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:4dab480c-cc93-4d35-9186-ddc34813af2f#media:1",
+  "release_id": "musicbrainz:release:4dab480c-cc93-4d35-9186-ddc34813af2f",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "7\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:53642202-ad7a-46f5-80c3-4cdda8fbd16e#media:1",
+  "release_id": "musicbrainz:release:53642202-ad7a-46f5-80c3-4cdda8fbd16e",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "7\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:571994e2-e408-42f7-9e2f-f2bada340c5e#media:1",
+  "release_id": "musicbrainz:release:571994e2-e408-42f7-9e2f-f2bada340c5e",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "7\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:6369890a-c21a-468c-a9dc-1fd3c3637193#media:1",
+  "release_id": "musicbrainz:release:6369890a-c21a-468c-a9dc-1fd3c3637193",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "7\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "4"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:6f941317-8b23-4de4-803e-4518686603f9#media:1",
+  "release_id": "musicbrainz:release:6f941317-8b23-4de4-803e-4518686603f9",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "7\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:715cf8f6-2557-4133-a639-2eed76d24b55#media:1",
+  "release_id": "musicbrainz:release:715cf8f6-2557-4133-a639-2eed76d24b55",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "4"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:79340462-5afd-449c-8022-58664eec8947#media:1",
+  "release_id": "musicbrainz:release:79340462-5afd-449c-8022-58664eec8947",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "8"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:8054b78e-3d52-472d-ad48-b19fb527fff5#media:1",
+  "release_id": "musicbrainz:release:8054b78e-3d52-472d-ad48-b19fb527fff5",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "7\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:8443c258-181c-4107-9b7c-ee89032a9cec#media:1",
+  "release_id": "musicbrainz:release:8443c258-181c-4107-9b7c-ee89032a9cec",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:85745cd4-530e-3db0-a835-3ff7ae49df9b#media:1",
+  "release_id": "musicbrainz:release:85745cd4-530e-3db0-a835-3ff7ae49df9b",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:96a4ccb1-3d8f-4e11-83a3-41e2d345d365#media:1",
+  "release_id": "musicbrainz:release:96a4ccb1-3d8f-4e11-83a3-41e2d345d365",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "10"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:9ccdfda1-a7ee-45cd-bd71-1fc249f01a49#media:1",
+  "release_id": "musicbrainz:release:9ccdfda1-a7ee-45cd-bd71-1fc249f01a49",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "7\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:9f0da918-5dac-444a-9f63-a081690cd183#media:1",
+  "release_id": "musicbrainz:release:9f0da918-5dac-444a-9f63-a081690cd183",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "5"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:a00537a2-e61e-41ee-8282-6be0198c681a#media:1",
+  "release_id": "musicbrainz:release:a00537a2-e61e-41ee-8282-6be0198c681a",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "4"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:a0971f55-d366-4302-b1e9-53cdafec0343#media:1",
+  "release_id": "musicbrainz:release:a0971f55-d366-4302-b1e9-53cdafec0343",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "11"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:a46c786e-0c04-3699-9116-02576d1e9185#media:1",
+  "release_id": "musicbrainz:release:a46c786e-0c04-3699-9116-02576d1e9185",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "10"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:b0db7ed4-83fa-4eb3-afbf-952c02172b97#media:1",
+  "release_id": "musicbrainz:release:b0db7ed4-83fa-4eb3-afbf-952c02172b97",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "13"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:b0db7ed4-83fa-4eb3-afbf-952c02172b97#media:2",
+  "release_id": "musicbrainz:release:b0db7ed4-83fa-4eb3-afbf-952c02172b97",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "2"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "13"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:b131cde0-5f2b-4067-aedc-2d372ee07bc0#media:1",
+  "release_id": "musicbrainz:release:b131cde0-5f2b-4067-aedc-2d372ee07bc0",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "7\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:b1de0125-4271-4332-9473-21d6dc38ba9b#media:1",
+  "release_id": "musicbrainz:release:b1de0125-4271-4332-9473-21d6dc38ba9b",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "14"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:b3364ee6-9e8e-48f5-be93-147a04ab1020#media:1",
+  "release_id": "musicbrainz:release:b3364ee6-9e8e-48f5-be93-147a04ab1020",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "6"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:b3364ee6-9e8e-48f5-be93-147a04ab1020#media:2",
+  "release_id": "musicbrainz:release:b3364ee6-9e8e-48f5-be93-147a04ab1020",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "2"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "4"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:b3364ee6-9e8e-48f5-be93-147a04ab1020#media:3",
+  "release_id": "musicbrainz:release:b3364ee6-9e8e-48f5-be93-147a04ab1020",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "3"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "3"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:b3364ee6-9e8e-48f5-be93-147a04ab1020#media:4",
+  "release_id": "musicbrainz:release:b3364ee6-9e8e-48f5-be93-147a04ab1020",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "4"
+  },
+  "format": "CD",
+  "title": "",
+  "track_count": {
+   "$numberInt": "8"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:b3364ee6-9e8e-48f5-be93-147a04ab1020#media:5",
+  "release_id": "musicbrainz:release:b3364ee6-9e8e-48f5-be93-147a04ab1020",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "5"
+  },
+  "format": "CD",
+  "title": "",
+  "track_count": {
+   "$numberInt": "5"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:b3d17347-e1a4-4886-aff3-50a203861731#media:1",
+  "release_id": "musicbrainz:release:b3d17347-e1a4-4886-aff3-50a203861731",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "A Means to an End / A Rhythm",
+  "track_count": {
+   "$numberInt": "13"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:b3d17347-e1a4-4886-aff3-50a203861731#media:2",
+  "release_id": "musicbrainz:release:b3d17347-e1a4-4886-aff3-50a203861731",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "2"
+  },
+  "format": "12\" Vinyl",
+  "title": "A Purpose / A Landscape",
+  "track_count": {
+   "$numberInt": "13"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:bfb36341-5374-4b07-9302-477e9726e5b6#media:1",
+  "release_id": "musicbrainz:release:bfb36341-5374-4b07-9302-477e9726e5b6",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "4"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:c11d1f66-44ff-4427-828f-ad859d1ce7a6#media:1",
+  "release_id": "musicbrainz:release:c11d1f66-44ff-4427-828f-ad859d1ce7a6",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:c47d3bdf-da0c-4b5c-b669-e01e17e747e0#media:1",
+  "release_id": "musicbrainz:release:c47d3bdf-da0c-4b5c-b669-e01e17e747e0",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "7\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:c4b12afa-db0a-465a-9137-018911062950#media:1",
+  "release_id": "musicbrainz:release:c4b12afa-db0a-465a-9137-018911062950",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "4"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:c518afad-5d2e-4de8-808c-df0978798633#media:1",
+  "release_id": "musicbrainz:release:c518afad-5d2e-4de8-808c-df0978798633",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "3"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:c876007e-89ae-4334-8557-87c7bee30dc0#media:1",
+  "release_id": "musicbrainz:release:c876007e-89ae-4334-8557-87c7bee30dc0",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "3"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:cc1d1f08-0490-4082-ae9d-26c848afde87#media:1",
+  "release_id": "musicbrainz:release:cc1d1f08-0490-4082-ae9d-26c848afde87",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "7\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "3"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:d0f5365d-7023-440e-84dc-0310af3c29f7#media:1",
+  "release_id": "musicbrainz:release:d0f5365d-7023-440e-84dc-0310af3c29f7",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "7\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:d2204baf-1576-4d5e-abce-ea9c59283fe2#media:1",
+  "release_id": "musicbrainz:release:d2204baf-1576-4d5e-abce-ea9c59283fe2",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "7\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:d44923ef-f6ce-4f73-a565-8b197170c8bf#media:1",
+  "release_id": "musicbrainz:release:d44923ef-f6ce-4f73-a565-8b197170c8bf",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "8"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:d99f2f33-72d3-437f-8ff0-0ad2bf2f6452#media:1",
+  "release_id": "musicbrainz:release:d99f2f33-72d3-437f-8ff0-0ad2bf2f6452",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "7\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:e0edcbd7-54f2-4e29-b696-8f3d7ff03aab#media:1",
+  "release_id": "musicbrainz:release:e0edcbd7-54f2-4e29-b696-8f3d7ff03aab",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "7\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "2"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:e17caa2f-7242-4ee4-be53-8af124dfa701#media:1",
+  "release_id": "musicbrainz:release:e17caa2f-7242-4ee4-be53-8af124dfa701",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "12"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:e6f5c220-39c3-436f-a34c-25034ecaca70#media:1",
+  "release_id": "musicbrainz:release:e6f5c220-39c3-436f-a34c-25034ecaca70",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "11"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:ed12afb6-6648-4438-8d89-fa5fd17f64b7#media:1",
+  "release_id": "musicbrainz:release:ed12afb6-6648-4438-8d89-fa5fd17f64b7",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "3"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:ef3fb9e1-210a-4b3a-9922-8d41eeb1301b#media:1",
+  "release_id": "musicbrainz:release:ef3fb9e1-210a-4b3a-9922-8d41eeb1301b",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "7\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "3"
+  },
+  "source_details": {}
+ },
+ {
+  "_id": "musicbrainz:release:f01dee9a-392a-41bf-9b88-767356a88ece#media:1",
+  "release_id": "musicbrainz:release:f01dee9a-392a-41bf-9b88-767356a88ece",
+  "source": "MusicBrainz",
+  "position": {
+   "$numberInt": "1"
+  },
+  "format": "12\" Vinyl",
+  "title": "",
+  "track_count": {
+   "$numberInt": "12"
+  },
+  "source_details": {}
+ }
+]

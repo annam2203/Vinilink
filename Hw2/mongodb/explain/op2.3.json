@@ -1,0 +1,293 @@
+{
+    "explainVersion": "1",
+    "stages": [
+      {
+        "$cursor": {
+          "queryPlanner": {
+            "namespace": "music_catalog_structured.tracks",
+            "parsedQuery": {
+              "$and": [
+                { "position": { "$eq": 6 } },
+                {
+                  "release_id": {
+                    "$eq": "musicbrainz:release:b0db7ed4-83fa-4eb3-afbf-952c02172b97"
+                  }
+                }
+              ]
+            },
+            "indexFilterSet": false,
+            "queryHash": "92A1A41E",
+            "planCacheShapeHash": "92A1A41E",
+            "planCacheKey": "1E861A46",
+            "optimizationTimeMillis": 0,
+            "maxIndexedOrSolutionsReached": false,
+            "maxIndexedAndSolutionsReached": false,
+            "maxScansToExplodeReached": false,
+            "prunedSimilarIndexes": false,
+            "winningPlan": {
+              "isCached": false,
+              "stage": "FETCH",
+              "inputStage": {
+                "stage": "IXSCAN",
+                "keyPattern": {
+                  "release_id": 1,
+                  "position": 1
+                },
+                "indexName": "release_id_1_position_1",
+                "isMultiKey": false,
+                "multiKeyPaths": {
+                  "release_id": [],
+                  "position": []
+                },
+                "isUnique": false,
+                "isSparse": false,
+                "isPartial": false,
+                "indexVersion": 2,
+                "direction": "forward",
+                "indexBounds": {
+                  "release_id": [
+                    "[\"musicbrainz:release:b0db7ed4-83fa-4eb3-afbf-952c02172b97\", \"musicbrainz:release:b0db7ed4-83fa-4eb3-afbf-952c02172b97\"]"
+                  ],
+                  "position": ["[6, 6]"]
+                }
+              }
+            },
+            "rejectedPlans": []
+          },
+          "executionStats": {
+            "executionSuccess": true,
+            "nReturned": 2,
+            "executionTimeMillis": 1,
+            "totalKeysExamined": 2,
+            "totalDocsExamined": 2,
+            "executionStages": {
+              "isCached": false,
+              "stage": "FETCH",
+              "nReturned": 2,
+              "executionTimeMillisEstimate": 0,
+              "works": 3,
+              "advanced": 2,
+              "needTime": 0,
+              "needYield": 0,
+              "saveState": 1,
+              "restoreState": 1,
+              "isEOF": 1,
+              "docsExamined": 2,
+              "alreadyHasObj": 0,
+              "inputStage": {
+                "stage": "IXSCAN",
+                "nReturned": 2,
+                "executionTimeMillisEstimate": 0,
+                "works": 3,
+                "advanced": 2,
+                "needTime": 0,
+                "needYield": 0,
+                "saveState": 1,
+                "restoreState": 1,
+                "isEOF": 1,
+                "keyPattern": {
+                  "release_id": 1,
+                  "position": 1
+                },
+                "indexName": "release_id_1_position_1",
+                "isMultiKey": false,
+                "multiKeyPaths": {
+                  "release_id": [],
+                  "position": []
+                },
+                "isUnique": false,
+                "isSparse": false,
+                "isPartial": false,
+                "indexVersion": 2,
+                "direction": "forward",
+                "indexBounds": {
+                  "release_id": [
+                    "[\"musicbrainz:release:b0db7ed4-83fa-4eb3-afbf-952c02172b97\", \"musicbrainz:release:b0db7ed4-83fa-4eb3-afbf-952c02172b97\"]"
+                  ],
+                  "position": ["[6, 6]"]
+                },
+                "keysExamined": 2,
+                "seeks": 1,
+                "dupsTested": 0,
+                "dupsDropped": 0
+              }
+            }
+          }
+        },
+        "nReturned": 2,
+        "executionTimeMillisEstimate": 0
+      },
+      {
+        "$set": {
+          "parti_id_traccia": {
+            "$split": [
+              {
+                "$arrayElemAt": [
+                  {
+                    "$split": [
+                      "$_id",
+                      { "$const": "#track:" }
+                    ]
+                  },
+                  { "$const": 1 }
+                ]
+              },
+              { "$const": ":" }
+            ]
+          }
+        },
+        "nReturned": 2,
+        "executionTimeMillisEstimate": 0
+      },
+      {
+        "$set": {
+          "ordine_supporto": {
+            "$convert": {
+              "input": {
+                "$arrayElemAt": [
+                  "$parti_id_traccia",
+                  { "$const": 0 }
+                ]
+              },
+              "to": { "$const": "int" },
+              "onError": { "$const": 0 },
+              "onNull": { "$const": 0 }
+            }
+          },
+          "ordine_traccia": {
+            "$convert": {
+              "input": {
+                "$arrayElemAt": [
+                  "$parti_id_traccia",
+                  { "$const": 1 }
+                ]
+              },
+              "to": { "$const": "int" },
+              "onError": { "$const": 0 },
+              "onNull": { "$const": 0 }
+            }
+          }
+        },
+        "nReturned": 2,
+        "executionTimeMillisEstimate": 0
+      },
+      {
+        "$sort": {
+          "sortKey": {
+            "ordine_supporto": 1,
+            "ordine_traccia": 1
+          }
+        },
+        "totalDataSizeSortedBytesEstimate": 1984,
+        "usedDisk": false,
+        "spills": 0,
+        "spilledDataStorageSize": 0,
+        "nReturned": 2,
+        "executionTimeMillisEstimate": 0
+      },
+      {
+        "$project": {
+          "parti_id_traccia": false,
+          "ordine_supporto": false,
+          "ordine_traccia": false,
+          "_id": true
+        },
+        "nReturned": 2,
+        "executionTimeMillisEstimate": 0
+      }
+    ],
+    "queryShapeHash": "BB5B0836B6E2CEFB4AE2A14E06EA84BF3AE06C5175E00E74A81FCBB23CEA2939",
+    "serverInfo": {
+      "host": "LAPTOP-QGQ17FCA",
+      "port": 27019,
+      "version": "8.0.38",
+      "gitVersion": "b2f7afe3a6838999fd375c7a7ea678189f795568"
+    },
+    "serverParameters": {
+      "internalQueryFacetBufferSizeBytes": 104857600,
+      "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+      "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+      "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+      "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+      "internalQueryProhibitBlockingMergeOnMongoS": 0,
+      "internalQueryMaxAddToSetBytes": 104857600,
+      "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+      "internalQueryFrameworkControl": "trySbeRestricted",
+      "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+    },
+    "command": {
+      "aggregate": "tracks",
+      "pipeline": [
+        {
+          "$match": {
+            "release_id": "musicbrainz:release:b0db7ed4-83fa-4eb3-afbf-952c02172b97",
+            "position": 6
+          }
+        },
+        {
+          "$set": {
+            "parti_id_traccia": {
+              "$split": [
+                {
+                  "$arrayElemAt": [
+                    {
+                      "$split": ["$_id", "#track:"]
+                    },
+                    1
+                  ]
+                },
+                ":"
+              ]
+            }
+          }
+        },
+        {
+          "$set": {
+            "ordine_supporto": {
+              "$convert": {
+                "input": {
+                  "$arrayElemAt": [
+                    "$parti_id_traccia",
+                    0
+                  ]
+                },
+                "to": "int",
+                "onError": 0,
+                "onNull": 0
+              }
+            },
+            "ordine_traccia": {
+              "$convert": {
+                "input": {
+                  "$arrayElemAt": [
+                    "$parti_id_traccia",
+                    1
+                  ]
+                },
+                "to": "int",
+                "onError": 0,
+                "onNull": 0
+              }
+            }
+          }
+        },
+        {
+          "$sort": {
+            "ordine_supporto": 1,
+            "ordine_traccia": 1
+          }
+        },
+        {
+          "$unset": [
+            "parti_id_traccia",
+            "ordine_supporto",
+            "ordine_traccia"
+          ]
+        }
+      ],
+      "cursor": {},
+      "maxTimeMS": 60000,
+      "$db": "music_catalog_structured"
+    },
+    "ok": 1
+  }

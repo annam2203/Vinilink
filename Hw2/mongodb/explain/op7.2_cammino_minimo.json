@@ -1,0 +1,1192 @@
+{
+  "explainVersion": "1",
+  "stages": [
+    {
+      "$cursor": {
+        "queryPlanner": {
+          "namespace": "music_catalog_structured.artists",
+          "parsedQuery": {
+            "_id": {
+              "$in": [
+                "discogs:artist:10263",
+                "discogs:artist:81013"
+              ]
+            }
+          },
+          "indexFilterSet": false,
+          "queryHash": "D833D309",
+          "planCacheShapeHash": "D833D309",
+          "planCacheKey": "4E80ABC9",
+          "optimizationTimeMillis": 15,
+          "maxIndexedOrSolutionsReached": false,
+          "maxIndexedAndSolutionsReached": false,
+          "maxScansToExplodeReached": false,
+          "prunedSimilarIndexes": false,
+          "winningPlan": {
+            "isCached": false,
+            "stage": "PROJECTION_DEFAULT",
+            "transformBy": {
+              "origine": "$_id",
+              "nodo": "$_id",
+              "tappe": [
+                "$_id"
+              ],
+              "salti": {
+                "$const": 0
+              },
+              "_id": false
+            },
+            "inputStage": {
+              "stage": "IXSCAN",
+              "keyPattern": {
+                "_id": 1
+              },
+              "indexName": "_id_",
+              "isMultiKey": false,
+              "isUnique": true,
+              "isSparse": false,
+              "isPartial": false,
+              "indexVersion": 2,
+              "direction": "forward",
+              "indexBounds": {
+                "_id": [
+                  "[\"discogs:artist:10263\", \"discogs:artist:10263\"]",
+                  "[\"discogs:artist:81013\", \"discogs:artist:81013\"]"
+                ]
+              }
+            }
+          },
+          "rejectedPlans": []
+        },
+        "executionStats": {
+          "executionSuccess": true,
+          "nReturned": 2,
+          "executionTimeMillis": 214744,
+          "totalKeysExamined": 4,
+          "totalDocsExamined": 0,
+          "executionStages": {
+            "isCached": false,
+            "stage": "PROJECTION_DEFAULT",
+            "nReturned": 2,
+            "executionTimeMillisEstimate": 0,
+            "works": 4,
+            "advanced": 2,
+            "needTime": 1,
+            "needYield": 0,
+            "saveState": 1,
+            "restoreState": 1,
+            "isEOF": 1,
+            "transformBy": {
+              "origine": "$_id",
+              "nodo": "$_id",
+              "tappe": [
+                "$_id"
+              ],
+              "salti": {
+                "$const": 0
+              },
+              "_id": false
+            },
+            "inputStage": {
+              "stage": "IXSCAN",
+              "nReturned": 2,
+              "executionTimeMillisEstimate": 0,
+              "works": 4,
+              "advanced": 2,
+              "needTime": 1,
+              "needYield": 0,
+              "saveState": 1,
+              "restoreState": 1,
+              "isEOF": 1,
+              "keyPattern": {
+                "_id": 1
+              },
+              "indexName": "_id_",
+              "isMultiKey": false,
+              "isUnique": true,
+              "isSparse": false,
+              "isPartial": false,
+              "indexVersion": 2,
+              "direction": "forward",
+              "indexBounds": {
+                "_id": [
+                  "[\"discogs:artist:10263\", \"discogs:artist:10263\"]",
+                  "[\"discogs:artist:81013\", \"discogs:artist:81013\"]"
+                ]
+              },
+              "keysExamined": 4,
+              "seeks": 2,
+              "dupsTested": 0,
+              "dupsDropped": 0
+            }
+          }
+        }
+      },
+      "nReturned": {
+        "$numberLong": "2"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "2"
+      }
+    },
+    {
+      "$set": {
+        "chiave": {
+          "$cond": [
+            {
+              "$eq": [
+                "$salti",
+                {
+                  "$const": 0
+                }
+              ]
+            },
+            "$nodo",
+            {
+              "$const": null
+            }
+          ]
+        }
+      },
+      "nReturned": {
+        "$numberLong": "2"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "2"
+      }
+    },
+    {
+      "$lookup": {
+        "from": "release_artists",
+        "as": "credito",
+        "localField": "chiave",
+        "foreignField": "artist_id",
+        "unwinding": {
+          "preserveNullAndEmptyArrays": true
+        }
+      },
+      "totalDocsExamined": {
+        "$numberLong": "10445"
+      },
+      "totalKeysExamined": {
+        "$numberLong": "10445"
+      },
+      "collectionScans": {
+        "$numberLong": "0"
+      },
+      "indexesUsed": [
+        "artist_id_1_release_id_1"
+      ],
+      "nReturned": {
+        "$numberLong": "8083"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "2161"
+      }
+    },
+    {
+      "$project": {
+        "_id": true,
+        "stati": [
+          {
+            "origine": "$origine",
+            "nodo": "$nodo",
+            "tappe": "$tappe",
+            "salti": "$salti"
+          },
+          {
+            "origine": "$origine",
+            "nodo": "$credito.release_id",
+            "salti": {
+              "$const": 1
+            },
+            "tappe": {
+              "$concatArrays": [
+                "$tappe",
+                [
+                  "$credito.release_id"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "nReturned": {
+        "$numberLong": "8083"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "2221"
+      }
+    },
+    {
+      "$unwind": {
+        "path": "$stati"
+      },
+      "nReturned": {
+        "$numberLong": "16166"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "2221"
+      }
+    },
+    {
+      "$match": {
+        "stati.nodo": {
+          "$type": [
+            2
+          ]
+        }
+      },
+      "nReturned": {
+        "$numberLong": "16166"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "2221"
+      }
+    },
+    {
+      "$group": {
+        "_id": {
+          "origine": "$stati.origine",
+          "nodo": "$stati.nodo"
+        },
+        "minimo": {
+          "$top": {
+            "output": "$stati",
+            "sortBy": {
+              "stati.salti": 1
+            }
+          }
+        }
+      },
+      "maxAccumulatorMemoryUsageBytes": {
+        "minimo": {
+          "$numberLong": "4240954"
+        }
+      },
+      "totalOutputDataSizeBytes": {
+        "$numberLong": "4530593"
+      },
+      "usedDisk": false,
+      "spills": {
+        "$numberLong": "0"
+      },
+      "spilledDataStorageSize": {
+        "$numberLong": "0"
+      },
+      "numBytesSpilledEstimate": {
+        "$numberLong": "0"
+      },
+      "spilledRecords": {
+        "$numberLong": "0"
+      },
+      "nReturned": {
+        "$numberLong": "3748"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "2344"
+      }
+    },
+    {
+      "$replaceRoot": {
+        "newRoot": "$minimo"
+      },
+      "nReturned": {
+        "$numberLong": "3748"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "2344"
+      }
+    },
+    {
+      "$set": {
+        "chiave": {
+          "$cond": [
+            {
+              "$eq": [
+                "$salti",
+                {
+                  "$const": 1
+                }
+              ]
+            },
+            "$nodo",
+            {
+              "$const": null
+            }
+          ]
+        }
+      },
+      "nReturned": {
+        "$numberLong": "3748"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "2344"
+      }
+    },
+    {
+      "$lookup": {
+        "from": "release_artists",
+        "as": "credito",
+        "localField": "chiave",
+        "foreignField": "release_id",
+        "unwinding": {
+          "preserveNullAndEmptyArrays": true
+        }
+      },
+      "totalDocsExamined": {
+        "$numberLong": "30367"
+      },
+      "totalKeysExamined": {
+        "$numberLong": "30367"
+      },
+      "collectionScans": {
+        "$numberLong": "0"
+      },
+      "indexesUsed": [
+        "release_id_1_artist_id_1"
+      ],
+      "nReturned": {
+        "$numberLong": "30367"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "6576"
+      }
+    },
+    {
+      "$project": {
+        "_id": true,
+        "stati": [
+          {
+            "origine": "$origine",
+            "nodo": "$nodo",
+            "tappe": "$tappe",
+            "salti": "$salti"
+          },
+          {
+            "origine": "$origine",
+            "nodo": "$credito.artist_id",
+            "salti": {
+              "$const": 2
+            },
+            "tappe": {
+              "$concatArrays": [
+                "$tappe",
+                [
+                  "$credito.artist_id"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "nReturned": {
+        "$numberLong": "30367"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "6579"
+      }
+    },
+    {
+      "$unwind": {
+        "path": "$stati"
+      },
+      "nReturned": {
+        "$numberLong": "60734"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "6581"
+      }
+    },
+    {
+      "$match": {
+        "stati.nodo": {
+          "$type": [
+            2
+          ]
+        }
+      },
+      "nReturned": {
+        "$numberLong": "60732"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "6581"
+      }
+    },
+    {
+      "$group": {
+        "_id": {
+          "origine": "$stati.origine",
+          "nodo": "$stati.nodo"
+        },
+        "minimo": {
+          "$top": {
+            "output": "$stati",
+            "sortBy": {
+              "stati.salti": 1
+            }
+          }
+        }
+      },
+      "maxAccumulatorMemoryUsageBytes": {
+        "minimo": {
+          "$numberLong": "6331347"
+        }
+      },
+      "totalOutputDataSizeBytes": {
+        "$numberLong": "6754945"
+      },
+      "usedDisk": false,
+      "spills": {
+        "$numberLong": "0"
+      },
+      "spilledDataStorageSize": {
+        "$numberLong": "0"
+      },
+      "numBytesSpilledEstimate": {
+        "$numberLong": "0"
+      },
+      "spilledRecords": {
+        "$numberLong": "0"
+      },
+      "nReturned": {
+        "$numberLong": "5500"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "6731"
+      }
+    },
+    {
+      "$replaceRoot": {
+        "newRoot": "$minimo"
+      },
+      "nReturned": {
+        "$numberLong": "5500"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "6777"
+      }
+    },
+    {
+      "$set": {
+        "chiave": {
+          "$cond": [
+            {
+              "$eq": [
+                "$salti",
+                {
+                  "$const": 2
+                }
+              ]
+            },
+            "$nodo",
+            {
+              "$const": null
+            }
+          ]
+        }
+      },
+      "nReturned": {
+        "$numberLong": "5500"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "6777"
+      }
+    },
+    {
+      "$lookup": {
+        "from": "release_artists",
+        "as": "credito",
+        "localField": "chiave",
+        "foreignField": "artist_id",
+        "unwinding": {
+          "preserveNullAndEmptyArrays": true
+        }
+      },
+      "totalDocsExamined": {
+        "$numberLong": "649352"
+      },
+      "totalKeysExamined": {
+        "$numberLong": "649352"
+      },
+      "collectionScans": {
+        "$numberLong": "0"
+      },
+      "indexesUsed": [
+        "artist_id_1_release_id_1"
+      ],
+      "nReturned": {
+        "$numberLong": "653099"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "177008"
+      }
+    },
+    {
+      "$project": {
+        "_id": true,
+        "stati": [
+          {
+            "origine": "$origine",
+            "nodo": "$nodo",
+            "tappe": "$tappe",
+            "salti": "$salti"
+          },
+          {
+            "origine": "$origine",
+            "nodo": "$credito.release_id",
+            "salti": {
+              "$const": 3
+            },
+            "tappe": {
+              "$concatArrays": [
+                "$tappe",
+                [
+                  "$credito.release_id"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "nReturned": {
+        "$numberLong": "653099"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "180127"
+      }
+    },
+    {
+      "$unwind": {
+        "path": "$stati"
+      },
+      "nReturned": {
+        "$numberLong": "1306198"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "180511"
+      }
+    },
+    {
+      "$match": {
+        "stati.nodo": {
+          "$type": [
+            2
+          ]
+        }
+      },
+      "nReturned": {
+        "$numberLong": "1302450"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "182052"
+      }
+    },
+    {
+      "$group": {
+        "_id": {
+          "origine": "$stati.origine",
+          "nodo": "$stati.nodo"
+        },
+        "minimo": {
+          "$top": {
+            "output": "$stati",
+            "sortBy": {
+              "stati.salti": 1
+            }
+          }
+        }
+      },
+      "maxAccumulatorMemoryUsageBytes": {
+        "minimo": {
+          "$numberLong": "91750881"
+        }
+      },
+      "totalOutputDataSizeBytes": {
+        "$numberLong": "658929955"
+      },
+      "usedDisk": true,
+      "spills": {
+        "$numberLong": "8"
+      },
+      "spilledDataStorageSize": {
+        "$numberLong": "17032174"
+      },
+      "numBytesSpilledEstimate": {
+        "$numberLong": "821437868"
+      },
+      "spilledRecords": {
+        "$numberLong": "573361"
+      },
+      "nReturned": {
+        "$numberLong": "520286"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "206556"
+      }
+    },
+    {
+      "$replaceRoot": {
+        "newRoot": "$minimo"
+      },
+      "nReturned": {
+        "$numberLong": "520286"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "206877"
+      }
+    },
+    {
+      "$group": {
+        "_id": "$nodo",
+        "cammini": {
+          "$push": "$$ROOT"
+        }
+      },
+      "maxAccumulatorMemoryUsageBytes": {
+        "cammini": {
+          "$numberLong": "96935359"
+        }
+      },
+      "totalOutputDataSizeBytes": {
+        "$numberLong": "483081488"
+      },
+      "usedDisk": true,
+      "spills": {
+        "$numberLong": "5"
+      },
+      "spilledDataStorageSize": {
+        "$numberLong": "15203772"
+      },
+      "numBytesSpilledEstimate": {
+        "$numberLong": "435206975"
+      },
+      "spilledRecords": {
+        "$numberLong": "520286"
+      },
+      "nReturned": {
+        "$numberLong": "355937"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "212885"
+      }
+    },
+    {
+      "$match": {
+        "cammini.1": {
+          "$exists": true
+        }
+      },
+      "nReturned": {
+        "$numberLong": "164349"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "213481"
+      }
+    },
+    {
+      "$set": {
+        "sinistra": {
+          "$arrayElemAt": [
+            {
+              "$filter": {
+                "input": "$cammini",
+                "as": "c",
+                "cond": {
+                  "$eq": [
+                    "$$c.origine",
+                    {
+                      "$const": "discogs:artist:81013"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "$const": 0
+            }
+          ]
+        },
+        "destra": {
+          "$arrayElemAt": [
+            {
+              "$filter": {
+                "input": "$cammini",
+                "as": "c",
+                "cond": {
+                  "$eq": [
+                    "$$c.origine",
+                    {
+                      "$const": "discogs:artist:10263"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "$const": 0
+            }
+          ]
+        }
+      },
+      "nReturned": {
+        "$numberLong": "164349"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "214074"
+      }
+    },
+    {
+      "$project": {
+        "tappe": {
+          "$concatArrays": [
+            "$sinistra.tappe",
+            {
+              "$slice": [
+                {
+                  "$reverseArray": [
+                    "$destra.tappe"
+                  ]
+                },
+                {
+                  "$const": 1
+                },
+                {
+                  "$const": 3
+                }
+              ]
+            }
+          ]
+        },
+        "salti": {
+          "$add": [
+            "$sinistra.salti",
+            "$destra.salti"
+          ]
+        },
+        "_id": false
+      },
+      "nReturned": {
+        "$numberLong": "164349"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "214573"
+      }
+    },
+    {
+      "$sort": {
+        "sortKey": {
+          "salti": 1
+        },
+        "limit": {
+          "$numberLong": "1"
+        }
+      },
+      "totalDataSizeSortedBytesEstimate": {
+        "$numberLong": "0"
+      },
+      "usedDisk": false,
+      "spills": {
+        "$numberLong": "0"
+      },
+      "spilledDataStorageSize": {
+        "$numberLong": "0"
+      },
+      "nReturned": {
+        "$numberLong": "1"
+      },
+      "executionTimeMillisEstimate": {
+        "$numberLong": "214700"
+      }
+    }
+  ],
+  "queryShapeHash": "77349D8EC91185901C58A20B6FA674B6DBF2837D11C592021EB0E5B34028DFE9",
+  "serverInfo": {
+    "host": "LAPTOP-QGQ17FCA",
+    "port": 27019,
+    "version": "8.0.38",
+    "gitVersion": "b2f7afe3a6838999fd375c7a7ea678189f795568"
+  },
+  "serverParameters": {
+    "internalQueryFacetBufferSizeBytes": 104857600,
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+    "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryMaxAddToSetBytes": 104857600,
+    "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "command": {
+    "aggregate": "artists",
+    "pipeline": [
+      {
+        "$match": {
+          "_id": {
+            "$in": [
+              "discogs:artist:81013",
+              "discogs:artist:10263"
+            ]
+          }
+        }
+      },
+      {
+        "$project": {
+          "_id": 0,
+          "origine": "$_id",
+          "nodo": "$_id",
+          "tappe": [
+            "$_id"
+          ],
+          "salti": {
+            "$literal": 0
+          }
+        }
+      },
+      {
+        "$set": {
+          "chiave": {
+            "$cond": [
+              {
+                "$eq": [
+                  "$salti",
+                  0
+                ]
+              },
+              "$nodo",
+              null
+            ]
+          }
+        }
+      },
+      {
+        "$lookup": {
+          "from": "release_artists",
+          "localField": "chiave",
+          "foreignField": "artist_id",
+          "as": "credito"
+        }
+      },
+      {
+        "$unwind": {
+          "path": "$credito",
+          "preserveNullAndEmptyArrays": true
+        }
+      },
+      {
+        "$project": {
+          "stati": [
+            {
+              "origine": "$origine",
+              "nodo": "$nodo",
+              "tappe": "$tappe",
+              "salti": "$salti"
+            },
+            {
+              "origine": "$origine",
+              "nodo": "$credito.release_id",
+              "salti": 1,
+              "tappe": {
+                "$concatArrays": [
+                  "$tappe",
+                  [
+                    "$credito.release_id"
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "$unwind": "$stati"
+      },
+      {
+        "$match": {
+          "stati.nodo": {
+            "$type": "string"
+          }
+        }
+      },
+      {
+        "$group": {
+          "_id": {
+            "origine": "$stati.origine",
+            "nodo": "$stati.nodo"
+          },
+          "minimo": {
+            "$top": {
+              "sortBy": {
+                "stati.salti": 1
+              },
+              "output": "$stati"
+            }
+          }
+        }
+      },
+      {
+        "$replaceWith": "$minimo"
+      },
+      {
+        "$set": {
+          "chiave": {
+            "$cond": [
+              {
+                "$eq": [
+                  "$salti",
+                  1
+                ]
+              },
+              "$nodo",
+              null
+            ]
+          }
+        }
+      },
+      {
+        "$lookup": {
+          "from": "release_artists",
+          "localField": "chiave",
+          "foreignField": "release_id",
+          "as": "credito"
+        }
+      },
+      {
+        "$unwind": {
+          "path": "$credito",
+          "preserveNullAndEmptyArrays": true
+        }
+      },
+      {
+        "$project": {
+          "stati": [
+            {
+              "origine": "$origine",
+              "nodo": "$nodo",
+              "tappe": "$tappe",
+              "salti": "$salti"
+            },
+            {
+              "origine": "$origine",
+              "nodo": "$credito.artist_id",
+              "salti": 2,
+              "tappe": {
+                "$concatArrays": [
+                  "$tappe",
+                  [
+                    "$credito.artist_id"
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "$unwind": "$stati"
+      },
+      {
+        "$match": {
+          "stati.nodo": {
+            "$type": "string"
+          }
+        }
+      },
+      {
+        "$group": {
+          "_id": {
+            "origine": "$stati.origine",
+            "nodo": "$stati.nodo"
+          },
+          "minimo": {
+            "$top": {
+              "sortBy": {
+                "stati.salti": 1
+              },
+              "output": "$stati"
+            }
+          }
+        }
+      },
+      {
+        "$replaceWith": "$minimo"
+      },
+      {
+        "$set": {
+          "chiave": {
+            "$cond": [
+              {
+                "$eq": [
+                  "$salti",
+                  2
+                ]
+              },
+              "$nodo",
+              null
+            ]
+          }
+        }
+      },
+      {
+        "$lookup": {
+          "from": "release_artists",
+          "localField": "chiave",
+          "foreignField": "artist_id",
+          "as": "credito"
+        }
+      },
+      {
+        "$unwind": {
+          "path": "$credito",
+          "preserveNullAndEmptyArrays": true
+        }
+      },
+      {
+        "$project": {
+          "stati": [
+            {
+              "origine": "$origine",
+              "nodo": "$nodo",
+              "tappe": "$tappe",
+              "salti": "$salti"
+            },
+            {
+              "origine": "$origine",
+              "nodo": "$credito.release_id",
+              "salti": 3,
+              "tappe": {
+                "$concatArrays": [
+                  "$tappe",
+                  [
+                    "$credito.release_id"
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "$unwind": "$stati"
+      },
+      {
+        "$match": {
+          "stati.nodo": {
+            "$type": "string"
+          }
+        }
+      },
+      {
+        "$group": {
+          "_id": {
+            "origine": "$stati.origine",
+            "nodo": "$stati.nodo"
+          },
+          "minimo": {
+            "$top": {
+              "sortBy": {
+                "stati.salti": 1
+              },
+              "output": "$stati"
+            }
+          }
+        }
+      },
+      {
+        "$replaceWith": "$minimo"
+      },
+      {
+        "$group": {
+          "_id": "$nodo",
+          "cammini": {
+            "$push": "$$ROOT"
+          }
+        }
+      },
+      {
+        "$match": {
+          "cammini.1": {
+            "$exists": true
+          }
+        }
+      },
+      {
+        "$set": {
+          "sinistra": {
+            "$arrayElemAt": [
+              {
+                "$filter": {
+                  "input": "$cammini",
+                  "as": "c",
+                  "cond": {
+                    "$eq": [
+                      "$$c.origine",
+                      "discogs:artist:81013"
+                    ]
+                  }
+                }
+              },
+              0
+            ]
+          },
+          "destra": {
+            "$arrayElemAt": [
+              {
+                "$filter": {
+                  "input": "$cammini",
+                  "as": "c",
+                  "cond": {
+                    "$eq": [
+                      "$$c.origine",
+                      "discogs:artist:10263"
+                    ]
+                  }
+                }
+              },
+              0
+            ]
+          }
+        }
+      },
+      {
+        "$project": {
+          "_id": 0,
+          "tappe": {
+            "$concatArrays": [
+              "$sinistra.tappe",
+              {
+                "$slice": [
+                  {
+                    "$reverseArray": "$destra.tappe"
+                  },
+                  1,
+                  3
+                ]
+              }
+            ]
+          },
+          "salti": {
+            "$add": [
+              "$sinistra.salti",
+              "$destra.salti"
+            ]
+          }
+        }
+      },
+      {
+        "$sort": {
+          "salti": 1
+        }
+      },
+      {
+        "$limit": 1
+      }
+    ],
+    "allowDiskUse": true,
+    "cursor": {},
+    "$db": "music_catalog_structured"
+  },
+  "ok": 1
+}

@@ -1,0 +1,33 @@
+PROFILE MATCH percorso = shortestPath(
+    (partenza:Artist {id: 'discogs:artist:2296237'})-[:HAS_CREDIT*1..6]-
+    (arrivo:Artist {id: 'discogs:artist:42989'})
+)
+RETURN [n IN nodes(percorso) | n.id] AS tappe,
+       length(percorso) AS salti;
+
+Cypher 25
+
+Planner COST
+
+Runtime PIPELINED
+
+Runtime version 2026.10.2
+
+Batch size 128
+
++---------------------+----+-------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+-----------+---------------------+
+| Operator            | Id | Details                                                           | Estimated Rows | Rows | DB Hits | Memory (Bytes) | Page Cache Hits/Misses | Time (ms) | Pipeline            |
++---------------------+----+-------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+-----------+---------------------+
+| +ProduceResults     |  0 | tappe, salti                                                      |              1 |    1 |       0 |              0 |                        |           |                     |
+| |                   +----+-------------------------------------------------------------------+----------------+------+---------+----------------+                        |           |                     |
+| +Projection         |  1 | [n IN nodes(percorso) | n.id] AS tappe, length(percorso) AS salti |              1 |    1 |      10 |                |                        |           |                     |
+| |                   +----+-------------------------------------------------------------------+----------------+------+---------+----------------+                        |           |                     |
+| +ShortestPath       |  2 | percorso = (partenza)-[anon_0:HAS_CREDIT*..6]-(arrivo)            |              1 |    1 |    1269 |          66480 |                        |           |                     |
+| |                   +----+-------------------------------------------------------------------+----------------+------+---------+----------------+                        |           |                     |
+| +MultiNodeIndexSeek |  3 | UNIQUE partenza:Artist(id) WHERE id = $autostring_0,              |              1 |    0 |       0 |            248 |                  35/19 |    13,964 | Fused in Pipeline 0 |
+|                     |    | UNIQUE arrivo:Artist(id) WHERE id = $autostring_1                 |                |      |         |                |                        |           |                     |
++---------------------+----+-------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+-----------+---------------------+
+
+Total database accesses: 1279, total allocated memory: 66672
+
+Tempo completamento = 23 ms
